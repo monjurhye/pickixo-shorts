@@ -1,0 +1,46 @@
+{
+  "key": "2026-11-28-ch04-pet-entertainment-finds",
+  "date": "2026-11-28",
+  "channel_id": "ch04",
+  "channel_name": "CampSolar Life",
+  "niche": "Pet gadgets",
+  "title": "4 Pet Entertainment Finds for Happy Animals",
+  "hook": "Keep your pets entertained all day",
+  "description": "Discover these fun pet entertainment finds designed to keep your cats and dogs happy and active.",
+  "items": [
+    {
+      "name": "Automatic laser toy",
+      "benefit": "Keeps your cat active and playful",
+      "amazon_search": "automatic laser cat toy",
+      "asin": "",
+      "link": "https://www.amazon.com/s?k=automatic+laser+cat+toy&tag=monjur09-20"
+    },
+    {
+      "name": "Smart pet camera",
+      "benefit": "Check in and toss treats remotely",
+      "amazon_search": "smart pet camera with treat dispenser",
+      "asin": "B0HKG5NV4W",
+      "link": "https://www.amazon.com/dp/B0HKG5NV4W?tag=monjur09-20"
+    },
+    {
+      "name": "Puzzle feeder toy",
+      "benefit": "Challenges your dog during mealtime",
+      "amazon_search": "dog puzzle feeder toy",
+      "asin": "",
+      "link": "https://www.amazon.com/s?k=dog+puzzle+feeder+toy&tag=monjur09-20"
+    },
+    {
+      "name": "Electronic motion fish",
+      "benefit": "Flops realistically for engaging play",
+      "amazon_search": "flopping fish cat toy",
+      "asin": "",
+      "link": "https://www.amazon.com/s?k=flopping+fish+cat+toy&tag=monjur09-20"
+    }
+  ],
+  "youtube_id": "H6wI6gYYtg8",
+  "page_url": "https://shop.pickixo.com/v/2026-11-28-ch04-pet-entertainment-finds/",
+  "clip": "https://shop.pickixo.com/clip/clips-2026-11-28/2026-11-28-ch04-pet-entertainment-finds.mp4",
+  "seconds": 26,
+  "image": "https://images.pexels.com/videos/9314159/animal-baby-bird-canine-9314159.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+  "image_credit": "https://www.pexels.com/video/puppies-playing-on-the-grass-9314159/"
+}

@@ -1,0 +1,46 @@
+{
+  "key": "2026-11-28-ch06-practical-bathroom-fixtures",
+  "date": "2026-11-28",
+  "channel_id": "ch06",
+  "channel_name": "PetSolar Tracker",
+  "niche": "Bathroom finds",
+  "title": "Practical bathroom fixtures for everyday ease",
+  "hook": "Simple swaps for your daily routine",
+  "description": "Make your daily routine easier with these practical bathroom fixtures found on Amazon.",
+  "items": [
+    {
+      "name": "Shower curtain hooks",
+      "benefit": "Slides smoothly across the shower rod.",
+      "amazon_search": "shower curtain hooks",
+      "asin": "B0GVSZ14B3",
+      "link": "https://www.amazon.com/dp/B0GVSZ14B3?tag=monjur09-20"
+    },
+    {
+      "name": "Toothbrush holder",
+      "benefit": "Keeps toothbrushes clean and upright.",
+      "amazon_search": "toothbrush holder",
+      "asin": "B0BWYN2LGW",
+      "link": "https://www.amazon.com/dp/B0BWYN2LGW?tag=monjur09-20"
+    },
+    {
+      "name": "Soap dispenser",
+      "benefit": "Easy one handed pump operation.",
+      "amazon_search": "soap dispenser",
+      "asin": "",
+      "link": "https://www.amazon.com/s?k=soap+dispenser&tag=monjur09-20"
+    },
+    {
+      "name": "Drain hair catcher",
+      "benefit": "Stops hair from clogging the drain.",
+      "amazon_search": "drain hair catcher",
+      "asin": "",
+      "link": "https://www.amazon.com/s?k=drain+hair+catcher&tag=monjur09-20"
+    }
+  ],
+  "youtube_id": "O1lzo_3L6kc",
+  "page_url": "https://shop.pickixo.com/v/2026-11-28-ch06-practical-bathroom-fixtures/",
+  "clip": "https://shop.pickixo.com/clip/clips-2026-11-28/2026-11-28-ch06-practical-bathroom-fixtures.mp4",
+  "seconds": 26,
+  "image": "https://images.pexels.com/videos/7250825/pexels-photo-7250825.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+  "image_credit": "https://www.pexels.com/video/person-holding-a-bar-of-soap-under-running-water-7250825/"
+}
