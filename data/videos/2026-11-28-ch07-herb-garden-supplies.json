@@ -1,0 +1,46 @@
+{
+  "key": "2026-11-28-ch07-herb-garden-supplies",
+  "date": "2026-11-28",
+  "channel_id": "ch07",
+  "channel_name": "SmartPet Solar",
+  "niche": "Plant & garden",
+  "title": "Fresh Herb Garden Supplies",
+  "hook": "Grow fresh herbs right at home",
+  "description": "Discover helpful supplies for growing your own fresh herbs indoors. Tap the link to view them on Amazon.",
+  "items": [
+    {
+      "name": "Herb garden planter",
+      "benefit": "Compact design fits easily on windowsills",
+      "amazon_search": "herb garden planter",
+      "asin": "",
+      "link": "https://www.amazon.com/s?k=herb+garden+planter&tag=monjur09-20"
+    },
+    {
+      "name": "Plant labels",
+      "benefit": "Keep all your growing herbs neatly marked",
+      "amazon_search": "plant labels for garden",
+      "asin": "",
+      "link": "https://www.amazon.com/s?k=plant+labels+for+garden&tag=monjur09-20"
+    },
+    {
+      "name": "Small gardening snips",
+      "benefit": "Clean cuts for harvesting fresh leaves",
+      "amazon_search": "gardening snips for herbs",
+      "asin": "",
+      "link": "https://www.amazon.com/s?k=gardening+snips+for+herbs&tag=monjur09-20"
+    },
+    {
+      "name": "Indoor growing lights",
+      "benefit": "Provide steady light for healthy green growth",
+      "amazon_search": "indoor growing lights for herbs",
+      "asin": "",
+      "link": "https://www.amazon.com/s?k=indoor+growing+lights+for+herbs&tag=monjur09-20"
+    }
+  ],
+  "youtube_id": "bijwlFan2-E",
+  "page_url": "https://shop.pickixo.com/v/2026-11-28-ch07-herb-garden-supplies/",
+  "clip": "https://shop.pickixo.com/clip/clips-2026-11-28/2026-11-28-ch07-herb-garden-supplies.mp4",
+  "seconds": 28,
+  "image": "https://images.pexels.com/videos/7781740/agriculture-ball-shaped-countryside-farm-7781740.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+  "image_credit": "https://www.pexels.com/video/big-claypot-with-a-growing-plant-under-a-sunny-day-7781740/"
+}

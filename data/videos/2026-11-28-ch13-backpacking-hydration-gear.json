@@ -1,0 +1,46 @@
+{
+  "key": "2026-11-28-ch13-backpacking-hydration-gear",
+  "date": "2026-11-28",
+  "channel_id": "ch13",
+  "channel_name": "SolarPet Feeder",
+  "niche": "Camping & outdoors",
+  "title": "Useful backpacking hydration gear finds",
+  "hook": "Stay refreshed on your next trek.",
+  "description": "Find great hydration gear to keep your next outdoor excursion comfortable and well-supplied.",
+  "items": [
+    {
+      "name": "Water filter bottle",
+      "benefit": "Drink safely from any natural water source.",
+      "amazon_search": "water filter bottle",
+      "asin": "B09VF61RDX",
+      "link": "https://www.amazon.com/dp/B09VF61RDX?tag=monjur09-20"
+    },
+    {
+      "name": "Hydration bladder",
+      "benefit": "Sip water hands-free while walking the trail.",
+      "amazon_search": "hiking hydration bladder",
+      "asin": "",
+      "link": "https://www.amazon.com/s?k=hiking+hydration+bladder&tag=monjur09-20"
+    },
+    {
+      "name": "Collapsible water carrier",
+      "benefit": "Store extra camp water without taking up space.",
+      "amazon_search": "collapsible water carrier",
+      "asin": "",
+      "link": "https://www.amazon.com/s?k=collapsible+water+carrier&tag=monjur09-20"
+    },
+    {
+      "name": "Insulated water bottle sleeve",
+      "benefit": "Keep your drinks cold all day long.",
+      "amazon_search": "insulated water bottle sleeve",
+      "asin": "",
+      "link": "https://www.amazon.com/s?k=insulated+water+bottle+sleeve&tag=monjur09-20"
+    }
+  ],
+  "youtube_id": "t8S0RM51eQs",
+  "page_url": "https://shop.pickixo.com/v/2026-11-28-ch13-backpacking-hydration-gear/",
+  "clip": "https://shop.pickixo.com/clip/clips-2026-11-28/2026-11-28-ch13-backpacking-hydration-gear.mp4",
+  "seconds": 41,
+  "image": "https://images.pexels.com/videos/38574212/pexels-photo-38574212.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+  "image_credit": "https://www.pexels.com/video/scenic-motorbike-ride-through-forest-trail-38574212/"
+}

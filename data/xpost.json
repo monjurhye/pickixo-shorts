@@ -232,23 +232,39 @@
       "views": 118,
       "threads": "ok 18454533286133786",
       "bluesky": "ok at://did:plc:vho2xrhrfgivuma3idl2bm2u/app.bsky.feed.post/3n3d7qtutby2e"
+    },
+    "2026-11-26-ch10-home-balance-and-stability-training-gear": {
+      "key": "2026-11-26-ch10-home-balance-and-stability-training-gear",
+      "title": "Home balance and stability training gear",
+      "at": "2026-11-28T13:14:14Z",
+      "views": 337,
+      "threads": "ok 18149503297603511",
+      "bluesky": "ok at://did:plc:vho2xrhrfgivuma3idl2bm2u/app.bsky.feed.post/3n3ervkbqot27"
+    },
+    "2026-11-26-ch04-pet-monitoring-essentials": {
+      "key": "2026-11-26-ch04-pet-monitoring-essentials",
+      "title": "4 Pet monitoring essentials for peace of mind",
+      "at": "2026-11-28T13:15:05Z",
+      "views": 272,
+      "threads": "ok 18113990627523915",
+      "bluesky": "ok at://did:plc:vho2xrhrfgivuma3idl2bm2u/app.bsky.feed.post/3n3erxelt4c27"
     }
   },
   "queue": {
-    "date": "2026-11-27",
+    "date": "2026-11-28",
     "keys": [
-      "2026-11-26-ch16-smart-home-backyard-upgrades",
-      "2026-11-26-ch14-productivity-workspace-upgrades",
-      "2026-11-26-ch04-quiet-pet-grooming-finds",
-      "2026-11-26-ch20-bedroom-luggage-and-travel-packing-gear",
-      "2026-11-25-ch17-cruise-vacation-essentials"
+      "2026-11-26-ch10-home-balance-and-stability-training-gear",
+      "2026-11-26-ch04-pet-monitoring-essentials",
+      "2026-11-27-ch15-pc-gaming-cooling-accessories",
+      "2026-11-27-ch12-car-pet-travel-accessories",
+      "2026-11-26-ch03-under-sink-storage-solutions"
     ],
     "views": {
-      "2026-11-26-ch16-smart-home-backyard-upgrades": 235,
-      "2026-11-26-ch14-productivity-workspace-upgrades": 207,
-      "2026-11-26-ch04-quiet-pet-grooming-finds": 169,
-      "2026-11-26-ch20-bedroom-luggage-and-travel-packing-gear": 159,
-      "2026-11-25-ch17-cruise-vacation-essentials": 118
+      "2026-11-26-ch10-home-balance-and-stability-training-gear": 337,
+      "2026-11-26-ch04-pet-monitoring-essentials": 272,
+      "2026-11-27-ch15-pc-gaming-cooling-accessories": 169,
+      "2026-11-27-ch12-car-pet-travel-accessories": 155,
+      "2026-11-26-ch03-under-sink-storage-solutions": 115
     }
   }
 }

@@ -1,0 +1,46 @@
+{
+  "key": "2026-11-28-ch16-smart-home-pet-care-devices",
+  "date": "2026-11-28",
+  "channel_id": "ch16",
+  "channel_name": "Glow Gadgets",
+  "niche": "Smart home",
+  "title": "Smart home pet care finds",
+  "hook": "Upgrade your pet care routine easily.",
+  "description": "Discover these helpful smart pet care devices to make daily routines easier for you and your furry friends.",
+  "items": [
+    {
+      "name": "Smart pet feeder",
+      "benefit": "Schedule meals from your phone effortlessly.",
+      "amazon_search": "smart pet feeder",
+      "asin": "",
+      "link": "https://www.amazon.com/s?k=smart+pet+feeder&tag=monjur09-20"
+    },
+    {
+      "name": "Pet water fountain",
+      "benefit": "Keeps fresh water circulating all day.",
+      "amazon_search": "smart pet water fountain",
+      "asin": "",
+      "link": "https://www.amazon.com/s?k=smart+pet+water+fountain&tag=monjur09-20"
+    },
+    {
+      "name": "Pet camera monitor",
+      "benefit": "Check in on your pets anywhere.",
+      "amazon_search": "smart pet camera",
+      "asin": "",
+      "link": "https://www.amazon.com/s?k=smart+pet+camera&tag=monjur09-20"
+    },
+    {
+      "name": "Self cleaning litter box",
+      "benefit": "Automatically maintains a clean environment.",
+      "amazon_search": "self cleaning litter box",
+      "asin": "",
+      "link": "https://www.amazon.com/s?k=self+cleaning+litter+box&tag=monjur09-20"
+    }
+  ],
+  "youtube_id": "SfAJqAHPkyU",
+  "page_url": "https://shop.pickixo.com/v/2026-11-28-ch16-smart-home-pet-care-devices/",
+  "clip": "https://shop.pickixo.com/clip/clips-2026-11-28/2026-11-28-ch16-smart-home-pet-care-devices.mp4",
+  "seconds": 28,
+  "image": "https://images.pexels.com/videos/34657872/animal-cats-34657872.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+  "image_credit": "https://www.pexels.com/video/calico-cat-napping-peacefully-on-sofa-34657872/"
+}
