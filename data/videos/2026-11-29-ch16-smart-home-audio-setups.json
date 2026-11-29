@@ -1,0 +1,46 @@
+{
+  "key": "2026-11-29-ch16-smart-home-audio-setups",
+  "date": "2026-11-29",
+  "channel_id": "ch16",
+  "channel_name": "Glow Gadgets",
+  "niche": "Smart home",
+  "title": "Smart home audio setups for every room",
+  "hook": "Upgrade your home audio experience instantly",
+  "description": "Transform how you listen to music and movies at home with these smart audio upgrades. Tap the link to view them on Amazon.",
+  "items": [
+    {
+      "name": "Smart speaker",
+      "benefit": "Play music anywhere with voice control",
+      "amazon_search": "smart speaker for home",
+      "asin": "B09B94RL1R",
+      "link": "https://www.amazon.com/dp/B09B94RL1R?tag=monjur09-20"
+    },
+    {
+      "name": "Multiroom audio adapter",
+      "benefit": "Connect older speakers to your network",
+      "amazon_search": "multiroom audio adapter",
+      "asin": "",
+      "link": "https://www.amazon.com/s?k=multiroom+audio+adapter&tag=monjur09-20"
+    },
+    {
+      "name": "Wireless subwoofer",
+      "benefit": "Add deep bass to your entertainment",
+      "amazon_search": "wireless subwoofer for home",
+      "asin": "",
+      "link": "https://www.amazon.com/s?k=wireless+subwoofer+for+home&tag=monjur09-20"
+    },
+    {
+      "name": "Smart soundbar",
+      "benefit": "Enjoy clear dialogue and immersive sound",
+      "amazon_search": "smart soundbar for tv",
+      "asin": "",
+      "link": "https://www.amazon.com/s?k=smart+soundbar+for+tv&tag=monjur09-20"
+    }
+  ],
+  "youtube_id": "EXFZoePPbAU",
+  "page_url": "https://shop.pickixo.com/v/2026-11-29-ch16-smart-home-audio-setups/",
+  "clip": "https://shop.pickixo.com/clip/clips-2026-11-29/2026-11-29-ch16-smart-home-audio-setups.mp4",
+  "seconds": 28,
+  "image": "https://images.pexels.com/videos/30173595/hypothetical-instrumental-music-record-30173595.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+  "image_credit": "https://www.pexels.com/video/cozy-living-room-with-vintage-turntable-sound-30173595/"
+}
