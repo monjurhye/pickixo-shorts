@@ -1,0 +1,46 @@
+{
+  "key": "2026-11-29-ch18-interactive-learning-toys",
+  "date": "2026-11-29",
+  "channel_id": "ch18",
+  "channel_name": "Top Pick Zone",
+  "niche": "Kids toys",
+  "title": "Interactive learning toys for kids",
+  "hook": "Fun ways to learn through play!",
+  "description": "Discover engaging interactive learning toys designed to make education fun and exciting for children at home.",
+  "items": [
+    {
+      "name": "Art and craft kit",
+      "benefit": "Encourages creative expression and fine motor skills",
+      "amazon_search": "art and craft kit for kids",
+      "asin": "B0H9KGLNN7",
+      "link": "https://www.amazon.com/dp/B0H9KGLNN7?tag=monjur09-20"
+    },
+    {
+      "name": "Alphabet flash card set",
+      "benefit": "Helps toddlers learn letters and basic words",
+      "amazon_search": "alphabet flash cards for kids",
+      "asin": "",
+      "link": "https://www.amazon.com/s?k=alphabet+flash+cards+for+kids&tag=monjur09-20"
+    },
+    {
+      "name": "Counting math bear set",
+      "benefit": "Makes sorting and counting numbers very easy",
+      "amazon_search": "counting math bear set",
+      "asin": "",
+      "link": "https://www.amazon.com/s?k=counting+math+bear+set&tag=monjur09-20"
+    },
+    {
+      "name": "Globe for kids",
+      "benefit": "Introduces geography and world countries playfully",
+      "amazon_search": "globe for kids learning",
+      "asin": "",
+      "link": "https://www.amazon.com/s?k=globe+for+kids+learning&tag=monjur09-20"
+    }
+  ],
+  "youtube_id": "w_uIuGUqVkQ",
+  "page_url": "https://shop.pickixo.com/v/2026-11-29-ch18-interactive-learning-toys/",
+  "clip": "https://shop.pickixo.com/clip/clips-2026-11-29/2026-11-29-ch18-interactive-learning-toys.mp4",
+  "seconds": 33,
+  "image": "https://images.pexels.com/videos/12751549/pexels-photo-12751549.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+  "image_credit": "https://www.pexels.com/video/boy-playing-with-toys-on-the-floor-12751549/"
+}

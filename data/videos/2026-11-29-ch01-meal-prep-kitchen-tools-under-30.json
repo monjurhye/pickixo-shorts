@@ -1,0 +1,46 @@
+{
+  "key": "2026-11-29-ch01-meal-prep-kitchen-tools-under-30",
+  "date": "2026-11-29",
+  "channel_id": "ch01",
+  "channel_name": "SolarPet Genius",
+  "niche": "Kitchen gadgets under $30",
+  "title": "Meal prep kitchen tools under $30",
+  "hook": "Upgrade your weekly meal prep routine",
+  "description": "Simplify your weekly routine with these helpful meal prep tools for your kitchen, all under thirty dollars.",
+  "items": [
+    {
+      "name": "Spiral vegetable slicer",
+      "benefit": "Turn zucchini and squash into ribbons quickly",
+      "amazon_search": "spiral vegetable slicer",
+      "asin": "B0764HS4SL",
+      "link": "https://www.amazon.com/dp/B0764HS4SL?tag=monjur09-20"
+    },
+    {
+      "name": "Digital kitchen scale",
+      "benefit": "Measure ingredients accurately for recipes",
+      "amazon_search": "digital kitchen scale",
+      "asin": "",
+      "link": "https://www.amazon.com/s?k=digital+kitchen+scale&tag=monjur09-20"
+    },
+    {
+      "name": "Glass meal prep containers",
+      "benefit": "Keep weekly lunches fresh and organized",
+      "amazon_search": "glass meal prep containers",
+      "asin": "",
+      "link": "https://www.amazon.com/s?k=glass+meal+prep+containers&tag=monjur09-20"
+    },
+    {
+      "name": "Herb stripper tool",
+      "benefit": "Remove leaves from stems effortlessly",
+      "amazon_search": "herb stripper tool",
+      "asin": "",
+      "link": "https://www.amazon.com/s?k=herb+stripper+tool&tag=monjur09-20"
+    }
+  ],
+  "youtube_id": "1-CMjRM0yQM",
+  "page_url": "https://shop.pickixo.com/v/2026-11-29-ch01-meal-prep-kitchen-tools-under-30/",
+  "clip": "https://shop.pickixo.com/clip/clips-2026-11-29/2026-11-29-ch01-meal-prep-kitchen-tools-under-30.mp4",
+  "seconds": 30,
+  "image": "https://images.pexels.com/videos/7928989/pexels-photo-7928989.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+  "image_credit": "https://www.pexels.com/video/a-person-cutting-a-radish-7928989/"
+}
