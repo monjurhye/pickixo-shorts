@@ -1,0 +1,46 @@
+{
+  "key": "2026-11-29-ch13-campfire-and-fire-starting-essentials",
+  "date": "2026-11-29",
+  "channel_id": "ch13",
+  "channel_name": "SolarPet Feeder",
+  "niche": "Camping & outdoors",
+  "title": "Campfire and fire-starting essentials",
+  "hook": "Easy tools for your next campfire",
+  "description": "Upgrade your campfire routine with these handy fire-starting and outdoor tools for your next trip.",
+  "items": [
+    {
+      "name": "Water filter bottle",
+      "benefit": "Drink clean water straight from streams",
+      "amazon_search": "water filter bottle",
+      "asin": "B09VF61RDX",
+      "link": "https://www.amazon.com/dp/B09VF61RDX?tag=monjur09-20"
+    },
+    {
+      "name": "Fire starter rod",
+      "benefit": "Reliable sparks in any weather condition",
+      "amazon_search": "fire starter rod",
+      "asin": "",
+      "link": "https://www.amazon.com/s?k=fire+starter+rod&tag=monjur09-20"
+    },
+    {
+      "name": "Kindling splitter",
+      "benefit": "Quickly chop small wood pieces safely",
+      "amazon_search": "kindling splitter",
+      "asin": "",
+      "link": "https://www.amazon.com/s?k=kindling+splitter&tag=monjur09-20"
+    },
+    {
+      "name": "Marshmallow roasting sticks",
+      "benefit": "Extendable reach for safe treating",
+      "amazon_search": "marshmallow roasting sticks",
+      "asin": "",
+      "link": "https://www.amazon.com/s?k=marshmallow+roasting+sticks&tag=monjur09-20"
+    }
+  ],
+  "youtube_id": "lYouruAd7iQ",
+  "page_url": "https://shop.pickixo.com/v/2026-11-29-ch13-campfire-and-fire-starting-essentials/",
+  "clip": "https://shop.pickixo.com/clip/clips-2026-11-29/2026-11-29-ch13-campfire-and-fire-starting-essentials.mp4",
+  "seconds": 38,
+  "image": "https://images.pexels.com/videos/6190918/ambience-campfire-dark-night-fire-6190918.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+  "image_credit": "https://www.pexels.com/video/view-of-burning-dried-twigs-6190918/"
+}
