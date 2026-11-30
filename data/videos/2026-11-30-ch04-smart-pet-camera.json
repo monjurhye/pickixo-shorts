@@ -1,0 +1,46 @@
+{
+  "key": "2026-11-30-ch04-smart-pet-camera",
+  "date": "2026-11-30",
+  "channel_id": "ch04",
+  "channel_name": "CampSolar Life",
+  "niche": "Pet gadgets",
+  "title": "4 Smart Pet Camera Finds for Home",
+  "hook": "Check on your pets from anywhere.",
+  "description": "Keep an eye on your furry friends when you are away with these helpful smart pet cameras. Find links in the description.",
+  "items": [
+    {
+      "name": "Smart pet camera",
+      "benefit": "See and talk to pets remotely.",
+      "amazon_search": "smart pet camera",
+      "asin": "B0HKG5NV4W",
+      "link": "https://www.amazon.com/dp/B0HKG5NV4W?tag=monjur09-20"
+    },
+    {
+      "name": "Interactive treat tossing camera",
+      "benefit": "Throw treats while you are away.",
+      "amazon_search": "interactive treat tossing pet camera",
+      "asin": "",
+      "link": "https://www.amazon.com/s?k=interactive+treat+tossing+pet+camera&tag=monjur09-20"
+    },
+    {
+      "name": "Rotating indoor pet camera",
+      "benefit": "Covers every angle of the room.",
+      "amazon_search": "rotating indoor pet camera",
+      "asin": "",
+      "link": "https://www.amazon.com/s?k=rotating+indoor+pet+camera&tag=monjur09-20"
+    },
+    {
+      "name": "Night vision pet monitor",
+      "benefit": "Clear view even in the dark.",
+      "amazon_search": "night vision pet monitor",
+      "asin": "",
+      "link": "https://www.amazon.com/s?k=night+vision+pet+monitor&tag=monjur09-20"
+    }
+  ],
+  "youtube_id": "Qb_0-niRLfU",
+  "page_url": "https://shop.pickixo.com/v/2026-11-30-ch04-smart-pet-camera/",
+  "clip": "https://shop.pickixo.com/clip/clips-2026-11-30/2026-11-30-ch04-smart-pet-camera.mp4",
+  "seconds": 26,
+  "image": "https://images.pexels.com/videos/6650628/pexels-photo-6650628.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+  "image_credit": "https://www.pexels.com/video/close-up-of-dog-lying-on-the-floor-6650628/"
+}
