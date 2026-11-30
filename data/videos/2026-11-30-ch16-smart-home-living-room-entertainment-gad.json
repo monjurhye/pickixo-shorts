@@ -1,0 +1,46 @@
+{
+  "key": "2026-11-30-ch16-smart-home-living-room-entertainment-gad",
+  "date": "2026-11-30",
+  "channel_id": "ch16",
+  "channel_name": "Glow Gadgets",
+  "niche": "Smart home",
+  "title": "Smart home living room entertainment gadgets",
+  "hook": "Upgrade your living room entertainment.",
+  "description": "Discover simple smart gadgets to upgrade your living room entertainment space. Find helpful tech finds available on Amazon.",
+  "items": [
+    {
+      "name": "Smart speaker",
+      "benefit": "Play music and control devices hands free.",
+      "amazon_search": "smart speaker",
+      "asin": "B09B94RL1R",
+      "link": "https://www.amazon.com/dp/B09B94RL1R?tag=monjur09-20"
+    },
+    {
+      "name": "Smart LED light strip",
+      "benefit": "Create custom mood lighting behind your TV.",
+      "amazon_search": "smart led light strip",
+      "asin": "",
+      "link": "https://www.amazon.com/s?k=smart+led+light+strip&tag=monjur09-20"
+    },
+    {
+      "name": "Universal smart remote",
+      "benefit": "Control all your media devices with one tap.",
+      "amazon_search": "universal smart remote",
+      "asin": "",
+      "link": "https://www.amazon.com/s?k=universal+smart+remote&tag=monjur09-20"
+    },
+    {
+      "name": "Smart streaming box",
+      "benefit": "Stream your favorite shows in high definition.",
+      "amazon_search": "smart streaming box",
+      "asin": "",
+      "link": "https://www.amazon.com/s?k=smart+streaming+box&tag=monjur09-20"
+    }
+  ],
+  "youtube_id": "3k7WAkqgp-8",
+  "page_url": "https://shop.pickixo.com/v/2026-11-30-ch16-smart-home-living-room-entertainment-gad/",
+  "clip": "https://shop.pickixo.com/clip/clips-2026-11-30/2026-11-30-ch16-smart-home-living-room-entertainment-gad.mp4",
+  "seconds": 32,
+  "image": "https://images.pexels.com/videos/37836407/afternoon-drink-alcohol-alcoholic-beverage-alcoholic-drink-37836407.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+  "image_credit": "https://www.pexels.com/video/relaxing-evening-with-drink-on-cozy-sofa-37836407/"
+}

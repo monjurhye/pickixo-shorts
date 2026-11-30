@@ -1,0 +1,46 @@
+{
+  "key": "2026-11-30-ch13-scenic-hiking-gear",
+  "date": "2026-11-30",
+  "channel_id": "ch13",
+  "channel_name": "SolarPet Feeder",
+  "niche": "Camping & outdoors",
+  "title": "Scenic hiking gear for day trips",
+  "hook": "Gear up for your next scenic hike",
+  "description": "Upgrade your next outdoor adventure with these handy hiking essentials for day trips.",
+  "items": [
+    {
+      "name": "Telescopic trekking poles",
+      "benefit": "Keeps your balance on uneven trails",
+      "amazon_search": "telescopic trekking poles",
+      "asin": "",
+      "link": "https://www.amazon.com/s?k=telescopic+trekking+poles&tag=monjur09-20"
+    },
+    {
+      "name": "Water filter bottle",
+      "benefit": "Filters fresh water on the go",
+      "amazon_search": "water filter bottle",
+      "asin": "B09VF61RDX",
+      "link": "https://www.amazon.com/dp/B09VF61RDX?tag=monjur09-20"
+    },
+    {
+      "name": "Lightweight daypack",
+      "benefit": "Carries your trail snacks and layers",
+      "amazon_search": "lightweight hiking daypack",
+      "asin": "",
+      "link": "https://www.amazon.com/s?k=lightweight+hiking+daypack&tag=monjur09-20"
+    },
+    {
+      "name": "Portable seat pad",
+      "benefit": "Gives you a dry place to sit",
+      "amazon_search": "portable foam camping seat pad",
+      "asin": "",
+      "link": "https://www.amazon.com/s?k=portable+foam+camping+seat+pad&tag=monjur09-20"
+    }
+  ],
+  "youtube_id": "-SupbXPfHHw",
+  "page_url": "https://shop.pickixo.com/v/2026-11-30-ch13-scenic-hiking-gear/",
+  "clip": "https://shop.pickixo.com/clip/clips-2026-11-30/2026-11-30-ch13-scenic-hiking-gear.mp4",
+  "seconds": 36,
+  "image": "https://images.pexels.com/videos/34700249/panarotta-34700249.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+  "image_credit": "https://www.pexels.com/video/hiker-exploring-mountain-trail-with-dog-34700249/"
+}
