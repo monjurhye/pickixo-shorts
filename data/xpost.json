@@ -312,23 +312,39 @@
       "views": 154,
       "threads": "ok 18193070473407169",
       "bluesky": "ok at://did:plc:vho2xrhrfgivuma3idl2bm2u/app.bsky.feed.post/3n3iav2m3jn26"
+    },
+    "2026-11-29-ch04-pet-enrichment-gear": {
+      "key": "2026-11-29-ch04-pet-enrichment-gear",
+      "title": "4 Pet enrichment gear finds for home",
+      "at": "2026-11-30T13:19:41Z",
+      "views": 241,
+      "threads": "ok 18077742026777166",
+      "bluesky": "ok at://did:plc:vho2xrhrfgivuma3idl2bm2u/app.bsky.feed.post/3n3jt5bvkbc2z"
+    },
+    "2026-11-29-ch02-pet-lover-gift-finds-under-25": {
+      "key": "2026-11-29-ch02-pet-lover-gift-finds-under-25",
+      "title": "Pet lover gift finds under 25",
+      "at": "2026-11-30T13:20:37Z",
+      "views": 187,
+      "threads": "ok 18118674749147507",
+      "bluesky": "ok at://did:plc:vho2xrhrfgivuma3idl2bm2u/app.bsky.feed.post/3n3jt6xxoiq2j"
     }
   },
   "queue": {
-    "date": "2026-11-29",
+    "date": "2026-11-30",
     "keys": [
-      "2026-11-28-ch13-backpacking-hydration-gear",
-      "2026-11-28-ch12-car-seat-comfort-and-support-finds",
-      "2026-11-28-ch04-dog-walking-essentials",
-      "2026-11-27-ch07-greenhouse-supplies",
-      "2026-11-28-ch12-car-door-storage-and-trash-solutions"
+      "2026-11-29-ch04-pet-enrichment-gear",
+      "2026-11-29-ch02-pet-lover-gift-finds-under-25",
+      "2026-11-28-ch04-pet-entertainment-finds",
+      "2026-11-28-ch06-relaxing-shower-accessories",
+      "2026-11-27-ch15-game-storage-and-display-essentials"
     ],
     "views": {
-      "2026-11-28-ch13-backpacking-hydration-gear": 209,
-      "2026-11-28-ch12-car-seat-comfort-and-support-finds": 203,
-      "2026-11-28-ch04-dog-walking-essentials": 192,
-      "2026-11-27-ch07-greenhouse-supplies": 168,
-      "2026-11-28-ch12-car-door-storage-and-trash-solutions": 154
+      "2026-11-29-ch04-pet-enrichment-gear": 241,
+      "2026-11-29-ch02-pet-lover-gift-finds-under-25": 187,
+      "2026-11-28-ch04-pet-entertainment-finds": 151,
+      "2026-11-28-ch06-relaxing-shower-accessories": 145,
+      "2026-11-27-ch15-game-storage-and-display-essentials": 140
     }
   }
 }
