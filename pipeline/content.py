@@ -73,7 +73,11 @@ otherwise "". Never invent an ASIN.
 (scenes, not products), e.g. "tidy kitchen counter".
 - description: 1-2 sentences, no links (links are added automatically).
 - hashtags: 3-5, without spaces, each starting with #, including #shorts.
-- Pick a topic different from the recent topics listed."""
+- Pick a topic different from the recent topics listed: choose a clearly different \
+sub-category or use case within the niche (not a reworded version of a listed topic, and \
+not the same words with "smart", "essentials" or "finds" swapped in).
+- Never use the words "today", "now" or "limited" in the hook or CTA (the reviewer treats \
+them as fake urgency)."""
 
 REVIEWER_SYSTEM = """You are the compliance and quality reviewer for an automated Amazon \
 affiliate Shorts channel. Approve only if ALL are true:
