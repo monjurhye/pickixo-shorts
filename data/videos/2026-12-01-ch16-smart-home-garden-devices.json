@@ -1,0 +1,46 @@
+{
+  "key": "2026-12-01-ch16-smart-home-garden-devices",
+  "date": "2026-12-01",
+  "channel_id": "ch16",
+  "channel_name": "Glow Gadgets",
+  "niche": "Smart home",
+  "title": "Smart home garden devices for easy plant care",
+  "hook": "Upgrade your garden with smart tech",
+  "description": "Discover smart garden devices that make plant care easier and keep your outdoor space thriving all season long.",
+  "items": [
+    {
+      "name": "Smart plant monitor",
+      "benefit": "Tracks soil moisture and sunlight levels daily",
+      "amazon_search": "smart plant monitor",
+      "asin": "",
+      "link": "https://www.amazon.com/s?k=smart+plant+monitor&tag=monjur09-20"
+    },
+    {
+      "name": "Smart water timer",
+      "benefit": "Automates your lawn watering schedule effortlessly",
+      "amazon_search": "smart hose water timer",
+      "asin": "",
+      "link": "https://www.amazon.com/s?k=smart+hose+water+timer&tag=monjur09-20"
+    },
+    {
+      "name": "Smart greenhouse sensor",
+      "benefit": "Monitors temperature and humidity in real time",
+      "amazon_search": "smart greenhouse climate monitor",
+      "asin": "",
+      "link": "https://www.amazon.com/s?k=smart+greenhouse+climate+monitor&tag=monjur09-20"
+    },
+    {
+      "name": "Smart solar light",
+      "benefit": "Illuminates pathways automatically after sunset",
+      "amazon_search": "smart solar garden lights",
+      "asin": "",
+      "link": "https://www.amazon.com/s?k=smart+solar+garden+lights&tag=monjur09-20"
+    }
+  ],
+  "youtube_id": "u5nnzJskCHk",
+  "page_url": "https://shop.pickixo.com/v/2026-12-01-ch16-smart-home-garden-devices/",
+  "clip": "https://shop.pickixo.com/clip/clips-2026-12-01/2026-12-01-ch16-smart-home-garden-devices.mp4",
+  "seconds": 31,
+  "image": "https://images.pexels.com/videos/36488337/pexels-photo-36488337.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+  "image_credit": "https://www.pexels.com/video/vibrant-bougainvillea-in-tropical-garden-36488337/"
+}

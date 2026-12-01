@@ -1,0 +1,46 @@
+{
+  "key": "2026-12-01-ch01-affordable-herb-and-produce-prep-kitchen",
+  "date": "2026-12-01",
+  "channel_id": "ch01",
+  "channel_name": "SolarPet Genius",
+  "niche": "Kitchen gadgets under $30",
+  "title": "Fresh Produce Prep Kitchen Tools Under $30",
+  "hook": "Fresh produce prep made super easy.",
+  "description": "Upgrade your produce preparation with these handy budget friendly kitchen tools that make prepping fresh ingredients a breeze.",
+  "items": [
+    {
+      "name": "Spiral vegetable slicer",
+      "benefit": "Quickly create fun vegetable noodles for dinners.",
+      "amazon_search": "spiral vegetable slicer",
+      "asin": "B0764HS4SL",
+      "link": "https://www.amazon.com/dp/B0764HS4SL?tag=monjur09-20"
+    },
+    {
+      "name": "Herb stripper tool",
+      "benefit": "Strip leafy herbs from stems in seconds.",
+      "amazon_search": "herb stripper tool",
+      "asin": "",
+      "link": "https://www.amazon.com/s?k=herb+stripper+tool&tag=monjur09-20"
+    },
+    {
+      "name": "Salad spinner",
+      "benefit": "Dry washed greens fast with one push.",
+      "amazon_search": "salad spinner",
+      "asin": "",
+      "link": "https://www.amazon.com/s?k=salad+spinner&tag=monjur09-20"
+    },
+    {
+      "name": "Berry wash bowl set",
+      "benefit": "Rinse and strain berries right at home.",
+      "amazon_search": "berry wash bowl set",
+      "asin": "",
+      "link": "https://www.amazon.com/s?k=berry+wash+bowl+set&tag=monjur09-20"
+    }
+  ],
+  "youtube_id": "Jg6pmv2tyFo",
+  "page_url": "https://shop.pickixo.com/v/2026-12-01-ch01-affordable-herb-and-produce-prep-kitchen/",
+  "clip": "https://shop.pickixo.com/clip/clips-2026-12-01/2026-12-01-ch01-affordable-herb-and-produce-prep-kitchen.mp4",
+  "seconds": 28,
+  "image": "https://images.pexels.com/videos/6666676/pexels-photo-6666676.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+  "image_credit": "https://www.pexels.com/video/chef-hands-picking-fresh-mint-leaves-6666676/"
+}
