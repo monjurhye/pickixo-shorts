@@ -1,0 +1,46 @@
+{
+  "key": "2026-12-01-ch06-daily-bathroom-routine-details",
+  "date": "2026-12-01",
+  "channel_id": "ch06",
+  "channel_name": "PetSolar Tracker",
+  "niche": "Bathroom finds",
+  "title": "Daily bathroom routine details",
+  "hook": "Upgrade your daily bathroom routine easily.",
+  "description": "Discover simple items that make your daily bathroom routine a little smoother and more convenient.",
+  "items": [
+    {
+      "name": "Toothbrush holder",
+      "benefit": "Keeps your counters clean and tidy.",
+      "amazon_search": "toothbrush holder",
+      "asin": "B0BWYN2LGW",
+      "link": "https://www.amazon.com/dp/B0BWYN2LGW?tag=monjur09-20"
+    },
+    {
+      "name": "Shower curtain hooks",
+      "benefit": "Slides smoothly every single morning.",
+      "amazon_search": "shower curtain hooks",
+      "asin": "B0GVSZ14B3",
+      "link": "https://www.amazon.com/dp/B0GVSZ14B3?tag=monjur09-20"
+    },
+    {
+      "name": "Soap dispenser",
+      "benefit": "Adds a neat look to sinks.",
+      "amazon_search": "glass soap dispenser",
+      "asin": "",
+      "link": "https://www.amazon.com/s?k=glass+soap+dispenser&tag=monjur09-20"
+    },
+    {
+      "name": "Cotton swab jar",
+      "benefit": "Stores small items within easy reach.",
+      "amazon_search": "cotton swab holder",
+      "asin": "",
+      "link": "https://www.amazon.com/s?k=cotton+swab+holder&tag=monjur09-20"
+    }
+  ],
+  "youtube_id": "F5ByLG2HCoc",
+  "page_url": "https://shop.pickixo.com/v/2026-12-01-ch06-daily-bathroom-routine-details/",
+  "clip": "https://shop.pickixo.com/clip/clips-2026-12-01/2026-12-01-ch06-daily-bathroom-routine-details.mp4",
+  "seconds": 27,
+  "image": "https://images.pexels.com/videos/9472840/pexels-photo-9472840.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+  "image_credit": "https://www.pexels.com/video/a-person-in-purple-gloves-is-cleaning-a-bathroom-sink-9472840/"
+}

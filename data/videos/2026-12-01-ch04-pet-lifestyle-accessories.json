@@ -1,0 +1,46 @@
+{
+  "key": "2026-12-01-ch04-pet-lifestyle-accessories",
+  "date": "2026-12-01",
+  "channel_id": "ch04",
+  "channel_name": "CampSolar Life",
+  "niche": "Pet gadgets",
+  "title": "4 Useful Pet Lifestyle Accessories on Amazon",
+  "hook": "Upgrade your daily pet routine instantly.",
+  "description": "Discover four helpful lifestyle accessories designed to make daily pet care easier and more convenient. Find these popular items on Amazon.",
+  "items": [
+    {
+      "name": "GPS pet tracker",
+      "benefit": "Keep your pet safe outdoors.",
+      "amazon_search": "GPS pet tracker",
+      "asin": "B0HMWBLVG7",
+      "link": "https://www.amazon.com/dp/B0HMWBLVG7?tag=monjur09-20"
+    },
+    {
+      "name": "Smart pet camera",
+      "benefit": "Check in while away.",
+      "amazon_search": "smart pet camera",
+      "asin": "B0HKG5NV4W",
+      "link": "https://www.amazon.com/dp/B0HKG5NV4W?tag=monjur09-20"
+    },
+    {
+      "name": "Pet water fountain",
+      "benefit": "Provides fresh flowing water daily.",
+      "amazon_search": "pet water fountain",
+      "asin": "",
+      "link": "https://www.amazon.com/s?k=pet+water+fountain&tag=monjur09-20"
+    },
+    {
+      "name": "Slow feeder bowl",
+      "benefit": "Encourages healthier eating habits.",
+      "amazon_search": "slow feeder dog bowl",
+      "asin": "",
+      "link": "https://www.amazon.com/s?k=slow+feeder+dog+bowl&tag=monjur09-20"
+    }
+  ],
+  "youtube_id": "MJNNc53sZT0",
+  "page_url": "https://shop.pickixo.com/v/2026-12-01-ch04-pet-lifestyle-accessories/",
+  "clip": "https://shop.pickixo.com/clip/clips-2026-12-01/2026-12-01-ch04-pet-lifestyle-accessories.mp4",
+  "seconds": 25,
+  "image": "https://images.pexels.com/videos/39417737/pexels-photo-39417737.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+  "image_credit": "https://www.pexels.com/video/happy-dog-playing-with-frisbee-in-sunny-park-39417737/"
+}

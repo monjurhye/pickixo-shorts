@@ -352,23 +352,39 @@
       "views": 140,
       "threads": "ok 18096493889701539",
       "bluesky": "ok at://did:plc:vho2xrhrfgivuma3idl2bm2u/app.bsky.feed.post/3n3kraijk7d2i"
+    },
+    "2026-11-28-ch12-car-sun-protection-essentials": {
+      "key": "2026-11-28-ch12-car-sun-protection-essentials",
+      "title": "Useful car sun protection essentials for summer",
+      "at": "2026-12-01T13:18:08Z",
+      "views": 126,
+      "threads": "ok 18065209619574119",
+      "bluesky": "ok at://did:plc:vho2xrhrfgivuma3idl2bm2u/app.bsky.feed.post/3n3mdjgxnqx24"
+    },
+    "2026-11-29-ch12-car-steering-wheel-and-dashboard-accesso": {
+      "key": "2026-11-29-ch12-car-steering-wheel-and-dashboard-accesso",
+      "title": "Useful car dashboard and steering wheel accessories",
+      "at": "2026-12-01T13:19:04Z",
+      "views": 124,
+      "threads": "ok 18110740460368039",
+      "bluesky": "ok at://did:plc:vho2xrhrfgivuma3idl2bm2u/app.bsky.feed.post/3n3mdkw4vov2c"
     }
   },
   "queue": {
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "keys": [
-      "2026-11-29-ch04-pet-enrichment-gear",
-      "2026-11-29-ch02-pet-lover-gift-finds-under-25",
-      "2026-11-28-ch04-pet-entertainment-finds",
-      "2026-11-28-ch06-relaxing-shower-accessories",
-      "2026-11-27-ch15-game-storage-and-display-essentials"
+      "2026-11-28-ch12-car-sun-protection-essentials",
+      "2026-11-29-ch12-car-steering-wheel-and-dashboard-accesso",
+      "2026-11-28-ch04-smart-pet-door-finds",
+      "2026-11-28-ch17-smart-travel-packing-and-luggage-organiz",
+      "2026-11-29-ch04-dog-dental-care-essentials"
     ],
     "views": {
-      "2026-11-29-ch04-pet-enrichment-gear": 241,
-      "2026-11-29-ch02-pet-lover-gift-finds-under-25": 187,
-      "2026-11-28-ch04-pet-entertainment-finds": 151,
-      "2026-11-28-ch06-relaxing-shower-accessories": 145,
-      "2026-11-27-ch15-game-storage-and-display-essentials": 140
+      "2026-11-28-ch12-car-sun-protection-essentials": 126,
+      "2026-11-29-ch12-car-steering-wheel-and-dashboard-accesso": 124,
+      "2026-11-28-ch04-smart-pet-door-finds": 123,
+      "2026-11-28-ch17-smart-travel-packing-and-luggage-organiz": 109,
+      "2026-11-29-ch04-dog-dental-care-essentials": 105
     }
   }
 }

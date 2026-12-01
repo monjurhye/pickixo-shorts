@@ -1,0 +1,46 @@
+{
+  "key": "2026-12-01-ch16-smart-home-monitoring-gear",
+  "date": "2026-12-01",
+  "channel_id": "ch16",
+  "channel_name": "Glow Gadgets",
+  "niche": "Smart home",
+  "title": "Smart home monitoring gear for peace of mind",
+  "hook": "Keep an eye on your spaces easily",
+  "description": "Discover smart monitoring devices that help you keep track of your home environment effortlessly. Find all these items linked below.",
+  "items": [
+    {
+      "name": "Smart door lock",
+      "benefit": "Keyless entry for your front door",
+      "amazon_search": "smart door lock",
+      "asin": "B0DKWXLR85",
+      "link": "https://www.amazon.com/dp/B0DKWXLR85?tag=monjur09-20"
+    },
+    {
+      "name": "Smart motion sensor",
+      "benefit": "Detects movement anywhere in rooms",
+      "amazon_search": "smart motion sensor",
+      "asin": "B0H2F7THWZ",
+      "link": "https://www.amazon.com/dp/B0H2F7THWZ?tag=monjur09-20"
+    },
+    {
+      "name": "Smart window sensor",
+      "benefit": "Alerts you when glass opens",
+      "amazon_search": "smart window sensor",
+      "asin": "",
+      "link": "https://www.amazon.com/s?k=smart+window+sensor&tag=monjur09-20"
+    },
+    {
+      "name": "Smart water leak detector",
+      "benefit": "Catches plumbing leaks early on",
+      "amazon_search": "smart water leak detector",
+      "asin": "",
+      "link": "https://www.amazon.com/s?k=smart+water+leak+detector&tag=monjur09-20"
+    }
+  ],
+  "youtube_id": "A853yVyjEwI",
+  "page_url": "https://shop.pickixo.com/v/2026-12-01-ch16-smart-home-monitoring-gear/",
+  "clip": "https://shop.pickixo.com/clip/clips-2026-12-01/2026-12-01-ch16-smart-home-monitoring-gear.mp4",
+  "seconds": 27,
+  "image": "https://images.pexels.com/videos/34292915/pexels-photo-34292915.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+  "image_credit": "https://www.pexels.com/video/modern-living-room-with-minimalist-decor-34292915/"
+}

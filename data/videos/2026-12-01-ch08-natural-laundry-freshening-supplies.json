@@ -1,0 +1,46 @@
+{
+  "key": "2026-12-01-ch08-natural-laundry-freshening-supplies",
+  "date": "2026-12-01",
+  "channel_id": "ch08",
+  "channel_name": "SolarPet Trail",
+  "niche": "Laundry & cleaning",
+  "title": "Natural Laundry Freshening Supplies",
+  "hook": "Keep your clothes smelling naturally fresh.",
+  "description": "Discover simple natural laundry supplies that help keep your clothes feeling soft and smelling fresh every day.",
+  "items": [
+    {
+      "name": "Wool dryer balls",
+      "benefit": "Softens fabrics naturally without harsh chemicals.",
+      "amazon_search": "wool dryer balls",
+      "asin": "",
+      "link": "https://www.amazon.com/s?k=wool+dryer+balls&tag=monjur09-20"
+    },
+    {
+      "name": "Liquid laundry detergent",
+      "benefit": "Cleans deeply while leaving a subtle scent.",
+      "amazon_search": "liquid laundry detergent",
+      "asin": "B0864N3WPL",
+      "link": "https://www.amazon.com/dp/B0864N3WPL?tag=monjur09-20"
+    },
+    {
+      "name": "Lavender linen spray",
+      "benefit": "Adds a calming scent to fresh linens.",
+      "amazon_search": "lavender linen spray",
+      "asin": "",
+      "link": "https://www.amazon.com/s?k=lavender+linen+spray&tag=monjur09-20"
+    },
+    {
+      "name": "Mesh laundry bags",
+      "benefit": "Protects delicate garments during the wash cycle.",
+      "amazon_search": "mesh laundry bags",
+      "asin": "",
+      "link": "https://www.amazon.com/s?k=mesh+laundry+bags&tag=monjur09-20"
+    }
+  ],
+  "youtube_id": "RwTX_mcZpNU",
+  "page_url": "https://shop.pickixo.com/v/2026-12-01-ch08-natural-laundry-freshening-supplies/",
+  "clip": "https://shop.pickixo.com/clip/clips-2026-12-01/2026-12-01-ch08-natural-laundry-freshening-supplies.mp4",
+  "seconds": 30,
+  "image": "https://images.pexels.com/videos/7429275/pexels-photo-7429275.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+  "image_credit": "https://www.pexels.com/video/woman-fixing-her-clothes-while-listening-to-music-7429275/"
+}
