@@ -29,7 +29,8 @@
         "Sandwich making kitchen gadgets under $30",
         "Affordable snack making kitchen gadgets under $30",
         "Affordable hosting and party kitchen tools under $30",
-        "Affordable soup and stew kitchen tools under $30"
+        "Affordable soup and stew kitchen tools under $30",
+        "Affordable baking and pastry kitchen tools under $30"
       ],
       "used_clips": [
         "5823682",
@@ -112,7 +113,10 @@
         "30676248",
         "40909650",
         "28991690",
-        "37876542"
+        "37876542",
+        "27979668",
+        "6211538",
+        "5899933"
       ],
       "upload_errors": 0,
       "auto_disabled": false,
@@ -159,7 +163,8 @@
         "Cozy bedroom gift finds under 25",
         "Hobbyist gift finds under 25",
         "Cozy living room gift finds under 25",
-        "Yoga and mindfulness gift finds under 25"
+        "Yoga and mindfulness gift finds under 25",
+        "Cozy winter gift finds under 25"
       ],
       "used_clips": [
         "7316029",
@@ -236,16 +241,15 @@
         "35426476",
         "7521958",
         "4323391",
-        "4327271"
+        "4327271",
+        "19343292",
+        "35450521",
+        "6305996"
       ],
       "upload_errors": 0,
       "auto_disabled": false,
       "last_error": "",
       "used_asins": [
-        "B07CVPZJTV",
-        "B000S5VEG6",
-        "B0158EQJSY",
-        "B0D9M2D3HY",
         "B0GH2F3QLG",
         "B000S5VEG6",
         "B07CVPZJTV",
@@ -281,7 +285,11 @@
         "B000S5VEG6",
         "B0158EQJSY",
         "B07CVPZJTV",
-        "B0GH2F3QLG"
+        "B0GH2F3QLG",
+        "B0158EQJSY",
+        "B000S5VEG6",
+        "B0GH2F3QLG",
+        "B07CVPZJTV"
       ]
     },
     "ch03": {
@@ -315,7 +323,8 @@
         "Home utility and linen closet storage essentials",
         "Attic and seasonal storage solutions",
         "Backyard shed storage essentials",
-        "Creative home display and storage solutions"
+        "Creative home display and storage solutions",
+        "Smart home drop zone accessories"
       ],
       "used_clips": [
         "6264889",
@@ -404,7 +413,10 @@
         "9462896",
         "34237027",
         "37252343",
-        "7695754"
+        "7695754",
+        "41352466",
+        "19933086",
+        "17551143"
       ],
       "upload_errors": 0,
       "auto_disabled": false,
@@ -480,7 +492,8 @@
         "Pet training aids",
         "Pet enrichment gear",
         "Smart pet camera",
-        "Pet lifestyle accessories"
+        "Pet lifestyle accessories",
+        "Pet comfort and anxiety relief gear"
       ],
       "used_clips": [
         "39936356",
@@ -563,7 +576,10 @@
         "5481012",
         "39417737",
         "31500738",
-        "36461289"
+        "36461289",
+        "9581318",
+        "41127604",
+        "31916188"
       ],
       "upload_errors": 0,
       "auto_disabled": false,
@@ -611,7 +627,8 @@
         "Chai tea preparation gear",
         "Turkish coffee brewing tools",
         "Unique manual coffee grinders",
-        "Creative milk frothing accessories"
+        "Creative milk frothing accessories",
+        "Reusable coffee filter gear"
       ],
       "used_clips": [
         "8286870",
@@ -700,12 +717,16 @@
         "27917040",
         "13737095",
         "36518904",
-        "10907636"
+        "10907636",
+        "8004738",
+        "20376169",
+        "40047525"
       ],
       "upload_errors": 0,
       "auto_disabled": false,
       "last_error": "",
       "used_asins": [
+        "B0GH2F3QLG",
         "B0GH2F3QLG",
         "B0GH2F3QLG",
         "B0GH2F3QLG",
@@ -747,7 +768,8 @@
         "Bathroom sink accessories",
         "Effortless bathroom convenience items",
         "Shower accessories",
-        "Daily bathroom routine details"
+        "Daily bathroom routine details",
+        "Compact bathroom solutions"
       ],
       "used_clips": [
         "6845752",
@@ -830,7 +852,10 @@
         "9155064",
         "9472840",
         "6622683",
-        "9472847"
+        "9472847",
+        "7086601",
+        "40187004",
+        "34236997"
       ],
       "upload_errors": 0,
       "auto_disabled": false,
@@ -868,7 +893,9 @@
         "B0GVSZ14B3",
         "B0BWYN2LGW",
         "B0BWYN2LGW",
-        "B0GVSZ14B3"
+        "B0GVSZ14B3",
+        "B0GVSZ14B3",
+        "B0BWYN2LGW"
       ]
     },
     "ch07": {
@@ -900,7 +927,8 @@
         "Composting and soil care supplies",
         "Botanical watering globes",
         "Botanical pruning tools",
-        "Outdoor planters"
+        "Outdoor planters",
+        "Botanical trellis and plant support finds"
       ],
       "used_clips": [
         "36623154",
@@ -983,7 +1011,10 @@
         "9384649",
         "40187583",
         "7102434",
-        "26886080"
+        "26886080",
+        "28911471",
+        "6508927",
+        "28911470"
       ],
       "upload_errors": 0,
       "auto_disabled": false,
@@ -1018,7 +1049,8 @@
         "Carpet and upholstery refresh tools",
         "House cleaning caddy tools",
         "Effortless surface dusting tools",
-        "Natural laundry freshening supplies"
+        "Natural laundry freshening supplies",
+        "Hanger upgrades for closet care"
       ],
       "used_clips": [
         "29454150",
@@ -1098,7 +1130,10 @@
         "9462891",
         "7429275",
         "5901658",
-        "9142396"
+        "9142396",
+        "37356839",
+        "9146503",
+        "8454998"
       ],
       "upload_errors": 0,
       "auto_disabled": false,
@@ -1144,7 +1179,8 @@
         "Skincare application accessories",
         "Natural Nail Care Finds",
         "Effortless Vanity Accessories",
-        "Volume Boosting Hair Tools"
+        "Volume Boosting Hair Tools",
+        "Exfoliating and Refreshing Body Scrubber Finds"
       ],
       "used_clips": [
         "8479086",
@@ -1233,7 +1269,10 @@
         "7852600",
         "7938958",
         "12322786",
-        "8331814"
+        "8331814",
+        "9155283",
+        "40187004",
+        "9166287"
       ],
       "upload_errors": 0,
       "auto_disabled": false,
@@ -1278,7 +1317,8 @@
         "Home Gym Sound Proofing",
         "Home Gym Kettlebells and Weights",
         "Home Gym Recovery and Massage Gear",
-        "Home Gym Stretching and Flexibility Equipment"
+        "Home Gym Stretching and Flexibility Equipment",
+        "Home Gym Odor Control and Freshness"
       ],
       "used_clips": [
         "8027444",
@@ -1367,7 +1407,10 @@
         "6246148",
         "6689857",
         "7901185",
-        "6689862"
+        "6689862",
+        "6767726",
+        "8027442",
+        "8171388"
       ],
       "upload_errors": 0,
       "auto_disabled": false,
@@ -1412,7 +1455,8 @@
         "Baby Nursery Clean-up and Waste Management",
         "Baby milestone and photo props",
         "Baby stroller organization and travel storage",
-        "Baby Nursery Security and Monitoring Finds"
+        "Baby Nursery Security and Monitoring Finds",
+        "Baby Nursery Furniture And Seating"
       ],
       "used_clips": [
         "7508453",
@@ -1504,7 +1548,10 @@
         "37368574",
         "7508455",
         "7509037",
-        "7508624"
+        "7508624",
+        "7883974",
+        "7494858",
+        "33246110"
       ],
       "upload_errors": 0,
       "auto_disabled": false,
@@ -1547,7 +1594,8 @@
         "Car console organization finds",
         "Car fragrance and air freshener finds",
         "Car key and wallet organization finds",
-        "Car headrest organization and storage finds"
+        "Car headrest organization and storage finds",
+        "Car visor storage and organization"
       ],
       "used_clips": [
         "10385810",
@@ -1633,7 +1681,10 @@
         "9518194",
         "32010551",
         "32010527",
-        "5355331"
+        "5355331",
+        "36067582",
+        "15291653",
+        "13229385"
       ],
       "upload_errors": 0,
       "auto_disabled": false,
@@ -1684,7 +1735,8 @@
         "Backpacking water filtration and hydration",
         "Scenic hiking gear",
         "Campsite relaxing finds",
-        "Backcountry trail energy and nutrition"
+        "Backcountry trail energy and nutrition",
+        "Backpacking morning routine gear"
       ],
       "used_clips": [
         "40425618",
@@ -1776,12 +1828,16 @@
         "40168246",
         "20089504",
         "34486066",
-        "35495624"
+        "35495624",
+        "34689939",
+        "30313249",
+        "11880218"
       ],
       "upload_errors": 0,
       "auto_disabled": false,
       "last_error": "",
       "used_asins": [
+        "B09VF61RDX",
         "B09VF61RDX",
         "B09VF61RDX",
         "B09VF61RDX",
@@ -1821,7 +1877,8 @@
         "Quiet study nook book storage",
         "Home office paper organization finds",
         "Study station lighting and comfort items",
-        "Study area focus tools"
+        "Study area focus tools",
+        "Desk organization trays and accessories"
       ],
       "used_clips": [
         "10567473",
@@ -1895,7 +1952,10 @@
         "6764598",
         "29582652",
         "8052001",
-        "8342849"
+        "8342849",
+        "10568255",
+        "7744332",
+        "9462894"
       ],
       "upload_errors": 0,
       "auto_disabled": false,
@@ -1923,6 +1983,9 @@
         "B0FCRPVYCG",
         "B0GXVKFJXR",
         "B0FCRPVYCG",
+        "B0GXVKFJXR",
+        "B0FCRPVYCG",
+        "B0D9M2D3HY",
         "B0GXVKFJXR",
         "B0FCRPVYCG",
         "B0D9M2D3HY",
@@ -1957,7 +2020,8 @@
         "Gaming controller and headset desktop display stands",
         "PC gaming desk upgrades",
         "Game room maintenance and cleaning essentials",
-        "Gaming keyboard and mouse desk essentials"
+        "Gaming keyboard and mouse desk essentials",
+        "Game room sound absorption panels"
       ],
       "used_clips": [
         "8128344",
@@ -2037,7 +2101,10 @@
         "6177766",
         "28400001",
         "6374594",
-        "7710338"
+        "7710338",
+        "17041569",
+        "14054600",
+        "6263194"
       ],
       "upload_errors": 0,
       "auto_disabled": false,
@@ -2111,7 +2178,8 @@
         "Smart home audio setups",
         "Smart home living room entertainment gadgets",
         "Smart home morning routine devices",
-        "Smart home monitoring gear"
+        "Smart home monitoring gear",
+        "Smart home cleaning devices"
       ],
       "used_clips": [
         "37522021",
@@ -2194,7 +2262,10 @@
         "15863264",
         "34292915",
         "31502841",
-        "7938989"
+        "7938989",
+        "37296795",
+        "37522012",
+        "36030667"
       ],
       "upload_errors": 0,
       "auto_disabled": false,
@@ -2272,7 +2343,8 @@
         "Smart hiking and trail travel gear",
         "Smart family road trip entertainment and organization finds",
         "Smart train and subway travel finds",
-        "Tourist photography and memory capture gear"
+        "Tourist photography and memory capture gear",
+        "Smart outdoor camping travel gear"
       ],
       "used_clips": [
         "9142400",
@@ -2358,13 +2430,15 @@
         "35833553",
         "29035454",
         "32486336",
-        "34915051"
+        "34915051",
+        "5994910",
+        "29287369",
+        "35732926"
       ],
       "upload_errors": 0,
       "auto_disabled": false,
       "last_error": "",
       "used_asins": [
-        "B0FWJ1HGRS",
         "B09BCK25P9",
         "B0FJN3BTPV",
         "B0H4F948ZM",
@@ -2401,6 +2475,8 @@
         "B0FJN3BTPV",
         "B0FWJ1HGRS",
         "B09BCK25P9",
+        "B0FJN3BTPV",
+        "B0H4F948ZM",
         "B0FJN3BTPV",
         "B0H4F948ZM"
       ]
@@ -2435,7 +2511,8 @@
         "Kinetic sand and tactile modeling items",
         "Classic board games for kids",
         "Active play gear for kids",
-        "Creative art supplies for kids"
+        "Creative art supplies for kids",
+        "Stem learning toys for kids"
       ],
       "used_clips": [
         "3682357",
@@ -2524,7 +2601,10 @@
         "6168628",
         "7098320",
         "6996773",
-        "6183341"
+        "6183341",
+        "7313176",
+        "6952627",
+        "5894605"
       ],
       "upload_errors": 0,
       "auto_disabled": false,
@@ -2592,7 +2672,8 @@
         "Pastry finishing and dusting tools",
         "Puff pastry and pie crust tools",
         "Baking sheet pans and cooling racks",
-        "Bread slicing and serving tools"
+        "Bread slicing and serving tools",
+        "Muffin and cupcake baking gear"
       ],
       "used_clips": [
         "34771925",
@@ -2660,7 +2741,10 @@
         "5453401",
         "8421332",
         "28739315",
-        "10312830"
+        "10312830",
+        "7964860",
+        "8870909",
+        "7525487"
       ],
       "upload_errors": 0,
       "auto_disabled": false,
@@ -2675,6 +2759,8 @@
         "B084KQZ49Z",
         "B0H2WFBSBK",
         "B0H2WFBSBK",
+        "B0H2WFBSBK",
+        "B084KQZ49Z",
         "B0H2WFBSBK",
         "B084KQZ49Z",
         "B0H2WFBSBK",
@@ -2709,7 +2795,8 @@
         "Bedroom morning climate and air comfort essentials",
         "Bedroom aesthetic wall and accent finds",
         "Bedroom floor and pathway comfort",
-        "Bedroom comfort and mattress accessories"
+        "Bedroom comfort and mattress accessories",
+        "Bedroom aesthetic plant and green finds"
       ],
       "used_clips": [
         "3713695",
@@ -2789,7 +2876,10 @@
         "8539660",
         "34563819",
         "39443771",
-        "10554785"
+        "10554785",
+        "8210729",
+        "5824187",
+        "5852487"
       ],
       "upload_errors": 0,
       "auto_disabled": false,

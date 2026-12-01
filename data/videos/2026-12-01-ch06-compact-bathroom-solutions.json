@@ -1,0 +1,46 @@
+{
+  "key": "2026-12-01-ch06-compact-bathroom-solutions",
+  "date": "2026-12-01",
+  "channel_id": "ch06",
+  "channel_name": "PetSolar Tracker",
+  "niche": "Bathroom finds",
+  "title": "Compact bathroom solutions from Amazon",
+  "hook": "Make small spaces work better",
+  "description": "Discover simple ways to maximize space in a smaller bathroom.",
+  "items": [
+    {
+      "name": "Shower curtain hooks",
+      "benefit": "Smooth gliding and secure hanging",
+      "amazon_search": "shower curtain hooks",
+      "asin": "B0GVSZ14B3",
+      "link": "https://www.amazon.com/dp/B0GVSZ14B3?tag=monjur09-20"
+    },
+    {
+      "name": "Toothbrush holder",
+      "benefit": "Keeps counters neat and dry",
+      "amazon_search": "toothbrush holder",
+      "asin": "B0BWYN2LGW",
+      "link": "https://www.amazon.com/dp/B0BWYN2LGW?tag=monjur09-20"
+    },
+    {
+      "name": "Over door towel rack",
+      "benefit": "Adds instant hanging space",
+      "amazon_search": "over door towel rack",
+      "asin": "",
+      "link": "https://www.amazon.com/s?k=over+door+towel+rack&tag=monjur09-20"
+    },
+    {
+      "name": "Suction corner basket",
+      "benefit": "Extra storage without drilling",
+      "amazon_search": "suction corner basket",
+      "asin": "",
+      "link": "https://www.amazon.com/s?k=suction+corner+basket&tag=monjur09-20"
+    }
+  ],
+  "youtube_id": "PrvZ0U6_YR8",
+  "page_url": "https://shop.pickixo.com/v/2026-12-01-ch06-compact-bathroom-solutions/",
+  "clip": "https://shop.pickixo.com/clip/clips-2026-12-01/2026-12-01-ch06-compact-bathroom-solutions.mp4",
+  "seconds": 25,
+  "image": "https://images.pexels.com/videos/7086601/pexels-photo-7086601.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+  "image_credit": "https://www.pexels.com/video/a-brother-and-sister-playing-in-a-bathroom-7086601/"
+}

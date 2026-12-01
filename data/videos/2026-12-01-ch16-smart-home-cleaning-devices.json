@@ -1,0 +1,46 @@
+{
+  "key": "2026-12-01-ch16-smart-home-cleaning-devices",
+  "date": "2026-12-01",
+  "channel_id": "ch16",
+  "channel_name": "Glow Gadgets",
+  "niche": "Smart home",
+  "title": "Smart home cleaning essentials",
+  "hook": "Upgrade your cleaning routine at home.",
+  "description": "Discover these smart home cleaning devices designed to make daily chores simpler and more efficient.",
+  "items": [
+    {
+      "name": "Robot vacuum cleaner",
+      "benefit": "Cleans floors automatically on a schedule.",
+      "amazon_search": "robot vacuum cleaner",
+      "asin": "",
+      "link": "https://www.amazon.com/s?k=robot+vacuum+cleaner&tag=monjur09-20"
+    },
+    {
+      "name": "Smart window cleaner",
+      "benefit": "Reaches difficult glass without extra effort.",
+      "amazon_search": "smart window cleaning robot",
+      "asin": "",
+      "link": "https://www.amazon.com/s?k=smart+window+cleaning+robot&tag=monjur09-20"
+    },
+    {
+      "name": "Automatic mop",
+      "benefit": "Keeps hard floors spotless every day.",
+      "amazon_search": "automatic robotic mop",
+      "asin": "",
+      "link": "https://www.amazon.com/s?k=automatic+robotic+mop&tag=monjur09-20"
+    },
+    {
+      "name": "Smart trash can",
+      "benefit": "Opens automatically for touchless convenience.",
+      "amazon_search": "smart motion sensor trash can",
+      "asin": "",
+      "link": "https://www.amazon.com/s?k=smart+motion+sensor+trash+can&tag=monjur09-20"
+    }
+  ],
+  "youtube_id": "WN-H-E8p80U",
+  "page_url": "https://shop.pickixo.com/v/2026-12-01-ch16-smart-home-cleaning-devices/",
+  "clip": "https://shop.pickixo.com/clip/clips-2026-12-01/2026-12-01-ch16-smart-home-cleaning-devices.mp4",
+  "seconds": 29,
+  "image": "https://images.pexels.com/videos/37296795/pexels-photo-37296795.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+  "image_credit": "https://www.pexels.com/video/modern-minimalist-black-and-white-living-room-37296795/"
+}
