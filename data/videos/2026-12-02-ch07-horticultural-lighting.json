@@ -1,0 +1,46 @@
+{
+  "key": "2026-12-02-ch07-horticultural-lighting",
+  "date": "2026-12-02",
+  "channel_id": "ch07",
+  "channel_name": "SmartPet Solar",
+  "niche": "Plant & garden",
+  "title": "Plant growth lighting essentials",
+  "hook": "Give your indoor plants more light",
+  "description": "Discover helpful lighting options to keep your indoor plants thriving year-round.",
+  "items": [
+    {
+      "name": "LED grow light bulb",
+      "benefit": "Fits standard lamps for easy plant lighting",
+      "amazon_search": "LED grow light bulb",
+      "asin": "",
+      "link": "https://www.amazon.com/s?k=LED+grow+light+bulb&tag=monjur09-20"
+    },
+    {
+      "name": "Grow light strip",
+      "benefit": "Mounts easily under shelves and cabinets",
+      "amazon_search": "LED grow light strip for indoor plants",
+      "asin": "",
+      "link": "https://www.amazon.com/s?k=LED+grow+light+strip+for+indoor+plants&tag=monjur09-20"
+    },
+    {
+      "name": "Standing grow light",
+      "benefit": "Adjustable height for larger potted plants",
+      "amazon_search": "standing grow light with tripod",
+      "asin": "",
+      "link": "https://www.amazon.com/s?k=standing+grow+light+with+tripod&tag=monjur09-20"
+    },
+    {
+      "name": "Halo plant light",
+      "benefit": "Stakes directly into small pot soil",
+      "amazon_search": "halo plant light for indoor plants",
+      "asin": "",
+      "link": "https://www.amazon.com/s?k=halo+plant+light+for+indoor+plants&tag=monjur09-20"
+    }
+  ],
+  "youtube_id": "7ZWnCll7YIM",
+  "page_url": "https://shop.pickixo.com/v/2026-12-02-ch07-horticultural-lighting/",
+  "clip": "https://shop.pickixo.com/clip/clips-2026-12-02/2026-12-02-ch07-horticultural-lighting.mp4",
+  "seconds": 28,
+  "image": "https://images.pexels.com/videos/32577330/pexels-photo-32577330.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+  "image_credit": "https://www.pexels.com/video/potted-green-plant-by-sunlit-window-sill-32577330/"
+}

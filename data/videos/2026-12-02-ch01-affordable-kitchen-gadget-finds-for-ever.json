@@ -1,0 +1,46 @@
+{
+  "key": "2026-12-02-ch01-affordable-kitchen-gadget-finds-for-ever",
+  "date": "2026-12-02",
+  "channel_id": "ch01",
+  "channel_name": "SolarPet Genius",
+  "niche": "Kitchen gadgets under $30",
+  "title": "Useful kitchen gadgets for everyday cooking",
+  "hook": "Upgrade your daily cooking routine easily.",
+  "description": "Discover these handy kitchen gadgets designed to make everyday cooking simpler and more enjoyable. Check out the link below to find them on Amazon.",
+  "items": [
+    {
+      "name": "Spiral vegetable slicer",
+      "benefit": "Creates fun noodles from zucchini and carrots.",
+      "amazon_search": "spiral vegetable slicer",
+      "asin": "B0764HS4SL",
+      "link": "https://www.amazon.com/dp/B0764HS4SL?tag=monjur09-20"
+    },
+    {
+      "name": "Manual garlic press",
+      "benefit": "Minces garlic cloves with simple hand pressure.",
+      "amazon_search": "manual garlic press",
+      "asin": "",
+      "link": "https://www.amazon.com/s?k=manual+garlic+press&tag=monjur09-20"
+    },
+    {
+      "name": "Digital meat thermometer",
+      "benefit": "Ensures meat reaches the right internal temperature.",
+      "amazon_search": "digital meat thermometer",
+      "asin": "",
+      "link": "https://www.amazon.com/s?k=digital+meat+thermometer&tag=monjur09-20"
+    },
+    {
+      "name": "Stainless steel whisk",
+      "benefit": "Mixes batters and sauces smoothly every time.",
+      "amazon_search": "stainless steel whisk",
+      "asin": "",
+      "link": "https://www.amazon.com/s?k=stainless+steel+whisk&tag=monjur09-20"
+    }
+  ],
+  "youtube_id": "pr5pf7Epa3c",
+  "page_url": "https://shop.pickixo.com/v/2026-12-02-ch01-affordable-kitchen-gadget-finds-for-ever/",
+  "clip": "https://shop.pickixo.com/clip/clips-2026-12-02/2026-12-02-ch01-affordable-kitchen-gadget-finds-for-ever.mp4",
+  "seconds": 31,
+  "image": "https://images.pexels.com/videos/9001860/adult-baking-breakfast-chef-9001860.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+  "image_credit": "https://www.pexels.com/video/woman-preparing-food-at-home-9001860/"
+}
