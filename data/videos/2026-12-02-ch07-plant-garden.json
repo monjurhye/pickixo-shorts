@@ -1,0 +1,46 @@
+{
+  "key": "2026-12-02-ch07-plant-garden",
+  "date": "2026-12-02",
+  "channel_id": "ch07",
+  "channel_name": "SmartPet Solar",
+  "niche": "Plant & garden",
+  "title": "Plant & garden greenhouse accessories",
+  "hook": "Keep your plants thriving indoors",
+  "description": "Discover useful accessories to help your indoor plants and seedlings grow strong all year round.",
+  "items": [
+    {
+      "name": "Mini portable greenhouse",
+      "benefit": "Protects delicate seedlings from harsh weather.",
+      "amazon_search": "mini portable greenhouse",
+      "asin": "",
+      "link": "https://www.amazon.com/s?k=mini+portable+greenhouse&tag=monjur09-20"
+    },
+    {
+      "name": "Digital hygrometer thermometer",
+      "benefit": "Monitors humidity levels for optimal growth.",
+      "amazon_search": "digital hygrometer thermometer",
+      "asin": "",
+      "link": "https://www.amazon.com/s?k=digital+hygrometer+thermometer&tag=monjur09-20"
+    },
+    {
+      "name": "Seedling heat mat",
+      "benefit": "Provides consistent warmth for faster germination.",
+      "amazon_search": "seedling heat mat",
+      "asin": "",
+      "link": "https://www.amazon.com/s?k=seedling+heat+mat&tag=monjur09-20"
+    },
+    {
+      "name": "Plant growing lights",
+      "benefit": "Supplies essential spectrum for indoor plants.",
+      "amazon_search": "plant growing lights",
+      "asin": "",
+      "link": "https://www.amazon.com/s?k=plant+growing+lights&tag=monjur09-20"
+    }
+  ],
+  "youtube_id": "iybQsyF6dec",
+  "page_url": "https://shop.pickixo.com/v/2026-12-02-ch07-plant-garden/",
+  "clip": "https://shop.pickixo.com/clip/clips-2026-12-02/2026-12-02-ch07-plant-garden.mp4",
+  "seconds": 30,
+  "image": "https://images.pexels.com/videos/31243684/botanic-garden-chicago-conservatory-garfield-conservatory-31243684.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+  "image_credit": "https://www.pexels.com/video/exploring-lush-greenhouse-at-garfield-park-31243684/"
+}

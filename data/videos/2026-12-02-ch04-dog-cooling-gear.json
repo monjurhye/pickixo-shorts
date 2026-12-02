@@ -1,0 +1,46 @@
+{
+  "key": "2026-12-02-ch04-dog-cooling-gear",
+  "date": "2026-12-02",
+  "channel_id": "ch04",
+  "channel_name": "CampSolar Life",
+  "niche": "Pet gadgets",
+  "title": "4 Dog Cooling Gear Essentials for Summer",
+  "hook": "Keep your dog cool all summer!",
+  "description": "Discover these useful dog cooling essentials to help your furry friend stay comfortable during warm weather. Find them easily on Amazon.",
+  "items": [
+    {
+      "name": "Dog cooling mat",
+      "benefit": "Activates with pressure to chill instantly.",
+      "amazon_search": "dog cooling mat",
+      "asin": "",
+      "link": "https://www.amazon.com/s?k=dog+cooling+mat&tag=monjur09-20"
+    },
+    {
+      "name": "Pet cooling vest",
+      "benefit": "Soak in water for cool walks.",
+      "amazon_search": "pet cooling vest",
+      "asin": "",
+      "link": "https://www.amazon.com/s?k=pet+cooling+vest&tag=monjur09-20"
+    },
+    {
+      "name": "Elevated dog bed",
+      "benefit": "Allows airflow underneath to prevent overheating.",
+      "amazon_search": "elevated dog bed",
+      "asin": "",
+      "link": "https://www.amazon.com/s?k=elevated+dog+bed&tag=monjur09-20"
+    },
+    {
+      "name": "Dog water fountain",
+      "benefit": "Provides fresh filtered water all day.",
+      "amazon_search": "dog water fountain",
+      "asin": "",
+      "link": "https://www.amazon.com/s?k=dog+water+fountain&tag=monjur09-20"
+    }
+  ],
+  "youtube_id": "9rC_v18_V0s",
+  "page_url": "https://shop.pickixo.com/v/2026-12-02-ch04-dog-cooling-gear/",
+  "clip": "https://shop.pickixo.com/clip/clips-2026-12-02/2026-12-02-ch04-dog-cooling-gear.mp4",
+  "seconds": 27,
+  "image": "https://images.pexels.com/videos/40430779/blak-white-camera-motion-cute-dog-dog-40430779.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+  "image_credit": "https://www.pexels.com/video/peaceful-rest-of-a-siberian-husky-indoors-40430779/"
+}
