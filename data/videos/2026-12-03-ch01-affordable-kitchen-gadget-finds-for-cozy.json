@@ -1,0 +1,46 @@
+{
+  "key": "2026-12-03-ch01-affordable-kitchen-gadget-finds-for-cozy",
+  "date": "2026-12-03",
+  "channel_id": "ch01",
+  "channel_name": "SolarPet Genius",
+  "niche": "Kitchen gadgets under $30",
+  "title": "Cozy weekend kitchen finds under $30",
+  "hook": "Easy kitchen gadgets for cozy weekends",
+  "description": "Discover simple and affordable kitchen gadgets that make weekend cooking fun and relaxing. Find these items easily on Amazon.",
+  "items": [
+    {
+      "name": "Spiral vegetable slicer",
+      "benefit": "Makes fun noodles from fresh zucchini",
+      "amazon_search": "spiral vegetable slicer",
+      "asin": "B0764HS4SL",
+      "link": "https://www.amazon.com/dp/B0764HS4SL?tag=monjur09-20"
+    },
+    {
+      "name": "Mini waffle maker",
+      "benefit": "Bakes single portions in minutes",
+      "amazon_search": "mini waffle maker",
+      "asin": "",
+      "link": "https://www.amazon.com/s?k=mini+waffle+maker&tag=monjur09-20"
+    },
+    {
+      "name": "Manual dough blender",
+      "benefit": "Cuts butter into flour smoothly",
+      "amazon_search": "pastry blender for baking",
+      "asin": "",
+      "link": "https://www.amazon.com/s?k=pastry+blender+for+baking&tag=monjur09-20"
+    },
+    {
+      "name": "Silicone baking mat",
+      "benefit": "Prevents cookies from sticking easily",
+      "amazon_search": "silicone baking mat set",
+      "asin": "",
+      "link": "https://www.amazon.com/s?k=silicone+baking+mat+set&tag=monjur09-20"
+    }
+  ],
+  "youtube_id": "FwAeG8P9B0I",
+  "page_url": "https://shop.pickixo.com/v/2026-12-03-ch01-affordable-kitchen-gadget-finds-for-cozy/",
+  "clip": "https://shop.pickixo.com/clip/clips-2026-12-03/2026-12-03-ch01-affordable-kitchen-gadget-finds-for-cozy.mp4",
+  "seconds": 27,
+  "image": "https://images.pexels.com/videos/3704908/pexels-photo-3704908.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+  "image_credit": "https://www.pexels.com/video/a-man-cooking-is-checking-the-sides-of-pancakes-if-done-3704908/"
+}

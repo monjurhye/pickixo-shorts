@@ -1,0 +1,46 @@
+{
+  "key": "2026-12-03-ch04-smart-pet-lifestyle-essentials",
+  "date": "2026-12-03",
+  "channel_id": "ch04",
+  "channel_name": "CampSolar Life",
+  "niche": "Pet gadgets",
+  "title": "Smart Pet Lifestyle Essentials",
+  "hook": "Upgrade your pet daily routine with these.",
+  "description": "Discover these smart pet lifestyle essentials designed to make daily pet care easier and more convenient for owners.",
+  "items": [
+    {
+      "name": "Self-cleaning litter box",
+      "benefit": "Keeps the litter box fresh automatically.",
+      "amazon_search": "self cleaning litter box",
+      "asin": "B0CSKBWBF6",
+      "link": "https://www.amazon.com/dp/B0CSKBWBF6?tag=monjur09-20"
+    },
+    {
+      "name": "Smart pet camera",
+      "benefit": "Check on your pets from anywhere.",
+      "amazon_search": "smart pet camera with phone app",
+      "asin": "B0HKG5NV4W",
+      "link": "https://www.amazon.com/dp/B0HKG5NV4W?tag=monjur09-20"
+    },
+    {
+      "name": "GPS pet tracker",
+      "benefit": "Keep track of outdoor adventures easily.",
+      "amazon_search": "gps pet tracker for dogs and cats",
+      "asin": "B0HMWBLVG7",
+      "link": "https://www.amazon.com/dp/B0HMWBLVG7?tag=monjur09-20"
+    },
+    {
+      "name": "Automated pet feeder",
+      "benefit": "Dispense meals on a consistent schedule.",
+      "amazon_search": "automated pet feeder with timer",
+      "asin": "",
+      "link": "https://www.amazon.com/s?k=automated+pet+feeder+with+timer&tag=monjur09-20"
+    }
+  ],
+  "youtube_id": "VnZS7rLN7pk",
+  "page_url": "https://shop.pickixo.com/v/2026-12-03-ch04-smart-pet-lifestyle-essentials/",
+  "clip": "https://shop.pickixo.com/clip/clips-2026-12-03/2026-12-03-ch04-smart-pet-lifestyle-essentials.mp4",
+  "seconds": 27,
+  "image": "https://images.pexels.com/videos/8719250/cat-cat-yawning-cats-relax-8719250.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+  "image_credit": "https://www.pexels.com/video/a-white-and-orange-cat-laying-on-top-of-a-bed-8719250/"
+}
