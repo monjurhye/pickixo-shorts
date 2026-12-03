@@ -1,0 +1,46 @@
+{
+  "key": "2026-12-03-ch06-functional-bathroom-essentials",
+  "date": "2026-12-03",
+  "channel_id": "ch06",
+  "channel_name": "PetSolar Tracker",
+  "niche": "Bathroom finds",
+  "title": "Functional bathroom essentials",
+  "hook": "Upgrade your daily bathroom routine easily.",
+  "description": "Discover simple functional bathroom essentials to improve your daily routine.",
+  "items": [
+    {
+      "name": "Shower curtain hooks",
+      "benefit": "Smooth gliding for your shower curtain.",
+      "amazon_search": "shower curtain hooks",
+      "asin": "B0GVSZ14B3",
+      "link": "https://www.amazon.com/dp/B0GVSZ14B3?tag=monjur09-20"
+    },
+    {
+      "name": "Toothbrush holder",
+      "benefit": "Keeps your counter neat and dry.",
+      "amazon_search": "toothbrush holder",
+      "asin": "B0BWYN2LGW",
+      "link": "https://www.amazon.com/dp/B0BWYN2LGW?tag=monjur09-20"
+    },
+    {
+      "name": "Soap dispenser",
+      "benefit": "Refillable design for any liquid soap.",
+      "amazon_search": "soap dispenser",
+      "asin": "",
+      "link": "https://www.amazon.com/s?k=soap+dispenser&tag=monjur09-20"
+    },
+    {
+      "name": "Bath mat",
+      "benefit": "Soft and absorbent floor protection.",
+      "amazon_search": "bath mat",
+      "asin": "",
+      "link": "https://www.amazon.com/s?k=bath+mat&tag=monjur09-20"
+    }
+  ],
+  "youtube_id": "fbqLZT8VW5Y",
+  "page_url": "https://shop.pickixo.com/v/2026-12-03-ch06-functional-bathroom-essentials/",
+  "clip": "https://shop.pickixo.com/clip/clips-2026-12-03/2026-12-03-ch06-functional-bathroom-essentials.mp4",
+  "seconds": 25,
+  "image": "https://images.pexels.com/videos/9472852/pexels-photo-9472852.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+  "image_credit": "https://www.pexels.com/video/a-person-is-cleaning-a-bathroom-sink-with-a-sponge-9472852/"
+}

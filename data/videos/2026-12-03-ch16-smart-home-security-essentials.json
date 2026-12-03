@@ -1,0 +1,46 @@
+{
+  "key": "2026-12-03-ch16-smart-home-security-essentials",
+  "date": "2026-12-03",
+  "channel_id": "ch16",
+  "channel_name": "Glow Gadgets",
+  "niche": "Smart home",
+  "title": "Smart home security essentials for peace of mind",
+  "hook": "Upgrade your home security easily",
+  "description": "Keep your home secure and monitored with these helpful smart security essentials found on Amazon.",
+  "items": [
+    {
+      "name": "Smart door lock",
+      "benefit": "Keyless entry and remote access control",
+      "amazon_search": "smart door lock",
+      "asin": "B0DKWXLR85",
+      "link": "https://www.amazon.com/dp/B0DKWXLR85?tag=monjur09-20"
+    },
+    {
+      "name": "Smart motion sensor",
+      "benefit": "Detects movement and sends phone alerts",
+      "amazon_search": "smart motion sensor",
+      "asin": "B0H2F7THWZ",
+      "link": "https://www.amazon.com/dp/B0H2F7THWZ?tag=monjur09-20"
+    },
+    {
+      "name": "Smart security camera",
+      "benefit": "Monitor your property from anywhere",
+      "amazon_search": "smart security camera",
+      "asin": "",
+      "link": "https://www.amazon.com/s?k=smart+security+camera&tag=monjur09-20"
+    },
+    {
+      "name": "Smart video doorbell",
+      "benefit": "See and speak to visitors remotely",
+      "amazon_search": "smart video doorbell",
+      "asin": "",
+      "link": "https://www.amazon.com/s?k=smart+video+doorbell&tag=monjur09-20"
+    }
+  ],
+  "youtube_id": "Pv5rIN33F6s",
+  "page_url": "https://shop.pickixo.com/v/2026-12-03-ch16-smart-home-security-essentials/",
+  "clip": "https://shop.pickixo.com/clip/clips-2026-12-03/2026-12-03-ch16-smart-home-security-essentials.mp4",
+  "seconds": 28,
+  "image": "https://images.pexels.com/videos/39081408/pexels-photo-39081408.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+  "image_credit": "https://www.pexels.com/video/please-do-not-disturb-sign-on-door-handle-39081408/"
+}
