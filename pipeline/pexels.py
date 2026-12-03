@@ -57,14 +57,26 @@ def find_clips(queries, count, used_ids, key):
     return picked
 
 
-def download(clip, dest_dir):
+def download(clip, dest_dir, attempts=3):
+    """Download a clip; retry if the file is truncated (ffmpeg 'moov atom not found')."""
     os.makedirs(dest_dir, exist_ok=True)
     path = os.path.join(dest_dir, "clip_{0}.mp4".format(clip["id"]))
-    req = urllib.request.Request(clip["url"], headers={"User-Agent": "pickixo-shorts/1.0"})
-    with urllib.request.urlopen(req, timeout=120) as r, open(path, "wb") as f:
-        while True:
-            chunk = r.read(1 << 16)
-            if not chunk:
-                break
-            f.write(chunk)
-    return path
+    last = None
+    for _ in range(attempts):
+        try:
+            req = urllib.request.Request(clip["url"], headers={"User-Agent": "pickixo-shorts/1.0"})
+            got = 0
+            with urllib.request.urlopen(req, timeout=120) as r, open(path, "wb") as f:
+                expected = int(r.headers.get("Content-Length") or 0)
+                while True:
+                    chunk = r.read(1 << 16)
+                    if not chunk:
+                        break
+                    f.write(chunk)
+                    got += len(chunk)
+            if got < 10000 or (expected and got != expected):
+                raise IOError("truncated download: {0}/{1} bytes".format(got, expected))
+            return path
+        except Exception as e:
+            last = e
+    raise last
