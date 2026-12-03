@@ -432,23 +432,39 @@
       "views": 134,
       "threads": "ok 18186367699378090",
       "bluesky": "ok at://did:plc:vho2xrhrfgivuma3idl2bm2u/app.bsky.feed.post/3n3psbvv5q526"
+    },
+    "2026-12-02-ch04-dog-cooling-gear": {
+      "key": "2026-12-02-ch04-dog-cooling-gear",
+      "title": "4 Dog Cooling Gear Essentials for Summer",
+      "at": "2026-12-03T13:15:38Z",
+      "views": 203,
+      "threads": "ok 18182627050432608",
+      "bluesky": "ok at://did:plc:vho2xrhrfgivuma3idl2bm2u/app.bsky.feed.post/3n3recuq2sr2c"
+    },
+    "2026-12-02-ch19-brownie-and-bar-pan-baking-gear": {
+      "key": "2026-12-02-ch19-brownie-and-bar-pan-baking-gear",
+      "title": "Brownie and bar pan baking essentials",
+      "at": "2026-12-03T13:16:36Z",
+      "views": 194,
+      "threads": "ok 17932403499425747",
+      "bluesky": "ok at://did:plc:vho2xrhrfgivuma3idl2bm2u/app.bsky.feed.post/3n3reeipxxa2l"
     }
   },
   "queue": {
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "keys": [
-      "2026-12-01-ch12-car-headrest-organization-and-storage-fi",
-      "2026-12-01-ch12-car-visor-storage-and-organization",
-      "2026-12-01-ch02-cozy-winter-gift-finds-under-25",
-      "2026-12-01-ch01-affordable-herb-and-produce-prep-kitchen",
-      "2026-12-01-ch06-daily-bathroom-routine-details"
+      "2026-12-02-ch04-dog-cooling-gear",
+      "2026-12-02-ch19-brownie-and-bar-pan-baking-gear",
+      "2026-12-02-ch04-dog-paw-cleaners",
+      "2026-12-02-ch16-smart-home-desk-upgrades",
+      "2026-12-01-ch16-smart-home-monitoring-gear"
     ],
     "views": {
-      "2026-12-01-ch12-car-headrest-organization-and-storage-fi": 318,
-      "2026-12-01-ch12-car-visor-storage-and-organization": 260,
-      "2026-12-01-ch02-cozy-winter-gift-finds-under-25": 203,
-      "2026-12-01-ch01-affordable-herb-and-produce-prep-kitchen": 139,
-      "2026-12-01-ch06-daily-bathroom-routine-details": 134
+      "2026-12-02-ch04-dog-cooling-gear": 203,
+      "2026-12-02-ch19-brownie-and-bar-pan-baking-gear": 194,
+      "2026-12-02-ch04-dog-paw-cleaners": 179,
+      "2026-12-02-ch16-smart-home-desk-upgrades": 112,
+      "2026-12-01-ch16-smart-home-monitoring-gear": 112
     }
   }
 }

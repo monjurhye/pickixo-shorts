@@ -1,0 +1,46 @@
+{
+  "key": "2026-12-03-ch04-automated-pet-care-finds",
+  "date": "2026-12-03",
+  "channel_id": "ch04",
+  "channel_name": "CampSolar Life",
+  "niche": "Pet gadgets",
+  "title": "4 Automated Pet Care Finds on Amazon",
+  "hook": "Simplify pet care with these automated finds.",
+  "description": "Discover automated gadgets that make daily pet care routines simpler and more efficient for busy owners.",
+  "items": [
+    {
+      "name": "Self-cleaning litter box",
+      "benefit": "Keeps the box fresh with zero effort.",
+      "amazon_search": "self cleaning litter box",
+      "asin": "B0CSKBWBF6",
+      "link": "https://www.amazon.com/dp/B0CSKBWBF6?tag=monjur09-20"
+    },
+    {
+      "name": "Automatic pet feeder",
+      "benefit": "Serves meals on a strict schedule.",
+      "amazon_search": "automatic pet feeder",
+      "asin": "",
+      "link": "https://www.amazon.com/s?k=automatic+pet+feeder&tag=monjur09-20"
+    },
+    {
+      "name": "Smart pet water fountain",
+      "benefit": "Provides fresh flowing water all day.",
+      "amazon_search": "smart pet water fountain",
+      "asin": "",
+      "link": "https://www.amazon.com/s?k=smart+pet+water+fountain&tag=monjur09-20"
+    },
+    {
+      "name": "Automatic laser toy",
+      "benefit": "Keeps your cat active while away.",
+      "amazon_search": "automatic cat laser toy",
+      "asin": "",
+      "link": "https://www.amazon.com/s?k=automatic+cat+laser+toy&tag=monjur09-20"
+    }
+  ],
+  "youtube_id": "izY_LJ5sXqM",
+  "page_url": "https://shop.pickixo.com/v/2026-12-03-ch04-automated-pet-care-finds/",
+  "clip": "https://shop.pickixo.com/clip/clips-2026-12-03/2026-12-03-ch04-automated-pet-care-finds.mp4",
+  "seconds": 27,
+  "image": "https://images.pexels.com/videos/36242518/pexels-photo-36242518.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+  "image_credit": "https://www.pexels.com/video/relaxed-cat-grooming-on-bed-in-sunlight-36242518/"
+}
