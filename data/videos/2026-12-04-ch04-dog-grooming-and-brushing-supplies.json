@@ -1,0 +1,46 @@
+{
+  "key": "2026-12-04-ch04-dog-grooming-and-brushing-supplies",
+  "date": "2026-12-04",
+  "channel_id": "ch04",
+  "channel_name": "CampSolar Life",
+  "niche": "Pet gadgets",
+  "title": "Dog Grooming Essentials You Need",
+  "hook": "Keep your furry friend looking great!",
+  "description": "Make grooming time easier with these simple tools for your dog.",
+  "items": [
+    {
+      "name": "Deshedding brush tool",
+      "benefit": "Removes loose undercoat hair with ease.",
+      "amazon_search": "dog deshedding brush",
+      "asin": "",
+      "link": "https://www.amazon.com/s?k=dog+deshedding+brush&tag=monjur09-20"
+    },
+    {
+      "name": "Pet grooming glove",
+      "benefit": "Massages your dog while trapping loose fur.",
+      "amazon_search": "pet grooming glove",
+      "asin": "",
+      "link": "https://www.amazon.com/s?k=pet+grooming+glove&tag=monjur09-20"
+    },
+    {
+      "name": "Undercoat rake",
+      "benefit": "Gently tackles tough mats and tangles.",
+      "amazon_search": "dog undercoat rake",
+      "asin": "",
+      "link": "https://www.amazon.com/s?k=dog+undercoat+rake&tag=monjur09-20"
+    },
+    {
+      "name": "Nail grinder",
+      "benefit": "Smooths claws safely without trimming too close.",
+      "amazon_search": "electric dog nail grinder",
+      "asin": "",
+      "link": "https://www.amazon.com/s?k=electric+dog+nail+grinder&tag=monjur09-20"
+    }
+  ],
+  "youtube_id": "0VmsZkRdQEg",
+  "page_url": "https://shop.pickixo.com/v/2026-12-04-ch04-dog-grooming-and-brushing-supplies/",
+  "clip": "https://shop.pickixo.com/clip/clips-2026-12-04/2026-12-04-ch04-dog-grooming-and-brushing-supplies.mp4",
+  "seconds": 27,
+  "image": "https://images.pexels.com/videos/8498485/care-dog-walking-dogs-family-8498485.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+  "image_credit": "https://www.pexels.com/video/a-dog-getting-blow-dried-by-ownerr-8498485/"
+}

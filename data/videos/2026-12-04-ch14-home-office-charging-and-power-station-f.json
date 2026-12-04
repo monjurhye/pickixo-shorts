@@ -1,0 +1,46 @@
+{
+  "key": "2026-12-04-ch14-home-office-charging-and-power-station-f",
+  "date": "2026-12-04",
+  "channel_id": "ch14",
+  "channel_name": "SolarPet Play",
+  "niche": "Desk & study setup",
+  "title": "Home office charging and power station finds",
+  "hook": "Keep your desk powered up all day",
+  "description": "Simplify your workspace with these handy charging and power station finds. Tap the link to view them on Amazon.",
+  "items": [
+    {
+      "name": "Wireless charging pad",
+      "benefit": "Power your phone without messy cords",
+      "amazon_search": "wireless charging pad",
+      "asin": "B0FCRPVYCG",
+      "link": "https://www.amazon.com/dp/B0FCRPVYCG?tag=monjur09-20"
+    },
+    {
+      "name": "Desktop power strip",
+      "benefit": "Plug in all your devices easily",
+      "amazon_search": "desktop power strip",
+      "asin": "",
+      "link": "https://www.amazon.com/s?k=desktop+power+strip&tag=monjur09-20"
+    },
+    {
+      "name": "Multi device charging station",
+      "benefit": "Keep all your gadgets neatly organized",
+      "amazon_search": "multi device charging station",
+      "asin": "",
+      "link": "https://www.amazon.com/s?k=multi+device+charging+station&tag=monjur09-20"
+    },
+    {
+      "name": "Cord hiding box",
+      "benefit": "Hide extra cables off the floor",
+      "amazon_search": "cable management box",
+      "asin": "",
+      "link": "https://www.amazon.com/s?k=cable+management+box&tag=monjur09-20"
+    }
+  ],
+  "youtube_id": "WERlsnxk_U8",
+  "page_url": "https://shop.pickixo.com/v/2026-12-04-ch14-home-office-charging-and-power-station-f/",
+  "clip": "https://shop.pickixo.com/clip/clips-2026-12-04/2026-12-04-ch14-home-office-charging-and-power-station-f.mp4",
+  "seconds": 28,
+  "image": "https://images.pexels.com/videos/6177723/pexels-photo-6177723.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+  "image_credit": "https://www.pexels.com/video/man-using-a-computer-6177723/"
+}

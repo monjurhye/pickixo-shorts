@@ -1,0 +1,46 @@
+{
+  "key": "2026-12-04-ch16-smart-home-hallway-security-finds",
+  "date": "2026-12-04",
+  "channel_id": "ch16",
+  "channel_name": "Glow Gadgets",
+  "niche": "Smart home",
+  "title": "Smart home hallway security finds",
+  "hook": "Keep your home secure with these finds.",
+  "description": "Upgrade your hallway security with these smart home devices designed to keep your living space safe and connected.",
+  "items": [
+    {
+      "name": "Smart door lock",
+      "benefit": "Keyless entry and remote access control.",
+      "amazon_search": "smart door lock",
+      "asin": "B0DKWXLR85",
+      "link": "https://www.amazon.com/dp/B0DKWXLR85?tag=monjur09-20"
+    },
+    {
+      "name": "Smart motion sensor",
+      "benefit": "Detects movement and triggers alerts instantly.",
+      "amazon_search": "smart motion sensor",
+      "asin": "B0H2F7THWZ",
+      "link": "https://www.amazon.com/dp/B0H2F7THWZ?tag=monjur09-20"
+    },
+    {
+      "name": "Video doorbell",
+      "benefit": "See who is at the door anywhere.",
+      "amazon_search": "video doorbell",
+      "asin": "",
+      "link": "https://www.amazon.com/s?k=video+doorbell&tag=monjur09-20"
+    },
+    {
+      "name": "Smart security camera",
+      "benefit": "Clear live feed for peace of mind.",
+      "amazon_search": "smart security camera",
+      "asin": "",
+      "link": "https://www.amazon.com/s?k=smart+security+camera&tag=monjur09-20"
+    }
+  ],
+  "youtube_id": "69b030A-j58",
+  "page_url": "https://shop.pickixo.com/v/2026-12-04-ch16-smart-home-hallway-security-finds/",
+  "clip": "https://shop.pickixo.com/clip/clips-2026-12-04/2026-12-04-ch16-smart-home-hallway-security-finds.mp4",
+  "seconds": 28,
+  "image": "https://images.pexels.com/videos/41352466/pexels-photo-41352466.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+  "image_credit": "https://www.pexels.com/video/elegant-modern-hallway-interior-design-41352466/"
+}

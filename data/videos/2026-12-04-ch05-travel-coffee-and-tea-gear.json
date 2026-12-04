@@ -1,0 +1,46 @@
+{
+  "key": "2026-12-04-ch05-travel-coffee-and-tea-gear",
+  "date": "2026-12-04",
+  "channel_id": "ch05",
+  "channel_name": "Solar Power Nest",
+  "niche": "Coffee & tea gear",
+  "title": "Useful travel coffee and tea finds",
+  "hook": "Brew your favorite drinks on the go",
+  "description": "Upgrade your morning routine while traveling with these portable coffee and tea accessories designed for easy brewing.",
+  "items": [
+    {
+      "name": "Travel mug",
+      "benefit": "Keeps your hot drinks warm for hours",
+      "amazon_search": "insulated travel coffee mug",
+      "asin": "B0GH2F3QLG",
+      "link": "https://www.amazon.com/dp/B0GH2F3QLG?tag=monjur09-20"
+    },
+    {
+      "name": "Portable tea tumbler",
+      "benefit": "Includes a built in loose leaf strainer",
+      "amazon_search": "glass travel tea tumbler with infuser",
+      "asin": "",
+      "link": "https://www.amazon.com/s?k=glass+travel+tea+tumbler+with+infuser&tag=monjur09-20"
+    },
+    {
+      "name": "Manual coffee grinder",
+      "benefit": "Grind fresh beans anywhere you travel",
+      "amazon_search": "portable manual coffee grinder",
+      "asin": "",
+      "link": "https://www.amazon.com/s?k=portable+manual+coffee+grinder&tag=monjur09-20"
+    },
+    {
+      "name": "Collapsible dripper",
+      "benefit": "Compact pour over maker for camping",
+      "amazon_search": "collapsible silicone pour over coffee dripper",
+      "asin": "",
+      "link": "https://www.amazon.com/s?k=collapsible+silicone+pour+over+coffee+dripper&tag=monjur09-20"
+    }
+  ],
+  "youtube_id": "pg2yV3YL5o4",
+  "page_url": "https://shop.pickixo.com/v/2026-12-04-ch05-travel-coffee-and-tea-gear/",
+  "clip": "https://shop.pickixo.com/clip/clips-2026-12-04/2026-12-04-ch05-travel-coffee-and-tea-gear.mp4",
+  "seconds": 38,
+  "image": "https://images.pexels.com/videos/4909219/brewed-coffee-brewing-coffee-camping-cinemagraph-4909219.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+  "image_credit": "https://www.pexels.com/video/a-person-pouring-coffee-into-a-mug-4909219/"
+}
