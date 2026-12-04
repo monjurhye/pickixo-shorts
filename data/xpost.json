@@ -472,23 +472,39 @@
       "views": 112,
       "threads": "ok 18085674683342500",
       "bluesky": "ok at://did:plc:vho2xrhrfgivuma3idl2bm2u/app.bsky.feed.post/3n3scybcvc42l"
+    },
+    "2026-12-01-ch04-dog-agility-training-equipment": {
+      "key": "2026-12-01-ch04-dog-agility-training-equipment",
+      "title": "4 Dog Agility Training Essentials for Backyard Play",
+      "at": "2026-12-04T13:15:06Z",
+      "views": 138,
+      "threads": "ok 17970959439218437",
+      "bluesky": "ok at://did:plc:vho2xrhrfgivuma3idl2bm2u/app.bsky.feed.post/3n3tur3f5t22s"
+    },
+    "2026-12-03-ch13-backpacking-emergency-shelter-gear": {
+      "key": "2026-12-03-ch13-backpacking-emergency-shelter-gear",
+      "title": "Emergency shelter finds for the backcountry",
+      "at": "2026-12-04T13:16:13Z",
+      "views": 137,
+      "threads": "ok 18458821063133531",
+      "bluesky": "ok at://did:plc:vho2xrhrfgivuma3idl2bm2u/app.bsky.feed.post/3n3tusq2emw24"
     }
   },
   "queue": {
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "keys": [
-      "2026-12-02-ch04-dog-cooling-gear",
-      "2026-12-02-ch19-brownie-and-bar-pan-baking-gear",
-      "2026-12-02-ch04-dog-paw-cleaners",
-      "2026-12-02-ch16-smart-home-desk-upgrades",
-      "2026-12-01-ch16-smart-home-monitoring-gear"
+      "2026-12-01-ch04-dog-agility-training-equipment",
+      "2026-12-03-ch13-backpacking-emergency-shelter-gear",
+      "2026-12-02-ch04-dog-bathing-essentials",
+      "2026-12-01-ch02-game-night-gift-finds-under-25",
+      "2026-12-01-ch16-smart-home-cleaning-devices"
     ],
     "views": {
-      "2026-12-02-ch04-dog-cooling-gear": 203,
-      "2026-12-02-ch19-brownie-and-bar-pan-baking-gear": 194,
-      "2026-12-02-ch04-dog-paw-cleaners": 179,
-      "2026-12-02-ch16-smart-home-desk-upgrades": 112,
-      "2026-12-01-ch16-smart-home-monitoring-gear": 112
+      "2026-12-01-ch04-dog-agility-training-equipment": 138,
+      "2026-12-03-ch13-backpacking-emergency-shelter-gear": 137,
+      "2026-12-02-ch04-dog-bathing-essentials": 137,
+      "2026-12-01-ch02-game-night-gift-finds-under-25": 102,
+      "2026-12-01-ch16-smart-home-cleaning-devices": 92
     }
   }
 }

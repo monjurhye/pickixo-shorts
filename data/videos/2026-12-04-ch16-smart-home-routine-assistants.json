@@ -1,0 +1,46 @@
+{
+  "key": "2026-12-04-ch16-smart-home-routine-assistants",
+  "date": "2026-12-04",
+  "channel_id": "ch16",
+  "channel_name": "Glow Gadgets",
+  "niche": "Smart home",
+  "title": "Smart home routine assistants for everyday ease",
+  "hook": "Upgrade your daily routine effortlessly.",
+  "description": "Discover simple smart home assistants that make your daily routine smoother and more convenient.",
+  "items": [
+    {
+      "name": "Smart speaker",
+      "benefit": "Manage your schedule with simple voice commands.",
+      "amazon_search": "smart speaker",
+      "asin": "B09B94RL1R",
+      "link": "https://www.amazon.com/dp/B09B94RL1R?tag=monjur09-20"
+    },
+    {
+      "name": "Smart door lock",
+      "benefit": "Secure your entry without needing keys.",
+      "amazon_search": "smart door lock",
+      "asin": "B0DKWXLR85",
+      "link": "https://www.amazon.com/dp/B0DKWXLR85?tag=monjur09-20"
+    },
+    {
+      "name": "Smart hub",
+      "benefit": "Connect all your devices in one place.",
+      "amazon_search": "smart home hub",
+      "asin": "B0C5DPSW5Y",
+      "link": "https://www.amazon.com/dp/B0C5DPSW5Y?tag=monjur09-20"
+    },
+    {
+      "name": "Smart motion sensor",
+      "benefit": "Trigger automated actions as you move around.",
+      "amazon_search": "smart motion sensor",
+      "asin": "B0H2F7THWZ",
+      "link": "https://www.amazon.com/dp/B0H2F7THWZ?tag=monjur09-20"
+    }
+  ],
+  "youtube_id": "q2C_MiIkLQc",
+  "page_url": "https://shop.pickixo.com/v/2026-12-04-ch16-smart-home-routine-assistants/",
+  "clip": "https://shop.pickixo.com/clip/clips-2026-12-04/2026-12-04-ch16-smart-home-routine-assistants.mp4",
+  "seconds": 29,
+  "image": "https://images.pexels.com/videos/20393303/apple-art-candle-christmas-20393303.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+  "image_credit": "https://www.pexels.com/video/a-candle-and-a-small-plant-on-a-table-20393303/"
+}

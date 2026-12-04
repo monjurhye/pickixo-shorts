@@ -1,0 +1,46 @@
+{
+  "key": "2026-12-04-ch02-travel-gift-finds-under-25",
+  "date": "2026-12-04",
+  "channel_id": "ch02",
+  "channel_name": "PowerUp Pets",
+  "niche": "Gifts under $25",
+  "title": "Travel gift finds under 25",
+  "hook": "Smart gift finds for travelers",
+  "description": "Discover these budget-friendly travel gifts that make every trip smoother and more enjoyable. Find links in the video description.",
+  "items": [
+    {
+      "name": "Travel card game set",
+      "benefit": "Keeps everyone entertained on long trips",
+      "amazon_search": "travel card game set",
+      "asin": "B0D51F42SW",
+      "link": "https://www.amazon.com/dp/B0D51F42SW?tag=monjur09-20"
+    },
+    {
+      "name": "Compact Bluetooth speaker",
+      "benefit": "Enjoy your favorite music anywhere",
+      "amazon_search": "compact bluetooth speaker",
+      "asin": "B07CVPZJTV",
+      "link": "https://www.amazon.com/dp/B07CVPZJTV?tag=monjur09-20"
+    },
+    {
+      "name": "Stainless steel tumbler",
+      "benefit": "Keeps drinks hot or cold for hours",
+      "amazon_search": "stainless steel tumbler",
+      "asin": "B0GH2F3QLG",
+      "link": "https://www.amazon.com/dp/B0GH2F3QLG?tag=monjur09-20"
+    },
+    {
+      "name": "Travel passport holder",
+      "benefit": "Keeps important documents safe and handy",
+      "amazon_search": "travel passport holder",
+      "asin": "",
+      "link": "https://www.amazon.com/s?k=travel+passport+holder&tag=monjur09-20"
+    }
+  ],
+  "youtube_id": "TnHwTDRBZBQ",
+  "page_url": "https://shop.pickixo.com/v/2026-12-04-ch02-travel-gift-finds-under-25/",
+  "clip": "https://shop.pickixo.com/clip/clips-2026-12-04/2026-12-04-ch02-travel-gift-finds-under-25.mp4",
+  "seconds": 31,
+  "image": "https://images.pexels.com/videos/30641139/airplane-airplane-view-airport-beautiful-morning-30641139.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+  "image_credit": "https://www.pexels.com/video/morning-airport-terminal-view-with-airplane-30641139/"
+}
