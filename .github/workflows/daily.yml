@@ -81,6 +81,8 @@ jobs:
           YT_REFRESH_CH18: ${{ secrets.YT_REFRESH_CH18 }}
           YT_REFRESH_CH19: ${{ secrets.YT_REFRESH_CH19 }}
           YT_REFRESH_CH20: ${{ secrets.YT_REFRESH_CH20 }}
+          ALIEXPRESS_APP_KEY: ${{ secrets.ALIEXPRESS_APP_KEY }}
+          ALIEXPRESS_APP_SECRET: ${{ secrets.ALIEXPRESS_APP_SECRET }}
           PAUSED: ${{ vars.PAUSED }}
           GITHUB_TOKEN: ${{ github.token }}
         run: |
@@ -89,22 +91,6 @@ jobs:
           if [ "${{ inputs.test_no_upload }}" = "true" ]; then ARGS="$ARGS --no-upload"; fi
           if [ -n "${{ inputs.channel }}" ]; then ARGS="$ARGS --channel ${{ inputs.channel }}"; fi
           python -m pipeline.run_daily $ARGS
-
-      # Watch channel (ch21): AliExpress seller video, its sound removed, own AI voiceover.
-      # Does nothing until ch21 is connected and active in /admin.
-      - name: AliExpress watch video (ch21)
-        if: ${{ !inputs.dry_run && (inputs.channel == '' || inputs.channel == 'ch21') }}
-        continue-on-error: true
-        env:
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}   # free Google Gemini
-          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}   # paid backup, used only when Gemini fails
-          ALIEXPRESS_APP_KEY: ${{ secrets.ALIEXPRESS_APP_KEY }}
-          ALIEXPRESS_APP_SECRET: ${{ secrets.ALIEXPRESS_APP_SECRET }}
-          PIPELINE_KEY: ${{ secrets.PIPELINE_KEY }}
-          PAUSED: ${{ vars.PAUSED }}
-        run: |
-          if [ "$PAUSED" = "true" ]; then echo "paused"; exit 0; fi
-          if [ "${{ inputs.test_no_upload }}" = "true" ]; then python -m pipeline.ali_videos --no-upload; else python -m pipeline.ali_videos; fi
 
       - name: Cross-post the best Shorts (Facebook, Instagram, Threads, Bluesky)
         if: ${{ !inputs.dry_run && !inputs.test_no_upload && !inputs.channel }}

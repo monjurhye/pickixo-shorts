@@ -1,5 +1,7 @@
 """Daily orchestrator: for each enabled channel -> Claude script -> Claude review gate ->
 stock clips -> render -> YouTube upload -> save record (feeds shop.pickixo.com) -> report.
+Channels with "source": "aliexpress" (now ch01-ch21) are made by pipeline.ali_videos instead:
+an AliExpress seller video, its sound removed, our own voiceover, the affiliate link.
 
   python -m pipeline.run_daily               # normal run (GitHub Actions)
   python -m pipeline.run_daily --dry-run     # sample script, no API calls, no upload
@@ -10,7 +12,7 @@ import argparse
 import os
 import shutil
 
-from . import clips, common, content, dashboard, pexels, render, report, state, tts, youtube
+from . import ali_videos, clips, common, content, dashboard, pexels, render, report, state, tts, youtube
 
 
 def build_description(script, page_url, links, cfg):
@@ -177,8 +179,6 @@ def main():
     for idx, ch in enumerate(chans):
         if args.channel and ch["id"] != args.channel:
             continue
-        if ch.get("source") == "aliexpress":  # made by pipeline.ali_videos, not the Amazon Shorts
-            continue
         chstate = state.ch(st, ch["id"])
         if not args.dry_run and not args.channel:
             if dash is not None:
@@ -193,6 +193,17 @@ def main():
                              "status": "disabled",
                              "note": "auto-disabled: " + chstate.get("last_error", "")[:150]})
                 continue
+        if ch.get("source") == "aliexpress":  # seller video + own voice (pipeline.ali_videos)
+            if args.dry_run:
+                rows.append({"channel": ch.get("name") or ch["id"], "ch_id": ch["id"], "niche": ch["niche"],
+                             "status": "built", "note": "dry run: AliExpress channel not made"})
+            else:
+                try:
+                    rows += ali_videos.run_channel(ch, idx, upload=not args.no_upload)
+                except Exception as e:
+                    rows.append({"channel": ch.get("name") or ch["id"], "ch_id": ch["id"],
+                                 "niche": ch["niche"], "status": "error", "note": str(e)[:300]})
+            continue
         for _ in range(per_day):
             rows.append(make_one(ch, idx, chstate, cfg, args.dry_run, args.no_upload, date))
         if not (args.dry_run or args.no_upload):

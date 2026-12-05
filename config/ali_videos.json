@@ -1,23 +1,391 @@
 {
   "enabled": true,
-  "channel": "ch21",
   "tracking_id": "YTWatch",
   "videos_per_run": 1,
-  "keywords": [
-    "men quartz watch",
-    "women watch",
-    "automatic mechanical watch",
-    "minimalist watch",
-    "sports watch",
-    "smart watch",
-    "chronograph watch",
-    "dress watch",
-    "diver watch",
-    "skeleton watch",
-    "couple watch",
-    "watch strap"
-  ],
   "min_rating_percent": 90,
   "max_video_mb": 60,
-  "note": "pipeline/ali_videos.py: AliExpress best sellers that have a seller video -> original sound removed -> own AI voiceover (Kokoro) + on-screen features -> YouTube channel ch21. Brand-name / replica products are skipped. tracking_id: make a separate one (e.g. YTWatch) in the AliExpress portal to see this channel's earnings apart from Pinterest."
+  "note": "pipeline/ali_videos.py: for every channel with \"source\": \"aliexpress\" in channels.json. AliExpress best sellers that have a seller video -> original sound removed -> own AI voiceover (Kokoro) + on-screen features -> that channel. Brand-name / replica products and product types in NEVER_RE are skipped. tracking_id: the shared ID (create it in the AliExpress portal); a channel can set its own to see its earnings apart.",
+  "channels": {
+    "ch21": {
+      "topic": "budget watches and watch accessories",
+      "tracking_id": "YTWatch",
+      "keywords": [
+        "men quartz watch",
+        "women watch",
+        "automatic mechanical watch",
+        "minimalist watch",
+        "sports watch",
+        "smart watch",
+        "chronograph watch",
+        "dress watch",
+        "diver watch",
+        "skeleton watch",
+        "couple watch",
+        "watch strap"
+      ],
+      "tags": [
+        "watch"
+      ]
+    },
+    "ch01": {
+      "topic": "kitchen gadgets",
+      "keywords": [
+        "kitchen gadget",
+        "vegetable chopper",
+        "garlic press",
+        "silicone kitchen utensils",
+        "measuring spoons",
+        "kitchen storage rack",
+        "oil sprayer bottle",
+        "egg separator",
+        "herb scissors",
+        "spice rack"
+      ],
+      "tags": [
+        "kitchen"
+      ]
+    },
+    "ch02": {
+      "topic": "small gift ideas",
+      "keywords": [
+        "gift for women",
+        "gift for men",
+        "desk gadget gift",
+        "cute keychain",
+        "novelty mug",
+        "led night light",
+        "jewelry box",
+        "phone stand gift",
+        "puzzle gift",
+        "home decor gift"
+      ],
+      "tags": [
+        "gifts"
+      ]
+    },
+    "ch03": {
+      "topic": "home organization",
+      "keywords": [
+        "drawer organizer",
+        "closet organizer",
+        "storage box",
+        "cable organizer",
+        "shoe rack",
+        "under sink organizer",
+        "hanging storage bag",
+        "acrylic organizer",
+        "vacuum storage bag",
+        "wall shelf"
+      ],
+      "tags": [
+        "organization"
+      ]
+    },
+    "ch04": {
+      "topic": "pet gadgets and accessories",
+      "keywords": [
+        "cat toy",
+        "dog toy",
+        "pet grooming brush",
+        "pet water fountain",
+        "cat scratcher",
+        "dog leash",
+        "pet bed",
+        "pet hair remover",
+        "slow feeder bowl",
+        "cat tunnel"
+      ],
+      "tags": [
+        "pets"
+      ]
+    },
+    "ch05": {
+      "topic": "coffee and tea gear",
+      "keywords": [
+        "coffee grinder manual",
+        "pour over coffee",
+        "milk frother",
+        "french press",
+        "tea infuser",
+        "coffee scale",
+        "espresso tamper",
+        "glass teapot",
+        "coffee canister",
+        "cold brew maker"
+      ],
+      "tags": [
+        "coffee"
+      ]
+    },
+    "ch06": {
+      "topic": "bathroom finds",
+      "keywords": [
+        "shower caddy",
+        "toothbrush holder",
+        "bathroom shelf",
+        "shower head filter",
+        "soap dispenser",
+        "bath mat",
+        "towel rack",
+        "toilet brush",
+        "mirror shelf",
+        "shower squeegee"
+      ],
+      "tags": [
+        "bathroom"
+      ]
+    },
+    "ch07": {
+      "topic": "plants and gardening",
+      "keywords": [
+        "plant pot",
+        "garden tools set",
+        "self watering pot",
+        "plant stand",
+        "pruning shears",
+        "garden gloves",
+        "watering can",
+        "plant hanger",
+        "grow light",
+        "seed starter tray"
+      ],
+      "tags": [
+        "garden"
+      ]
+    },
+    "ch08": {
+      "topic": "laundry and cleaning",
+      "keywords": [
+        "cleaning brush",
+        "laundry basket",
+        "lint remover",
+        "spin mop",
+        "microfiber cloth",
+        "clothes drying rack",
+        "window cleaner tool",
+        "laundry bag",
+        "dust brush",
+        "shoe cleaning brush"
+      ],
+      "tags": [
+        "cleaning"
+      ]
+    },
+    "ch09": {
+      "topic": "beauty tools (tools only, no cosmetics)",
+      "keywords": [
+        "makeup brush set",
+        "hair straightener",
+        "hair clips",
+        "makeup organizer",
+        "facial roller",
+        "nail art tools",
+        "hair curler",
+        "makeup mirror led",
+        "eyelash curler",
+        "hair brush detangling"
+      ],
+      "tags": [
+        "beauty"
+      ]
+    },
+    "ch10": {
+      "topic": "home fitness gear",
+      "keywords": [
+        "resistance bands",
+        "yoga mat",
+        "jump rope",
+        "ab roller",
+        "push up board",
+        "massage gun",
+        "exercise grip strengthener",
+        "pull up bar",
+        "foam roller",
+        "fitness gloves"
+      ],
+      "tags": [
+        "fitness"
+      ]
+    },
+    "ch11": {
+      "topic": "baby and toddler gear (not sleep or feeding)",
+      "keywords": [
+        "baby bib",
+        "toddler backpack",
+        "baby bath toy",
+        "stroller organizer",
+        "baby hair brush",
+        "toddler cup holder",
+        "baby shoes",
+        "diaper bag",
+        "baby hat",
+        "toddler raincoat"
+      ],
+      "tags": [
+        "baby"
+      ]
+    },
+    "ch12": {
+      "topic": "car accessories",
+      "keywords": [
+        "car phone holder",
+        "car organizer",
+        "car seat gap filler",
+        "car trash can",
+        "car cleaning gel",
+        "car sun shade",
+        "car hook",
+        "steering wheel cover",
+        "car cup holder",
+        "car vacuum"
+      ],
+      "tags": [
+        "car"
+      ]
+    },
+    "ch13": {
+      "topic": "camping and outdoor gear",
+      "keywords": [
+        "camping lantern",
+        "hiking backpack",
+        "camping chair",
+        "portable hammock",
+        "camping cookware",
+        "survival bracelet",
+        "waterproof bag",
+        "trekking poles",
+        "camping tent",
+        "outdoor water bottle"
+      ],
+      "tags": [
+        "camping"
+      ]
+    },
+    "ch14": {
+      "topic": "desk and study setup",
+      "keywords": [
+        "desk organizer",
+        "laptop stand",
+        "monitor stand",
+        "desk mat",
+        "pen holder",
+        "book stand",
+        "cable management",
+        "desk lamp",
+        "notebook planner",
+        "keyboard wrist rest"
+      ],
+      "tags": [
+        "desksetup"
+      ]
+    },
+    "ch15": {
+      "topic": "gaming accessories",
+      "keywords": [
+        "gaming mouse",
+        "mechanical keyboard",
+        "gaming headset",
+        "controller holder",
+        "mouse pad rgb",
+        "headphone stand",
+        "gaming chair cushion",
+        "controller grip",
+        "led strip gaming",
+        "keycaps"
+      ],
+      "tags": [
+        "gaming"
+      ]
+    },
+    "ch16": {
+      "topic": "smart home gadgets",
+      "keywords": [
+        "smart plug",
+        "motion sensor light",
+        "smart bulb",
+        "led strip light",
+        "wireless doorbell",
+        "smart switch",
+        "night light sensor",
+        "remote control socket",
+        "smart thermometer",
+        "smart lock"
+      ],
+      "tags": [
+        "smarthome"
+      ]
+    },
+    "ch17": {
+      "topic": "travel essentials",
+      "keywords": [
+        "travel organizer",
+        "packing cubes",
+        "neck pillow",
+        "luggage tag",
+        "travel adapter",
+        "toiletry bag",
+        "passport holder",
+        "luggage scale",
+        "travel bottles",
+        "luggage lock"
+      ],
+      "tags": [
+        "travel"
+      ]
+    },
+    "ch18": {
+      "topic": "kids toys for ages 3 and up",
+      "keywords": [
+        "building blocks",
+        "puzzle toy",
+        "drawing board",
+        "toy car",
+        "educational toy",
+        "plush toy",
+        "doll house",
+        "craft kit kids",
+        "fidget toy",
+        "bubble machine"
+      ],
+      "tags": [
+        "kidstoys"
+      ]
+    },
+    "ch19": {
+      "topic": "baking tools",
+      "keywords": [
+        "cake decorating tools",
+        "silicone baking mat",
+        "cookie cutter",
+        "piping bags",
+        "cake turntable",
+        "baking pan",
+        "rolling pin",
+        "pastry brush",
+        "cupcake liners",
+        "dough scraper"
+      ],
+      "tags": [
+        "baking"
+      ]
+    },
+    "ch20": {
+      "topic": "bedroom and sleep comfort",
+      "keywords": [
+        "sleep mask",
+        "bedside caddy",
+        "bed sheet holder",
+        "blackout curtain",
+        "reading light",
+        "pillow cover",
+        "bedroom led light",
+        "blanket",
+        "bedside organizer",
+        "sunrise alarm clock"
+      ],
+      "tags": [
+        "sleep"
+      ]
+    }
+  }
 }

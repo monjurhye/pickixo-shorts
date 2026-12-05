@@ -11,7 +11,8 @@
         "chopping vegetables",
         "modern kitchen"
       ],
-      "enabled": false
+      "enabled": false,
+      "source": "aliexpress"
     },
     {
       "id": "ch02",
@@ -24,7 +25,8 @@
         "holiday gifts",
         "unboxing present"
       ],
-      "enabled": false
+      "enabled": false,
+      "source": "aliexpress"
     },
     {
       "id": "ch03",
@@ -37,7 +39,8 @@
         "tidy closet",
         "home storage"
       ],
-      "enabled": false
+      "enabled": false,
+      "source": "aliexpress"
     },
     {
       "id": "ch04",
@@ -50,7 +53,8 @@
         "cat playing",
         "pet at home"
       ],
-      "enabled": false
+      "enabled": false,
+      "source": "aliexpress"
     },
     {
       "id": "ch05",
@@ -63,7 +67,8 @@
         "making tea",
         "coffee morning"
       ],
-      "enabled": false
+      "enabled": false,
+      "source": "aliexpress"
     },
     {
       "id": "ch06",
@@ -76,7 +81,8 @@
         "bathroom interior",
         "morning routine"
       ],
-      "enabled": false
+      "enabled": false,
+      "source": "aliexpress"
     },
     {
       "id": "ch07",
@@ -89,7 +95,8 @@
         "watering plants",
         "small garden"
       ],
-      "enabled": false
+      "enabled": false,
+      "source": "aliexpress"
     },
     {
       "id": "ch08",
@@ -102,7 +109,8 @@
         "folding laundry",
         "wiping counter"
       ],
-      "enabled": false
+      "enabled": false,
+      "source": "aliexpress"
     },
     {
       "id": "ch09",
@@ -115,7 +123,8 @@
         "vanity table",
         "makeup brushes"
       ],
-      "enabled": false
+      "enabled": false,
+      "source": "aliexpress"
     },
     {
       "id": "ch10",
@@ -128,7 +137,8 @@
         "yoga at home",
         "dumbbells"
       ],
-      "enabled": false
+      "enabled": false,
+      "source": "aliexpress"
     },
     {
       "id": "ch11",
@@ -141,7 +151,8 @@
         "nursery room",
         "toddler playing"
       ],
-      "enabled": false
+      "enabled": false,
+      "source": "aliexpress"
     },
     {
       "id": "ch12",
@@ -154,7 +165,8 @@
         "driving car",
         "car cleaning"
       ],
-      "enabled": false
+      "enabled": false,
+      "source": "aliexpress"
     },
     {
       "id": "ch13",
@@ -167,7 +179,8 @@
         "hiking trail",
         "campfire"
       ],
-      "enabled": false
+      "enabled": false,
+      "source": "aliexpress"
     },
     {
       "id": "ch14",
@@ -180,7 +193,8 @@
         "studying",
         "home office"
       ],
-      "enabled": false
+      "enabled": false,
+      "source": "aliexpress"
     },
     {
       "id": "ch15",
@@ -193,7 +207,8 @@
         "video game controller",
         "rgb lights"
       ],
-      "enabled": false
+      "enabled": false,
+      "source": "aliexpress"
     },
     {
       "id": "ch16",
@@ -206,7 +221,8 @@
         "living room lights",
         "modern living room"
       ],
-      "enabled": false
+      "enabled": false,
+      "source": "aliexpress"
     },
     {
       "id": "ch17",
@@ -219,7 +235,8 @@
         "airport travel",
         "travel bag"
       ],
-      "enabled": false
+      "enabled": false,
+      "source": "aliexpress"
     },
     {
       "id": "ch18",
@@ -232,7 +249,8 @@
         "colorful toys",
         "children building blocks"
       ],
-      "enabled": false
+      "enabled": false,
+      "source": "aliexpress"
     },
     {
       "id": "ch19",
@@ -245,7 +263,8 @@
         "kneading dough",
         "cake decorating"
       ],
-      "enabled": false
+      "enabled": false,
+      "source": "aliexpress"
     },
     {
       "id": "ch20",
@@ -258,7 +277,8 @@
         "sleeping",
         "bedtime reading"
       ],
-      "enabled": false
+      "enabled": false,
+      "source": "aliexpress"
     },
     {
       "id": "ch21",
