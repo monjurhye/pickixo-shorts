@@ -1,7 +1,11 @@
-"""Daily Facebook posts for the US 'Frugal Home Hacks' page (config/facebook.json), fully
-automatic: photo and question posts are scheduled on the connected Page, and reels are
-rendered (Pexels clips + AI voice + on-screen steps, same engine as the Shorts) and
-scheduled through the Reels API. Everything is also shown in the dashboard."""
+"""Daily Facebook posts for the Pickixo brand Page (config/facebook.json), fully automatic.
+
+Every post is about one real pickixo.com page, taken from https://pickixo.com/llms.txt (the
+site builds that list from its own app pages), and ends with that page's link. Photo and
+question posts are scheduled on the connected Page; reels are rendered (Pexels clips + AI
+voice + on-screen steps, same engine as the Shorts) and scheduled through the Reels API.
+Times are Bangladesh time (config "schedule_bd"). Everything is also shown in the dashboard.
+Pages used in the last days are remembered in data/fb_posts.json so posts don't repeat."""
 
 import json
 import os
@@ -14,6 +18,12 @@ from datetime import datetime, timedelta, timezone
 
 from . import buffer, common, content, dashboard, facebook, pexels, render, tts
 
+import re
+
+STATE = os.path.join(common.DATA_DIR, "fb_posts.json")
+LINK_RE = re.compile(r"^- \[([^\]]+)\]\((https://pickixo\.com[^)]*)\):\s*(.+)$")
+
+
 SCHEMA = {
     "type": "object",
     "properties": {
@@ -24,6 +34,7 @@ SCHEMA = {
                 "properties": {
                     "type": {"type": "string", "enum": ["reel", "photo_or_carousel", "engagement"]},
                     "time_et": {"type": "string"},
+                    "page_url": {"type": "string"},
                     "pillar": {"type": "string"},
                     "title": {"type": "string"},
                     "hook": {"type": "string"},
@@ -42,7 +53,7 @@ SCHEMA = {
                     },
                     "stock_queries": {"type": "array", "items": {"type": "string"}},
                 },
-                "required": ["type", "time_et", "pillar", "title", "hook", "script", "visuals", "caption",
+                "required": ["type", "time_et", "page_url", "pillar", "title", "hook", "script", "visuals", "caption",
                              "hashtags", "steps", "stock_queries"],
                 "additionalProperties": False,
             },
@@ -52,45 +63,57 @@ SCHEMA = {
     "additionalProperties": False,
 }
 
-SYSTEM = """You plan original Facebook content for a US page. Niche: {niche}.
+SYSTEM = """You plan original Facebook posts for the Pickixo brand Page. {niche}.
 Audience: {audience}. Content pillars: {pillars}.
 Make today's posts: {reels} reels, {photos} photo or carousel posts, {eng} engagement posts,
-one post per US Eastern time slot: {times}. Never put two reels in a row. Rotate the
-pillars and make every post a different topic (no near-duplicates of each other).
-Seasonal: it is {date}; use what US households deal with in the next 1-3 weeks (holidays,
-weather, school, bills), but don't force it.
+one post per time slot (Bangladesh time): {times}. Put the time in time_et exactly as given.
+Every post is about ONE page from the list below; put its URL, exactly as listed, in page_url.
+Use a different page for every post, rotate the pillars, and do not use these recently used
+pages: {recent}. Never invent an app, a feature, a price, a rating or a download count: say only
+what the page's description says, in your own words. It is {date}; tie a post to the season or
+a date (exams, Eid, the new school year, winter, pay day) only when it really fits.
+
+Pages (name, URL, what the page says):
+{pages}
+
+Language: write in Bangla when the page is made for Bangladesh (Bangla apps, সহজ প্রাথমিক,
+salary or banking pages), in English for the iOS apps and other English pages. A reel is
+ALWAYS in English (the AI voice speaks English only), so pick an English page for reels, or
+explain a Bangladesh app in simple English.
 
 For each post:
-- title: internal name. hook: the first line/first 2 seconds (curiosity, no clickbait lies).
-- script: for reels a 20-40 second voiceover, step by step, practical and specific; for photo/
+- title: internal name. hook: the first line / first 2 seconds (curiosity, no clickbait lies).
+- script: for reels a 20-35 second voiceover, step by step, practical and specific; for photo/
   carousel the slide texts (Slide 1: ..., Slide 2: ...); for engagement a short question post.
-- visuals: what to film or which AI/stock visuals to use (no people's faces needed, no brands).
-- caption: 1-3 short lines + a question to get comments. If a product is useful, say
-  "link in comments (#ad)" instead of putting a link.
-- hashtags: 3-5, lowercase, no '#'.
+- visuals: calm stock photo or footage that fits (phones, desk, classroom, farm, bank...), no
+  brands and no faces needed.
+- caption: 1-3 short lines + a question to get comments. Do NOT put a link in it; the page
+  link is added after the caption automatically.
+- hashtags: 3-5, lowercase, no '#'; include pickixo.
 - steps: for reels 3-5 steps shown on screen and spoken (title <= 5 words, detail <= 10 words,
   plain and specific); for other posts an empty list.
-- stock_queries: for reels 3-4 short phrases for calm stock footage that fits (scenes, not
-  brands or faces), e.g. "kitchen pantry shelves"; for other posts an empty list.
-Rules: practical, true, no medical/legal/financial guarantees, no exact prices or savings
-promises ("can help you save" is fine), no fake stories, plain friendly US English."""
+- stock_queries: for reels 3-4 short phrases for stock footage that fits (scenes, not
+  brands or faces); for other posts an empty list.
+Rules: true and practical, no guarantees, no fake stories or reviews. Bangladesh pages are not
+official government, railway or bank apps; never say or suggest they are."""
 
 
-def make_and_schedule_reel(p, idx, when, target):
+def make_and_schedule_reel(p, idx, when, target, fbcfg=None):
     """Render a vertical reel for post p and schedule it on the Page."""
+    fbcfg = fbcfg or {}
     cfg = dict(common.settings(), seconds_hook=3.0, seconds_per_item=4.0, seconds_cta=3.0)
     steps = [s for s in p.get("steps", []) if s.get("title")][:5]
     if len(steps) < 2:
         raise RuntimeError("reel has too few steps")
-    script = {"hook": p["hook"][:80], "cta": "Follow for more money-saving home tips",
-              "cta_badge": "Follow for daily tips", "cta_voice_extra": "", "steps_voice": True,
+    script = {"hook": p["hook"][:80], "cta": fbcfg.get("reel_cta", "Follow Pickixo for useful apps"),
+              "cta_badge": "Link in the caption", "cta_voice_extra": "", "steps_voice": True,
               "items": [{"name": s["title"][:40], "benefit": s["detail"][:80]} for s in steps]}
     work = os.path.join(common.WORK_DIR, "fb-reel-{0}".format(idx))
     os.makedirs(work, exist_ok=True)
     try:
         clips, key = [], common.secret("PEXELS_API_KEY")
         if key:
-            queries = list(p.get("stock_queries", [])) + [p.get("pillar", "")[:40], "home kitchen"]
+            queries = list(p.get("stock_queries", [])) + [p.get("pillar", "")[:40], "using smartphone"]
             for c in pexels.find_clips(queries, 3, [], key):
                 try:
                     clips.append(pexels.download(c, work))
@@ -100,9 +123,10 @@ def make_and_schedule_reel(p, idx, when, target):
         if cfg.get("tts_enabled", True):
             voices = tts.voice_scenes(script, tts.voice_for(idx, cfg), work, cfg)
         out = os.path.join(work, "reel.mp4")
-        render.build(script, idx + 3, clips, out, cfg, "Frugal Home Hacks", voice_files=voices)
-        desc = "{0}\n\n{1}\n\n{2}\nVoice: AI-generated · Stock footage: Pexels".format(
-            p["hook"].strip(), p["caption"].strip(), " ".join("#" + h.strip("#") for h in p["hashtags"][:5]))
+        render.build(script, idx + 3, clips, out, cfg, fbcfg.get("brand", "Pickixo"), voice_files=voices)
+        desc = "{0}\n\n{1}\n\n🔗 {2}\n\n{3}\nVoice: AI-generated · Stock footage: Pexels".format(
+            p["hook"].strip(), p["caption"].strip(), p["page_url"],
+            " ".join("#" + h.strip("#") for h in p["hashtags"][:5]))
         vid = facebook.upload_reel(target["page_id"], target["token"], out, desc, when)
         common.log("reel scheduled: {0} at {1}".format(vid, when.isoformat()))
         return vid
@@ -110,28 +134,70 @@ def make_and_schedule_reel(p, idx, when, target):
         shutil.rmtree(work, ignore_errors=True)
 
 
+def site_pages(url):
+    """[(name, url, description)] from pickixo.com/llms.txt; [] if it can't be read."""
+    req = urllib.request.Request(url, headers={"User-Agent": "pickixo-fb/1.0"})
+    try:
+        with urllib.request.urlopen(req, timeout=30) as r:
+            text = r.read().decode("utf-8")
+    except Exception as e:
+        common.log("facebook: page list not readable: " + str(e)[:150])
+        return []
+    out = []
+    for line in text.splitlines():
+        m = LINK_RE.match(line.strip())
+        if m:
+            out.append((m.group(1), m.group(2), m.group(3)[:300]))
+    return out
+
+
+def bd_to_utc(date, time_bd):
+    """'8:30 PM' Bangladesh time (UTC+6, no daylight saving) on date -> aware UTC datetime."""
+    t = datetime.strptime(time_bd.strip().upper(), "%I:%M %p")
+    d = datetime.strptime(date, "%Y-%m-%d").replace(hour=t.hour, minute=t.minute)
+    return (d - timedelta(hours=6)).replace(tzinfo=timezone.utc)
+
+
+def slot_utc(cfg, date, slot):
+    return bd_to_utc(date, slot) if cfg.get("schedule_bd") else facebook.et_to_utc(date, slot)
+
+
+def with_link(text, url):
+    return text.strip() + "\n\n🔗 " + url
+
+
 def main(test_reel=False):
     cfg = common.load_json(common.os.path.join(common.CONFIG_DIR, "facebook.json"), {})
     now = datetime.now(timezone.utc)
+    pages = site_pages(cfg.get("source", "https://pickixo.com/llms.txt"))
+    if not pages:
+        common.log("facebook: no pickixo.com pages to post about, nothing made")
+        return
+    urls = {u for _, u, _ in pages}
+    st = common.load_json(STATE, {"recent": []})
+    recent = [r["url"] for r in st.get("recent", [])][-12:]
+    times = cfg.get("schedule_bd") or cfg.get("schedule_us_et", [])
     sysmsg = SYSTEM.format(niche=cfg.get("niche"), audience=cfg.get("audience"),
                            pillars="; ".join(cfg.get("pillars", [])),
                            reels=cfg["per_day"]["reels"], photos=cfg["per_day"]["photo_or_carousel"],
-                           eng=cfg["per_day"]["engagement"], times=", ".join(cfg.get("schedule_us_et", [])),
+                           eng=cfg["per_day"]["engagement"], times=", ".join(times),
+                           recent=", ".join(recent) or "none",
+                           pages="\n".join("- {0} | {1} | {2}".format(n, u, d) for n, u, d in pages),
                            date=now.strftime("%B %d, %Y"))
     res = content._call_json(sysmsg, "Write today's posts.", SCHEMA, common.settings(), 12000)
-    posts = res.get("posts", [])[:sum(cfg["per_day"].values())]
+    posts = [p for p in res.get("posts", []) if p.get("page_url") in urls][:sum(cfg["per_day"].values())]
     if test_reel:  # one real reel only, at the evening slot, no other posts, no dashboard update
         reels = [p for p in posts if p["type"] == "reel"]
         if not reels:
             raise SystemExit("no reel in the plan")
         p = reels[0]
-        when = facebook.et_to_utc(now.strftime("%Y-%m-%d"), cfg.get("schedule_us_et", ["7:30 PM"])[-1])
+        when = slot_utc(cfg, now.strftime("%Y-%m-%d"), (times or ["8:30 PM"])[-1])
         if when < now + timedelta(minutes=20):
             when += timedelta(days=1)
         target = dashboard.fb_token() if dashboard.enabled() else {
             "page_id": common.secret("FB_PAGE_ID"), "token": common.secret("FB_PAGE_TOKEN")}
         print("test reel:", p["title"], "|", when.isoformat(), "| page", target.get("name", target["page_id"]))
-        make_and_schedule_reel(p, 0, when, target)
+        make_and_schedule_reel(p, 0, when, target, cfg)
         return
     date = now.strftime("%Y-%m-%d")
     # Post route: the Graph API if FB secrets exist, otherwise the Facebook Page connected in Buffer.
@@ -164,19 +230,20 @@ def main(test_reel=False):
                 p["status"] = "reel: not posted (needs the Page connected in the dashboard)"
                 continue
             try:
-                when = facebook.et_to_utc(date, p["time_et"])
+                when = slot_utc(cfg, date, p["time_et"])
                 if when < now + timedelta(minutes=20):
                     when += timedelta(days=1)
-                make_and_schedule_reel(p, idx, when, reel_target)
-                p["status"] = "scheduled " + p["time_et"] + " ET (reel)"
+                make_and_schedule_reel(p, idx, when, reel_target, cfg)
+                p["status"] = "scheduled " + p["time_et"] + " BD (reel)"
             except Exception as e:
                 p["status"] = "error: reel " + str(e)[:150]
             continue
         try:
-            when = facebook.et_to_utc(date, p["time_et"])
+            when = slot_utc(cfg, date, p["time_et"])
             if when < now + timedelta(minutes=20):
                 when += timedelta(days=1)
-            msg = p["caption"].strip() + "\n\n" + " ".join("#" + h.strip("#") for h in p["hashtags"][:5])
+            msg = with_link(p["caption"], p["page_url"]) + "\n\n" + \
+                " ".join("#" + h.strip("#") for h in p["hashtags"][:5])
             img = ""
             if p["type"] == "photo_or_carousel":
                 img = facebook.pexels_photo(p["visuals"][:80]) or facebook.pexels_photo(p["pillar"][:60])
@@ -189,9 +256,15 @@ def main(test_reel=False):
                 facebook.schedule_photo(msg, img, when) if img else facebook.schedule_text(msg, when)
             else:
                 buffer.create_post(bch[1], msg, img, when.strftime("%Y-%m-%dT%H:%M:%S.000Z"))
-            p["status"] = "scheduled " + p["time_et"] + " ET (" + via + ")"
+            p["status"] = "scheduled " + p["time_et"] + " BD (" + via + ")"
         except Exception as e:
             p["status"] = "error: " + str(e)[:150]
+    if auto:
+        for p in posts:
+            if str(p.get("status", "")).startswith("scheduled"):
+                st.setdefault("recent", []).append({"date": date, "url": p["page_url"]})
+        st["recent"] = st.get("recent", [])[-40:]
+        common.save_json(STATE, st)
     payload = {"date": date, "created": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "posts": posts,
                "autopost": bool(auto)}
     if dashboard.enabled():

@@ -738,11 +738,11 @@ function fbSection(d, plan, fp) {
   const planHtml = plan ? `<div class="card"><h3>Niche: ${esc(plan.niche)}</h3>
 <p class="muted"><b>Audience:</b> ${esc(plan.audience)}</p><p class="muted"><b>Why:</b> ${esc(plan.why)}</p>
 <p class="muted"><b>Pillars:</b> ${esc((plan.pillars || []).join(" · "))}</p>
-<p class="muted"><b>Post times (US Eastern):</b> ${esc((plan.schedule_us_et || []).join(", "))} · <b>Name ideas:</b> ${esc((plan.page_name_ideas || []).join(", "))}</p>
+<p class="muted"><b>Post times (${plan.schedule_bd ? "Bangladesh" : "US Eastern"}):</b> ${esc((plan.schedule_bd || plan.schedule_us_et || []).join(", "))}${plan.source ? ` · <b>Pages from:</b> ${esc(plan.source)}` : ""}</p>
 <p class="muted"><b>Rules:</b> ${esc((plan.rules || []).join(" "))}</p></div>` : "";
   const posts = (d.posts || []).map((p, n) => `<div class="card">
 <span class="pill ${String(p.status).startsWith("scheduled") ? "on" : String(p.status).startsWith("error") ? "err" : "off"}">${esc(p.status || p.type)}</span>
-<span class="muted">${esc(p.type)} · ${esc(p.time_et)} ET</span>
+<span class="muted">${esc(p.type)} · ${esc(p.time_et)} ${plan && plan.schedule_bd ? "BD" : "ET"}</span>
 <h3>${esc(p.title)}</h3><p class="muted">${esc(p.pillar)}</p>
 <p><b>Hook:</b> ${esc(p.hook)}</p>
 <div class="prompt" id="fbs-${n}">${esc(p.script)}</div>

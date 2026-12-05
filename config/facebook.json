@@ -1,21 +1,23 @@
 {
-  "niche": "Frugal Home Hacks: save money at home (US families)",
-  "audience": "US adults 30-64, mostly women and parents, who run a household on a budget",
-  "why": "Biggest US Facebook audience (women 35-64), family/cooking/DIY content is earning again, and money-saving brings finance-type advertisers (higher CPM) without the expertise and risk of pure finance. It also fits the existing home & kitchen Shorts, Pinterest and shop, so content can be reused.",
+  "brand": "Pickixo",
+  "niche": "Pickixo (pickixo.com): apps and free tools made in Bangladesh",
+  "audience": "People in Bangladesh who use Android phones (parents, students, farmers, government employees, bank customers), plus iPhone/iPad/Mac users worldwide for the English iOS apps",
+  "why": "This is the Pickixo brand Page. Every post shows one real pickixo.com page and links to it, so the Page, the site and the apps point at each other (brand search and AI answers).",
+  "source": "https://pickixo.com/llms.txt",
   "pillars": [
-    "Grocery & kitchen savings (meal prep, food storage, stretching groceries)",
-    "Cleaning & organization hacks with cheap household items",
-    "Lower your bills (energy, water, subscriptions) with simple home changes",
-    "Budget home & holiday decor / DIY",
-    "Useful budget finds under $30 (affiliate, with disclosure)"
+    "One app, one problem it solves (how to use it, step by step)",
+    "সহজ প্রাথমিক: a Class 1-5 lesson tip or exam tip for parents",
+    "Free calculators: salary / pay scale / banking (FDR, DPS) questions people ask",
+    "iPhone, iPad and Mac apps (PlanTally, Polyscan, ArchiveX, ConstructionCalc, Music Player)",
+    "Behind Pickixo: building apps in Bangladesh with AI"
   ],
-  "schedule_us_et": ["7:00 AM", "9:30 AM", "12:00 PM", "2:30 PM", "5:00 PM", "7:30 PM", "9:30 PM"],
-  "per_day": {"reels": 3, "photo_or_carousel": 2, "engagement": 2},
-  "page_name_ideas": ["Smart Saving Home", "Frugal Home Hacks", "The Thrifty Nest"],
+  "schedule_bd": ["9:00 AM", "1:00 PM", "5:30 PM", "8:30 PM"],
+  "per_day": {"reels": 1, "photo_or_carousel": 2, "engagement": 1},
+  "reel_cta": "Follow Pickixo for useful apps",
   "rules": [
-    "Original only: your own script, voice, footage or AI visuals you made. No reposting other creators (Meta demonetizes duplicative content since March 2026).",
-    "No clickbait, no fake 'before/after', no medical or guaranteed-savings claims.",
-    "Affiliate links only with '#ad' / 'affiliate link' and never in paid ads.",
-    "Post at US Eastern times; Bangladesh is 10-11 hours ahead."
+    "Every post is about one page listed in pickixo.com/llms.txt and links to it; never invent an app, feature, price or download count.",
+    "Bangla for pages made for Bangladesh, English for the iOS apps and other English pages; reels are always English (the AI voice speaks English only).",
+    "No clickbait, no guarantees, no fake reviews or user stories.",
+    "Pages made for Bangladesh are not official government or bank apps; never say they are."
   ]
 }

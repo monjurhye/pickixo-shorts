@@ -124,8 +124,8 @@ jobs:
         run: |
           git config user.name "pickixo-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/mtl_posts.json 2>/dev/null || true
+          git add data/mtl_posts.json data/fb_posts.json 2>/dev/null || true
           git diff --cached --quiet && exit 0
-          git commit -m "MTL topics $(date -u +%F)"
+          git commit -m "MTL topics + Facebook pages used $(date -u +%F)"
           for i in 1 2 3; do git pull --rebase -q && git push && exit 0; sleep 5; done
           exit 1
