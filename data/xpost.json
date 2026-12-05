@@ -512,23 +512,39 @@
       "views": 92,
       "threads": "ok 18170271757440894",
       "bluesky": "ok at://did:plc:vho2xrhrfgivuma3idl2bm2u/app.bsky.feed.post/3n3utbvr6at2e"
+    },
+    "2026-12-04-ch11-baby-travel-portable-changing-pad-finds": {
+      "key": "2026-12-04-ch11-baby-travel-portable-changing-pad-finds",
+      "title": "Baby travel portable changing pad finds",
+      "at": "2026-12-05T13:15:58Z",
+      "views": 366,
+      "threads": "ok 18010066722439076",
+      "bluesky": "ok at://did:plc:vho2xrhrfgivuma3idl2bm2u/app.bsky.feed.post/3n3wfb2o2xy2z"
+    },
+    "2026-12-04-ch15-pc-gaming-performance-and-monitoring-fin": {
+      "key": "2026-12-04-ch15-pc-gaming-performance-and-monitoring-fin",
+      "title": "4 PC Gaming Performance And Monitoring Finds On Amazon",
+      "at": "2026-12-05T13:16:48Z",
+      "views": 180,
+      "threads": "ok 18294817111295163",
+      "bluesky": "ok at://did:plc:vho2xrhrfgivuma3idl2bm2u/app.bsky.feed.post/3n3wfct2bio23"
     }
   },
   "queue": {
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "keys": [
-      "2026-12-01-ch04-dog-agility-training-equipment",
-      "2026-12-03-ch13-backpacking-emergency-shelter-gear",
-      "2026-12-02-ch04-dog-bathing-essentials",
-      "2026-12-01-ch02-game-night-gift-finds-under-25",
-      "2026-12-01-ch16-smart-home-cleaning-devices"
+      "2026-12-04-ch11-baby-travel-portable-changing-pad-finds",
+      "2026-12-04-ch15-pc-gaming-performance-and-monitoring-fin",
+      "2026-12-04-ch04-dog-car-travel-essentials",
+      "2026-12-03-ch04-travel-pet-essentials",
+      "2026-12-02-ch20-bedroom-closet-shoe-storage-finds"
     ],
     "views": {
-      "2026-12-01-ch04-dog-agility-training-equipment": 138,
-      "2026-12-03-ch13-backpacking-emergency-shelter-gear": 137,
-      "2026-12-02-ch04-dog-bathing-essentials": 137,
-      "2026-12-01-ch02-game-night-gift-finds-under-25": 102,
-      "2026-12-01-ch16-smart-home-cleaning-devices": 92
+      "2026-12-04-ch11-baby-travel-portable-changing-pad-finds": 366,
+      "2026-12-04-ch15-pc-gaming-performance-and-monitoring-fin": 180,
+      "2026-12-04-ch04-dog-car-travel-essentials": 146,
+      "2026-12-03-ch04-travel-pet-essentials": 84,
+      "2026-12-02-ch20-bedroom-closet-shoe-storage-finds": 84
     }
   }
 }
