@@ -1,9 +1,11 @@
 """Daily Facebook posts for the Pickixo brand Page (config/facebook.json), fully automatic.
 
 Every post is about one real pickixo.com page, taken from https://pickixo.com/llms.txt (the
-site builds that list from its own app pages), and ends with that page's link. Photo and
-question posts are scheduled on the connected Page; reels are rendered (Pexels clips + AI
-voice + on-screen steps, same engine as the Shorts) and scheduled through the Reels API.
+site builds that list from its own app pages). What gets a Page seen now (fb_page.py): Reels
+(shown to non-followers), original visuals, and no outside link in the post text. So reels are
+rendered over a slow scroll of the real page (AI voice + on-screen steps, same engine as the
+Shorts), photo posts show a screenshot of the page, and the link goes in the Page's first
+comment once the post is live (comment_links, run again by the Shorts runs).
 Times are Bangladesh time (config "schedule_bd"). Everything is also shown in the dashboard.
 Pages used in the last days are remembered in data/fb_posts.json so posts don't repeat."""
 
@@ -16,7 +18,7 @@ import shutil
 
 from datetime import datetime, timedelta, timezone
 
-from . import buffer, common, content, dashboard, facebook, pexels, render, tts
+from . import buffer, common, content, dashboard, facebook, fb_page, pexels, render, tts
 
 import re
 
@@ -82,13 +84,15 @@ ALWAYS in English (the AI voice speaks English only), so pick an English page fo
 explain a Bangladesh app in simple English.
 
 For each post:
-- title: internal name. hook: the first line / first 2 seconds (curiosity, no clickbait lies).
+- title: internal name. hook: the first line / first 2 seconds, under 9 words, the problem the
+  viewer has (no clickbait lies); a reel lives or dies on it.
 - script: for reels a 20-35 second voiceover, step by step, practical and specific; for photo/
   carousel the slide texts (Slide 1: ..., Slide 2: ...); for engagement a short question post.
-- visuals: calm stock photo or footage that fits (phones, desk, classroom, farm, bank...), no
-  brands and no faces needed.
-- caption: 1-3 short lines + a question to get comments. Do NOT put a link in it; the page
-  link is added after the caption automatically.
+- visuals: what the picture shows. Photo posts and reels show a real screenshot of the page
+  itself, so describe the scene only for a fallback stock photo (no brands, no faces).
+- caption: 1-3 short lines that give a real, useful tip on their own, then a question people
+  can answer in a word or two. Do NOT put a link or a URL in it: the link goes in the first
+  comment automatically.
 - hashtags: 3-5, lowercase, no '#'; include pickixo.
 - steps: for reels 3-5 steps shown on screen and spoken (title <= 5 words, detail <= 10 words,
   plain and specific); for other posts an empty list.
@@ -106,13 +110,21 @@ def make_and_schedule_reel(p, idx, when, target, fbcfg=None):
     if len(steps) < 2:
         raise RuntimeError("reel has too few steps")
     script = {"hook": p["hook"][:80], "cta": fbcfg.get("reel_cta", "Follow Pickixo for useful apps"),
-              "cta_badge": "Link in the caption", "cta_voice_extra": "", "steps_voice": True,
+              "cta_badge": "Link in the comments", "cta_voice_extra": "", "steps_voice": True,
               "items": [{"name": s["title"][:40], "benefit": s["detail"][:80]} for s in steps]}
     work = os.path.join(common.WORK_DIR, "fb-reel-{0}".format(idx))
     os.makedirs(work, exist_ok=True)
     try:
         clips, key = [], common.secret("PEXELS_API_KEY")
-        if key:
+        stock = False
+        try:
+            shot = fb_page.page_shot(p["page_url"], os.path.join(work, "shot.png"))
+            if shot:
+                clips = fb_page.scroll_clips(shot, work, len(steps) + 2)
+        except Exception as e:
+            common.log("reel page clips failed: " + str(e)[:150])
+        if not clips and key:
+            stock = True
             queries = list(p.get("stock_queries", [])) + [p.get("pillar", "")[:40], "using smartphone"]
             for c in pexels.find_clips(queries, 3, [], key):
                 try:
@@ -124,9 +136,10 @@ def make_and_schedule_reel(p, idx, when, target, fbcfg=None):
             voices = tts.voice_scenes(script, tts.voice_for(idx, cfg), work, cfg)
         out = os.path.join(work, "reel.mp4")
         render.build(script, idx + 3, clips, out, cfg, fbcfg.get("brand", "Pickixo"), voice_files=voices)
-        desc = "{0}\n\n{1}\n\n🔗 {2}\n\n{3}\nVoice: AI-generated · Stock footage: Pexels".format(
-            p["hook"].strip(), p["caption"].strip(), p["page_url"],
-            " ".join("#" + h.strip("#") for h in p["hashtags"][:5]))
+        desc = "{0}\n\n{1}\n\n{2}\n\n{3}\n{4}".format(
+            p["hook"].strip(), p["caption"].strip(), link_hint(p["caption"]),
+            " ".join("#" + h.strip("#") for h in p["hashtags"][:5]),
+            "Voice: AI-generated" + (" · Stock footage: Pexels" if stock else ""))
         vid = facebook.upload_reel(target["page_id"], target["token"], out, desc, when)
         common.log("reel scheduled: {0} at {1}".format(vid, when.isoformat()))
         return vid
@@ -162,8 +175,34 @@ def slot_utc(cfg, date, slot):
     return bd_to_utc(date, slot) if cfg.get("schedule_bd") else facebook.et_to_utc(date, slot)
 
 
-def with_link(text, url):
-    return text.strip() + "\n\n🔗 " + url
+def link_hint(text):
+    """'link in the first comment' line, in Bangla when the post is in Bangla."""
+    if re.search("[\u0980-\u09FF]", text or ""):
+        return "👇 লিংক প্রথম কমেন্টে"
+    return "👇 Link in the first comment"
+
+
+def assign_slots(posts, times):
+    """Photo/question posts get the first (morning) slot, reels the evening slots, where
+    people in Bangladesh watch the most. Keeps the AI's order inside each kind."""
+    order = {"photo_or_carousel": 0, "engagement": 0, "reel": 1}
+    posts = sorted(posts, key=lambda p: order.get(p["type"], 0))
+    for p, t in zip(posts, times):
+        p["time_et"] = t
+    return posts
+
+
+def run_link_comments(st, target=None):
+    """Add the page link as the first comment on our live posts (see fb_page)."""
+    items = st.get("links", [])
+    if not items:
+        return 0
+    try:
+        target = target or dashboard.fb_token()
+    except Exception as e:
+        common.log("link comments: no page token: " + str(e)[:150])
+        return 0
+    return fb_page.comment_links(target, items)
 
 
 def main(test_reel=False):
@@ -175,6 +214,8 @@ def main(test_reel=False):
         return
     urls = {u for _, u, _ in pages}
     st = common.load_json(STATE, {"recent": []})
+    if dashboard.enabled():
+        run_link_comments(st)
     recent = [r["url"] for r in st.get("recent", [])][-12:]
     times = cfg.get("schedule_bd") or cfg.get("schedule_us_et", [])
     sysmsg = SYSTEM.format(niche=cfg.get("niche"), audience=cfg.get("audience"),
@@ -186,6 +227,7 @@ def main(test_reel=False):
                            date=now.strftime("%B %d, %Y"))
     res = content._call_json(sysmsg, "Write today's posts.", SCHEMA, common.settings(), 12000)
     posts = [p for p in res.get("posts", []) if p.get("page_url") in urls][:sum(cfg["per_day"].values())]
+    posts = assign_slots(posts, times)
     if test_reel:  # one real reel only, at the evening slot, no other posts, no dashboard update
         reels = [p for p in posts if p["type"] == "reel"]
         if not reels:
@@ -221,6 +263,7 @@ def main(test_reel=False):
                 {"page_id": common.secret("FB_PAGE_ID"), "token": common.secret("FB_PAGE_TOKEN")} if via == "graph" else None)
         except Exception as e:
             common.log("reels: no page token: " + str(e)[:150])
+    links = []
     for idx, p in enumerate(posts):
         p["status"] = "idea"
         if not auto:
@@ -233,7 +276,8 @@ def main(test_reel=False):
                 when = slot_utc(cfg, date, p["time_et"])
                 if when < now + timedelta(minutes=20):
                     when += timedelta(days=1)
-                make_and_schedule_reel(p, idx, when, reel_target, cfg)
+                vid = make_and_schedule_reel(p, idx, when, reel_target, cfg)
+                links.append({"id": vid, "when": when.strftime("%Y-%m-%dT%H:%M:%SZ"), "url": p["page_url"]})
                 p["status"] = "scheduled " + p["time_et"] + " BD (reel)"
             except Exception as e:
                 p["status"] = "error: reel " + str(e)[:150]
@@ -242,8 +286,24 @@ def main(test_reel=False):
             when = slot_utc(cfg, date, p["time_et"])
             if when < now + timedelta(minutes=20):
                 when += timedelta(days=1)
-            msg = with_link(p["caption"], p["page_url"]) + "\n\n" + \
+            msg = p["caption"].strip() + "\n\n" + link_hint(p["caption"]) + "\n\n" + \
                 " ".join("#" + h.strip("#") for h in p["hashtags"][:5])
+            stamp = when.strftime("%Y-%m-%dT%H:%M:%SZ")
+            if p["type"] == "photo_or_carousel" and reel_target:  # real screenshot of the page
+                work = os.path.join(common.WORK_DIR, "fb-photo-{0}".format(idx))
+                os.makedirs(work, exist_ok=True)
+                try:
+                    shot = fb_page.page_shot(p["page_url"], os.path.join(work, "shot.png"))
+                    if shot:
+                        jpg = fb_page.photo_from_shot(shot, os.path.join(work, "post.jpg"))
+                        pid = fb_page.schedule_photo_file(reel_target, jpg, p["hook"].strip() + "\n\n" + msg, when)
+                        links.append({"id": pid, "when": stamp, "url": p["page_url"]})
+                        p["status"] = "scheduled " + p["time_et"] + " BD (page screenshot)"
+                        continue
+                except Exception as e:
+                    common.log("screenshot photo failed, using a stock photo: " + str(e)[:200])
+                finally:
+                    shutil.rmtree(work, ignore_errors=True)
             img = ""
             if p["type"] == "photo_or_carousel":
                 img = facebook.pexels_photo(p["visuals"][:80]) or facebook.pexels_photo(p["pillar"][:60])
@@ -251,9 +311,11 @@ def main(test_reel=False):
                     raise facebook.FBError("no photo found")
             msg = p["hook"].strip() + "\n\n" + msg
             if via == "dashboard":
-                dashboard.fb_post(msg, img, int(when.timestamp()))
+                r = dashboard.fb_post(msg, img, int(when.timestamp()))
+                links.append({"id": r.get("id", ""), "when": stamp, "url": p["page_url"]})
             elif via == "graph":
-                facebook.schedule_photo(msg, img, when) if img else facebook.schedule_text(msg, when)
+                r = facebook.schedule_photo(msg, img, when) if img else facebook.schedule_text(msg, when)
+                links.append({"id": r.get("post_id") or r.get("id", ""), "when": stamp, "url": p["page_url"]})
             else:
                 buffer.create_post(bch[1], msg, img, when.strftime("%Y-%m-%dT%H:%M:%S.000Z"))
             p["status"] = "scheduled " + p["time_et"] + " BD (" + via + ")"
@@ -264,6 +326,9 @@ def main(test_reel=False):
             if str(p.get("status", "")).startswith("scheduled"):
                 st.setdefault("recent", []).append({"date": date, "url": p["page_url"]})
         st["recent"] = st.get("recent", [])[-40:]
+        cutoff = (now - timedelta(days=4)).strftime("%Y-%m-%dT%H:%M:%SZ")
+        st["links"] = [x for x in st.get("links", []) if x.get("when", "") >= cutoff] + \
+            [x for x in links if x.get("id")]
         common.save_json(STATE, st)
     payload = {"date": date, "created": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "posts": posts,
                "autopost": bool(auto)}
@@ -274,7 +339,10 @@ def main(test_reel=False):
 
 if __name__ == "__main__":
     import sys
-    if "--check" in sys.argv:
+    if "--comments" in sys.argv:  # quick pass from the Shorts runs: link comments only
+        if dashboard.enabled():
+            print("link comments added:", run_link_comments(common.load_json(STATE, {})))
+    elif "--check" in sys.argv:
         if facebook.enabled():
             print(facebook.check())
         print("dashboard facebook:", dashboard.fb_state() if dashboard.enabled() else "no PIPELINE_KEY")

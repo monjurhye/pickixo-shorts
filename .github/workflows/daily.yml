@@ -44,6 +44,15 @@ jobs:
       - name: Install Python packages
         run: pip install -r requirements.txt
 
+      # Pickixo Facebook Page: the page link goes in the first comment, added soon after the post is
+      # live (posts are timed just before these runs). Quick; a failure never stops the Shorts.
+      - name: Facebook link comments
+        continue-on-error: true
+        timeout-minutes: 5
+        env:
+          PIPELINE_KEY: ${{ secrets.PIPELINE_KEY }}
+        run: python -m pipeline.fb_ideas --comments
+
       - name: Cache Kokoro voice model (free TTS, ~350 MB, downloaded once)
         uses: actions/cache@v4
         with:

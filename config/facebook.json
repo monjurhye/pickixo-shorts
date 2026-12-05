@@ -2,7 +2,7 @@
   "brand": "Pickixo",
   "niche": "Pickixo (pickixo.com): apps and free tools made in Bangladesh",
   "audience": "People in Bangladesh who use Android phones (parents, students, farmers, government employees, bank customers), plus iPhone/iPad/Mac users worldwide for the English iOS apps",
-  "why": "This is the Pickixo brand Page. Every post shows one real pickixo.com page and links to it, so the Page, the site and the apps point at each other (brand search and AI answers).",
+  "why": "This is the Pickixo brand Page. Every post shows one real pickixo.com page and links to it, so the Page, the site and the apps point at each other (brand search and AI answers). Reach plan (2026-12-05): almost all of the old followers are in Vietnam and never see or react to posts, so views must come from Facebook recommending posts to new people: 2 reels a day over the real page, 1 photo with a real screenshot, no link in the post (it goes in the first comment), slots right before the 8am / 7pm / 11pm runs that add those comments.",
   "source": "https://pickixo.com/llms.txt",
   "pillars": [
     "One app, one problem it solves (how to use it, step by step)",
@@ -11,13 +11,22 @@
     "iPhone, iPad and Mac apps (PlanTally, Polyscan, ArchiveX, ConstructionCalc, Music Player)",
     "Behind Pickixo: building apps in Bangladesh with AI"
   ],
-  "schedule_bd": ["9:00 AM", "1:00 PM", "5:30 PM", "8:30 PM"],
-  "per_day": {"reels": 1, "photo_or_carousel": 2, "engagement": 1},
+  "schedule_bd": [
+    "7:40 AM",
+    "6:30 PM",
+    "10:30 PM"
+  ],
+  "per_day": {
+    "reels": 2,
+    "photo_or_carousel": 1,
+    "engagement": 0
+  },
   "reel_cta": "Follow Pickixo for useful apps",
   "rules": [
     "Every post is about one page listed in pickixo.com/llms.txt and links to it; never invent an app, feature, price or download count.",
     "Bangla for pages made for Bangladesh, English for the iOS apps and other English pages; reels are always English (the AI voice speaks English only).",
     "No clickbait, no guarantees, no fake reviews or user stories.",
-    "Pages made for Bangladesh are not official government or bank apps; never say they are."
+    "Pages made for Bangladesh are not official government or bank apps; never say they are.",
+    "Every caption must be useful without clicking: the tip itself, not a teaser."
   ]
 }
