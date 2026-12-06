@@ -552,23 +552,39 @@
       "views": 84,
       "threads": "ok 18130111672933981",
       "bluesky": "ok at://did:plc:vho2xrhrfgivuma3idl2bm2u/app.bsky.feed.post/3n3xdgu4xkj2a"
+    },
+    "2026-12-05-ch11-baby-travel-portable-potty-and-travel-to": {
+      "key": "2026-12-05-ch11-baby-travel-portable-potty-and-travel-to",
+      "title": "4 travel potty essentials for toddlers",
+      "at": "2026-12-06T13:20:17Z",
+      "views": 272,
+      "threads": "ok 18152676214569491",
+      "bluesky": "ok at://did:plc:vho2xrhrfgivuma3idl2bm2u/app.bsky.feed.post/3n3yvysfgiv24"
+    },
+    "2026-12-05-ch04-dog-waste-cleanup-tools": {
+      "key": "2026-12-05-ch04-dog-waste-cleanup-tools",
+      "title": "Easy Dog Waste Cleanup Tools",
+      "at": "2026-12-06T13:21:44Z",
+      "views": 267,
+      "threads": "ok 17979846756157697",
+      "bluesky": "ok at://did:plc:vho2xrhrfgivuma3idl2bm2u/app.bsky.feed.post/3n3yw36rytj27"
     }
   },
   "queue": {
-    "date": "2026-12-05",
+    "date": "2026-12-06",
     "keys": [
-      "2026-12-04-ch11-baby-travel-portable-changing-pad-finds",
-      "2026-12-04-ch15-pc-gaming-performance-and-monitoring-fin",
-      "2026-12-04-ch04-dog-car-travel-essentials",
-      "2026-12-03-ch04-travel-pet-essentials",
-      "2026-12-02-ch20-bedroom-closet-shoe-storage-finds"
+      "2026-12-05-ch11-baby-travel-portable-potty-and-travel-to",
+      "2026-12-05-ch04-dog-waste-cleanup-tools",
+      "2026-12-05-ch13-backpacking-camp-kitchen-gear",
+      "2026-12-05-ch18-fun-toy-cars-and-ramp-sets-for-kids",
+      "2026-12-05-ch20-bedroom-thermal-and-seasonal-bedding-fin"
     ],
     "views": {
-      "2026-12-04-ch11-baby-travel-portable-changing-pad-finds": 366,
-      "2026-12-04-ch15-pc-gaming-performance-and-monitoring-fin": 180,
-      "2026-12-04-ch04-dog-car-travel-essentials": 146,
-      "2026-12-03-ch04-travel-pet-essentials": 84,
-      "2026-12-02-ch20-bedroom-closet-shoe-storage-finds": 84
+      "2026-12-05-ch11-baby-travel-portable-potty-and-travel-to": 272,
+      "2026-12-05-ch04-dog-waste-cleanup-tools": 267,
+      "2026-12-05-ch13-backpacking-camp-kitchen-gear": 240,
+      "2026-12-05-ch18-fun-toy-cars-and-ramp-sets-for-kids": 231,
+      "2026-12-05-ch20-bedroom-thermal-and-seasonal-bedding-fin": 199
     }
   }
 }
