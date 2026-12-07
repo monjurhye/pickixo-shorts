@@ -11,6 +11,18 @@
     {
       "date": "2026-12-06",
       "url": "https://pickixo.com/polyscan"
+    },
+    {
+      "date": "2026-12-07",
+      "url": "https://pickixo.com/wifi-detective"
+    },
+    {
+      "date": "2026-12-07",
+      "url": "https://pickixo.com/archivex"
+    },
+    {
+      "date": "2026-12-07",
+      "url": "https://pickixo.com/music-player"
     }
   ],
   "links": [
@@ -28,6 +40,21 @@
       "id": "1191784596602884",
       "when": "2026-12-06T16:30:00Z",
       "url": "https://pickixo.com/polyscan"
+    },
+    {
+      "id": "122157834597070936",
+      "when": "2026-12-08T01:40:00Z",
+      "url": "https://pickixo.com/wifi-detective"
+    },
+    {
+      "id": "1720048956376798",
+      "when": "2026-12-07T12:30:00Z",
+      "url": "https://pickixo.com/archivex"
+    },
+    {
+      "id": "1625452115518497",
+      "when": "2026-12-07T16:30:00Z",
+      "url": "https://pickixo.com/music-player"
     }
   ]
 }
