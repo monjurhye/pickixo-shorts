@@ -632,23 +632,39 @@
       "views": 75,
       "threads": "ok 18501409744105746",
       "bluesky": "ok at://did:plc:vho2xrhrfgivuma3idl2bm2u/app.bsky.feed.post/3n44elenccn2a"
+    },
+    "2026-12-05-ch07-botanical-bulb-planting-and-digging-tool": {
+      "key": "2026-12-05-ch07-botanical-bulb-planting-and-digging-tool",
+      "title": "4 Handy bulb planting and digging tools",
+      "at": "2026-12-08T13:29:39Z",
+      "views": 75,
+      "threads": "ok 18076812683764287",
+      "bluesky": "ok at://did:plc:vho2xrhrfgivuma3idl2bm2u/app.bsky.feed.post/3n45xgiomd32z"
+    },
+    "2026-12-05-ch02-cozy-desk-accessories-under-25": {
+      "key": "2026-12-05-ch02-cozy-desk-accessories-under-25",
+      "title": "Cozy desk accessories under 25",
+      "at": "2026-12-08T13:30:36Z",
+      "views": 72,
+      "threads": "ok 18121249250125027",
+      "bluesky": "ok at://did:plc:vho2xrhrfgivuma3idl2bm2u/app.bsky.feed.post/3n45xic7o5o26"
     }
   },
   "queue": {
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "keys": [
-      "2026-12-05-ch03-creative-toy-storage-and-playroom-organi",
-      "2026-12-04-ch03-kitchen-drawer-organization-finds",
-      "2026-12-04-ch20-bedroom-morning-routine-footwear-and-sli",
-      "2026-12-04-ch16-smart-home-routine-assistants",
-      "2026-12-04-ch07-botanical-hand-tools-and-weeding-accesso"
+      "2026-12-05-ch07-botanical-bulb-planting-and-digging-tool",
+      "2026-12-05-ch02-cozy-desk-accessories-under-25",
+      "2026-12-05-ch17-smart-road-trip-car-organization-and-com",
+      "2026-12-05-ch09-pedicure-and-foot-care-tools",
+      "2026-12-05-ch06-minimalist-bathroom-wall-decor-finds"
     ],
     "views": {
-      "2026-12-05-ch03-creative-toy-storage-and-playroom-organi": 119,
-      "2026-12-04-ch03-kitchen-drawer-organization-finds": 97,
-      "2026-12-04-ch20-bedroom-morning-routine-footwear-and-sli": 85,
-      "2026-12-04-ch16-smart-home-routine-assistants": 76,
-      "2026-12-04-ch07-botanical-hand-tools-and-weeding-accesso": 75
+      "2026-12-05-ch07-botanical-bulb-planting-and-digging-tool": 75,
+      "2026-12-05-ch02-cozy-desk-accessories-under-25": 72,
+      "2026-12-05-ch17-smart-road-trip-car-organization-and-com": 69,
+      "2026-12-05-ch09-pedicure-and-foot-care-tools": 64,
+      "2026-12-05-ch06-minimalist-bathroom-wall-decor-finds": 57
     }
   }
 }
