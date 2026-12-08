@@ -133,31 +133,76 @@ def _kw_index(st, ch_id):
     return ki
 
 
+PAGE_SIZE = 40
+
+
+def _page_index(st, ch_id):
+    """The search page each keyword of this channel goes on from: {keyword: page number}."""
+    pi = st.get("page_index")
+    if not isinstance(pi, dict):
+        pi = st["page_index"] = {}
+    return pi.setdefault(ch_id, {})
+
+
+def _usable(p, done, min_rate):
+    rate = float(str(p.get("rating") or "0").rstrip("%") or 0)
+    return (p["video"] and p["id"] not in done and not BRANDS_RE.search(p["title"])
+            and not NEVER_RE.search(p["title"]) and (rate == 0 or rate >= min_rate))
+
+
 def pick_products(prof, st, ch_id, want):
-    """Best sellers with a seller video, not posted on any channel before, no brand in the title."""
+    """Best sellers with a seller video, not posted on any channel before, no brand in the title.
+
+    Every result page of a keyword is searched, not only page 1: a keyword goes on from the page
+    where the last run stopped, and after its last page it starts again at page 1, so new best
+    sellers come round too. max_search_calls_per_run caps the AliExpress searches per channel per
+    run (a run must finish inside the workflow's time limit); the next run carries on from there."""
     done = set(st.get("posted", {}))
     kws = prof.get("keywords") or []
     ki = _kw_index(st, ch_id)
+    pages = _page_index(st, ch_id)
     start = int(ki.get(ch_id, 0))
     min_rate = float(prof.get("min_rating_percent", 90))
-    out = []
+    budget = max(1, int(prof.get("max_search_calls_per_run", 30)))
+    tracking = prof.get("tracking_id") or "YTWatch"
+    out, calls = [], 0
     for n in range(len(kws)):
+        if calls >= budget:
+            break
         kw = kws[(start + n) % len(kws)]
         ki[ch_id] = (start + n + 1) % len(kws)
-        try:
-            prods = aliexpress.hot_products(kw, prof.get("tracking_id") or "YTWatch", page_size=40)
-        except aliexpress.AliError as e:
-            common.log("[{0}] aliexpress {1}: {2}".format(ch_id, kw, e))
-            continue
-        for p in prods:
-            rate = float(str(p.get("rating") or "0").rstrip("%") or 0)
-            if (p["video"] and p["id"] not in done and not BRANDS_RE.search(p["title"])
-                    and not NEVER_RE.search(p["title"]) and (rate == 0 or rate >= min_rate)):
-                out.append(dict(p, keyword=kw))
-                done.add(p["id"])
+        page = max(1, int(pages.get(kw) or 1))
+        last_ids = None
+        while calls < budget:
+            calls += 1
+            try:
+                prods, sent, total = aliexpress.hot_products_page(kw, tracking, PAGE_SIZE, page)
+            except aliexpress.AliError as e:
+                common.log("[{0}] aliexpress {1} page {2}: {3}".format(ch_id, kw, page, e))
+                if page > 1:  # some answers past the last page are errors: start over next time
+                    pages[kw] = 1
+                break
+            ids = [p["id"] for p in prods]
+            if sent == 0 or (ids and ids == last_ids):  # past the last page
+                pages[kw] = 1
+                break
+            last_ids = ids
+            pick = next((p for p in prods if _usable(p, done, min_rate)), None)
+            if pick:
+                out.append(dict(pick, keyword=kw))
+                done.add(pick["id"])
+                pages[kw] = page  # this page may still hold more for a later run
                 break  # one per keyword: variety
+            if sent < PAGE_SIZE or (total and page >= total):  # that was the last page
+                pages[kw] = 1
+                break
+            page += 1
+            pages[kw] = page
         if len(out) >= want:
             break
+    if calls >= budget:
+        common.log("[{0}] search limit reached ({1} AliExpress searches); next run goes on".format(
+            ch_id, budget))
     return out
 
 

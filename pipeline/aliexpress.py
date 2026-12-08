@@ -55,25 +55,48 @@ def call(method, **biz):
     return data
 
 
-def _products(data):
+def _result(data):
     # {"aliexpress_affiliate_hotproduct_query_response": {"resp_result": {"resp_code": 200,
-    #   "result": {"products": {"product": [...]}}}}}
+    #   "result": {"total_page_no": .., "products": {"product": [...]}}}}}
     resp = next(iter(data.values()), {}) if data else {}
     rr = resp.get("resp_result") or {}
     if rr.get("resp_code") not in (200, "200", None):
         raise AliError("resp_code {0}: {1}".format(rr.get("resp_code"), rr.get("resp_msg")))
-    prods = ((rr.get("result") or {}).get("products") or {}).get("product") or []
+    return rr.get("result") or {}
+
+
+def _products(data):
+    prods = (_result(data).get("products") or {}).get("product") or []
     return prods if isinstance(prods, list) else [prods]
+
+
+def _hot_query(keywords, tracking_id, page_size, page_no):
+    return call("aliexpress.affiliate.hotproduct.query",
+                keywords=keywords, tracking_id=tracking_id, page_size=page_size,
+                page_no=page_no, sort="LAST_VOLUME_DESC", target_currency="USD",
+                target_language="EN", ship_to_country="US")
 
 
 def hot_products(keywords, tracking_id, page_size=20, page_no=1):
     """Best-selling products for a keyword, with affiliate promotion links."""
-    data = call("aliexpress.affiliate.hotproduct.query",
-                keywords=keywords, tracking_id=tracking_id, page_size=page_size,
-                page_no=page_no, sort="LAST_VOLUME_DESC", target_currency="USD",
-                target_language="EN", ship_to_country="US")
+    return _rows(_products(_hot_query(keywords, tracking_id, page_size, page_no)))
+
+
+def hot_products_page(keywords, tracking_id, page_size=40, page_no=1):
+    """One result page: (products, how many AliExpress sent on this page, total pages or 0 if
+    AliExpress did not say). Lets a caller walk every page of a keyword's results."""
+    data = _hot_query(keywords, tracking_id, page_size, page_no)
+    raw = _products(data)
+    try:
+        total = int(_result(data).get("total_page_no") or 0)
+    except (TypeError, ValueError):
+        total = 0
+    return _rows(raw), len(raw), total
+
+
+def _rows(prods):
     out = []
-    for p in _products(data):
+    for p in prods:
         link = p.get("promotion_link")
         img = p.get("product_main_image_url")
         if not (link and img and p.get("product_id")):
