@@ -2,7 +2,7 @@
   "enabled": true,
   "tracking_id": "YTWatch",
   "videos_per_run": 1,
-  "min_rating_percent": 90,
+  "min_rating_percent": 0,
   "max_video_mb": 60,
   "note": "pipeline/ali_videos.py: for every channel with \"source\": \"aliexpress\" in channels.json. AliExpress best sellers that have a seller video -> original sound removed -> own AI voiceover (Kokoro) + on-screen features -> that channel. Brand-name / replica products and product types in NEVER_RE are skipped. tracking_id: the shared ID (create it in the AliExpress portal); a channel can set its own to see its earnings apart.",
   "channels": {
