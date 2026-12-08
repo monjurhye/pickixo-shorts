@@ -2,9 +2,10 @@
   "enabled": true,
   "tracking_id": "YTWatch",
   "videos_per_run": 1,
-  "min_rating_percent": 0,
+  "min_rating_percent": 60,
+  "max_search_calls_per_run": 30,
   "max_video_mb": 60,
-  "note": "pipeline/ali_videos.py: for every channel with \"source\": \"aliexpress\" in channels.json. AliExpress best sellers that have a seller video -> original sound removed -> own AI voiceover (Kokoro) + on-screen features -> that channel. Brand-name / replica products and product types in NEVER_RE are skipped. tracking_id: the shared ID (create it in the AliExpress portal); a channel can set its own to see its earnings apart.",
+  "note": "pipeline/ali_videos.py: for every channel with \"source\": \"aliexpress\" in channels.json. AliExpress best sellers that have a seller video -> original sound removed -> own AI voiceover (Kokoro) + on-screen features -> that channel. Brand-name / replica products and product types in NEVER_RE are skipped. min_rating_percent: AliExpress gives the rating as a positive-feedback percent, so 60 = 3 of 5 stars; products with no rating yet still pass. Every result page of a keyword is searched (not only page 1); max_search_calls_per_run caps the searches per channel per run and the next run carries on from the page where it stopped (data/ali_videos.json -> page_index). tracking_id: the shared ID (create it in the AliExpress portal); a channel can set its own to see its earnings apart.",
   "channels": {
     "ch21": {
       "topic": "budget watches and watch accessories",
