@@ -675,20 +675,8 @@
     }
   },
   "queue": {
-    "date": "2026-12-08",
-    "keys": [
-      "2026-12-05-ch07-botanical-bulb-planting-and-digging-tool",
-      "2026-12-05-ch02-cozy-desk-accessories-under-25",
-      "2026-12-05-ch17-smart-road-trip-car-organization-and-com",
-      "2026-12-05-ch09-pedicure-and-foot-care-tools",
-      "2026-12-05-ch06-minimalist-bathroom-wall-decor-finds"
-    ],
-    "views": {
-      "2026-12-05-ch07-botanical-bulb-planting-and-digging-tool": 75,
-      "2026-12-05-ch02-cozy-desk-accessories-under-25": 72,
-      "2026-12-05-ch17-smart-road-trip-car-organization-and-com": 69,
-      "2026-12-05-ch09-pedicure-and-foot-care-tools": 64,
-      "2026-12-05-ch06-minimalist-bathroom-wall-decor-finds": 57
-    }
+    "date": "2026-12-09",
+    "keys": [],
+    "views": {}
   }
 }
