@@ -47,6 +47,18 @@
     {
       "date": "2026-12-09",
       "url": "https://pickixo.com/protaruna-checker"
+    },
+    {
+      "date": "2026-12-10",
+      "url": "https://pickixo.com/khamar-bondhu"
+    },
+    {
+      "date": "2026-12-10",
+      "url": "https://pickixo.com/our-apps"
+    },
+    {
+      "date": "2026-12-10",
+      "url": "https://pickixo.com/smart-tv-remote"
     }
   ],
   "links": [
@@ -109,6 +121,21 @@
       "id": "1859420091921206",
       "when": "2026-12-09T16:30:00Z",
       "url": "https://pickixo.com/protaruna-checker"
+    },
+    {
+      "id": "122158181469070936",
+      "when": "2026-12-11T01:40:00Z",
+      "url": "https://pickixo.com/khamar-bondhu"
+    },
+    {
+      "id": "1797748681284759",
+      "when": "2026-12-10T12:30:00Z",
+      "url": "https://pickixo.com/our-apps"
+    },
+    {
+      "id": "29460473436945981",
+      "when": "2026-12-10T16:30:00Z",
+      "url": "https://pickixo.com/smart-tv-remote"
     }
   ]
 }
