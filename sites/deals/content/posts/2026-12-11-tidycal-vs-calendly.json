@@ -1,0 +1,85 @@
+{
+  "slug": "tidycal-vs-calendly",
+  "topic": "tidycal-vs-calendly",
+  "title": "TidyCal vs Calendly (2026): is the $29 lifetime deal worth it?",
+  "description": "TidyCal costs $29 once; Calendly Standard is $120 a year per seat. What each plan includes, what the cheap one leaves out, and who should pick which.",
+  "published": "2026-12-11",
+  "updated": "2026-12-11",
+  "lead": "For one person who needs a booking page, calendar sync, video-call links and paid bookings, TidyCal's $29 Individual Lifetime plan does the job Calendly Standard charges $120 a year for. If you need round-robin booking for a team, your own domain or a page with no TidyCal branding, the $29 plan is not enough: look at TidyCal Pro or Calendly.",
+  "picks": [
+    {
+      "name": "TidyCal Individual Lifetime",
+      "brand": "appsumo",
+      "url": "https://appsumo.com/products/tidycal/",
+      "price": "$29 once on AppSumo (checked 2026-12-11)",
+      "why": "A booking page with unlimited booking types, up to 10 connected calendars, automatic Zoom, Google Meet or Microsoft Teams links, and Stripe or PayPal payments, for a single payment.",
+      "bestFor": "Freelancers, coaches and consultants who book their own calls and want to stop paying for scheduling every month.",
+      "notFor": "Anyone who needs their own domain, a page with no TidyCal branding, or round-robin booking across a team. Those need TidyCal Pro, Agency Lifetime or Calendly."
+    },
+    {
+      "name": "TidyCal Agency Lifetime",
+      "brand": "appsumo",
+      "url": "https://appsumo.com/products/tidycal/",
+      "price": "$79 once on AppSumo (checked 2026-12-11)",
+      "why": "Adds round-robin and collective scheduling for a small team, still as a one-time payment.",
+      "bestFor": "Small teams of up to four people who share bookings, such as a two-person agency or a clinic front desk.",
+      "notFor": "Teams larger than four, or anyone who needs routing forms. Plans bought on or after September 1, 2026 connect 10 calendars and up to 4 team members, lower than older lifetime plans."
+    }
+  ],
+  "body": [
+    { "type": "h2", "text": "The short answer" },
+    { "type": "list", "items": [
+      "Pick TidyCal Individual Lifetime ($29 once) if you work alone and want unlimited booking types, up to 10 connected calendars, automatic video-call links and payments.",
+      "Pick TidyCal Agency Lifetime ($79 once) if up to four people share bookings and you need round-robin or collective scheduling.",
+      "Pick TidyCal Pro ($12 a month or $99 a year) if you want no TidyCal branding, your own domain and unlimited calendars. Paid yearly, it still costs less than Calendly Standard ($99 against $120).",
+      "Pick Calendly if a larger team needs round-robin booking and routing forms, or your company already runs on it."
+    ] },
+    { "type": "h2", "text": "What it costs over three years" },
+    { "type": "p", "text": "These are prices for one person. Calendly charges per seat, and the figures below are its yearly billing; paying month by month costs more ($12 a month for Standard and $20 for Teams)." },
+    { "type": "table", "caption": "Cost for one person, in US dollars, as listed in late 2026", "head": ["Plan", "Price", "Three years"], "rows": [
+      ["TidyCal Individual Lifetime", "$29 once", "$29"],
+      ["TidyCal Agency Lifetime", "$79 once", "$79"],
+      ["TidyCal Pro", "$99 a year", "$297"],
+      ["Calendly Standard", "$10 a month, billed yearly", "$360"],
+      ["Calendly Teams", "$16 a month, billed yearly", "$576"]
+    ] },
+    { "type": "p", "text": "Calendly also sells Plus versions of both plans, which add its note-taker and AI assistant, at $18 and $24 a seat a month billed yearly." },
+    { "type": "p", "text": "One cost the table leaves out: on every plan except Pro, TidyCal takes 1% of payments made through Stripe. On $1,000 of paid bookings, that is $10 a year, so the lifetime plan still comes out far ahead unless you take a lot of paid bookings." },
+    { "type": "h2", "text": "What the $29 plan includes" },
+    { "type": "list", "items": [
+      "Unlimited booking types, including group bookings.",
+      "Up to 10 connected calendars.",
+      "Automatic Zoom, Google Meet and Microsoft Teams links.",
+      "Payments through Stripe or PayPal, with TidyCal's 1% fee on Stripe payments.",
+      "Less TidyCal branding than the free plan, though not none."
+    ] },
+    { "type": "p", "text": "AppSumo, which sells the lifetime plans, refunds within 60 days. That is long enough to put the booking page in front of real clients for a few weeks before you decide whether to keep it." },
+    { "type": "h2", "text": "What you give up compared with Calendly" },
+    { "type": "list", "items": [
+      "Your own domain. Individual Lifetime plans bought after TidyCal launched Pro in April 2026 do not include custom domains; Pro does.",
+      "A page with no branding. Lifetime plans reduce the TidyCal branding and only Pro removes it. Calendly Standard removes Calendly branding.",
+      "Team scheduling. Round-robin and collective bookings need Agency Lifetime or Pro on TidyCal, or Teams on Calendly.",
+      "The old limits. Lifetime plans bought on or after September 1, 2026 come with lower limits than earlier ones. Read the deal terms on AppSumo before you buy."
+    ] },
+    { "type": "note", "text": "Prices and plan limits change. Everything here was checked against TidyCal's own comparison page and Calendly's pricing page (see Sources) in December 2026; check the deal page before you pay." },
+    { "type": "h2", "text": "How to decide in two minutes" },
+    { "type": "steps", "items": [
+      "Count the people who take bookings. One person: Individual. Two to four sharing a calendar: Agency. More: Calendly Teams.",
+      "Decide whether your own domain or a fully unbranded page matters to your clients. If yes, compare TidyCal Pro with Calendly Standard; if no, the lifetime plan is enough.",
+      "Estimate a year of paid bookings. If it is large, add TidyCal's 1% Stripe fee to the lifetime price before you compare.",
+      "Buy the lifetime plan, move your booking link over, and use the 60-day refund window to make sure it works for your clients."
+    ] }
+  ],
+  "faq": [
+    { "q": "Is TidyCal really a one-time payment?", "a": "The Individual ($29) and Agency ($79) Lifetime plans are, when bought on AppSumo. TidyCal Pro is a subscription at $12 a month or $99 a year." },
+    { "q": "Does TidyCal take a cut of my payments?", "a": "On Stripe payments it takes 1% on every plan except Pro. On $1,000 of paid bookings that is $10." },
+    { "q": "Can I use my own domain on the $29 plan?", "a": "Not if you buy it now. Custom domains come with TidyCal Pro, or with lifetime plans bought before the 2026 changes." },
+    { "q": "Is the free plan of either one enough?", "a": "Calendly Free gives you one event type and one connected calendar. TidyCal Free gives you unlimited booking types but one calendar, full TidyCal branding and no automatic video-call links." },
+    { "q": "Can I get a refund if TidyCal does not work for me?", "a": "AppSumo refunds lifetime deals within 60 days of purchase, so you can try it with real bookings first." }
+  ],
+  "sources": [
+    { "label": "TidyCal vs Calendly, TidyCal Help Center (updated November 26, 2026)", "url": "https://help.tidycal.com/article/714-tidycal-vs-calendly" },
+    { "label": "Calendly pricing page (prices as listed in late 2026)", "url": "https://calendly.com/pricing" },
+    { "label": "TidyCal deal page on AppSumo", "url": "https://appsumo.com/products/tidycal/" }
+  ]
+}

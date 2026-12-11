@@ -1,0 +1,13 @@
+{
+  "_how": "Every store a deals.pickixo.com post may link to. `tracking` is the Impact link from Impact → Brands → Active Contracts; the build adds ?subId1=deals&u=<page> so the click lands on the exact page and is credited to this site. `domains` are the only hosts a pick's `url` may point at. Add a brand only after joining its program in Impact.",
+  "brands": {
+    "appsumo":  { "name": "AppSumo",   "tracking": "https://appsumo.8odi.net/c/5539814/416948/7443",  "domains": ["appsumo.com"],   "commission": "100% of a new customer's first order, up to $50; repeat customers much less" },
+    "bubble":   { "name": "Bubble",    "tracking": "https://bubble.pxf.io/c/5539814/1241519/15270",    "domains": ["bubble.io"],     "commission": "35% recurring" },
+    "spanel":   { "name": "ScalaHosting (SPanel)", "tracking": "https://imp.scalahosting.com/c/5539814/1554166/18136", "domains": ["scalahosting.com"], "commission": "100% of the first 3 months" },
+    "ultahost": { "name": "Ultahost",  "tracking": "https://ultahost.sjv.io/c/5539814/1888268/22575",  "domains": ["ultahost.com"],  "commission": "40%" },
+    "vodien":   { "name": "Vodien",    "tracking": "https://vodien.sjv.io/c/5539814/1927064/23156",    "domains": ["vodien.com"],    "commission": "20-30%, $150-$200" },
+    "nordvpn":  { "name": "NordVPN",   "tracking": "https://nordvpn.sjv.io/c/5539814/417838/7452",     "domains": ["nordvpn.com"],   "commission": "40% new customers" },
+    "invideo":  { "name": "InVideo",   "tracking": "https://invideo.sjv.io/c/5539814/883681/12258",    "domains": ["invideo.io"],    "commission": "10-15%" },
+    "trafft":   { "name": "Trafft",    "tracking": "https://trafft.pxf.io/c/5539814/1381461/16533",    "domains": ["trafft.com"],    "commission": "30% recurring" }
+  }
+}

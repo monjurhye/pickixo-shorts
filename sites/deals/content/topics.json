@@ -1,0 +1,27 @@
+{
+  "_how": "The daily writer takes the FIRST topic whose id no post uses yet (the post's \"topic\" field). Each topic is a real question a buyer types into Google or asks ChatGPT before paying for software. `brands` are the links.json brands the picks may come from. For `appsumo-current` topics, pick deals from data/free_deals.json (refreshed daily from Impact) and check each on its appsumo.com page. Add new topics at the end; never reuse an id.",
+  "topics": [
+    { "id": "tidycal-vs-calendly", "question": "Is TidyCal's $29 lifetime deal worth it compared with Calendly?", "brands": ["appsumo"] },
+    { "id": "bubble-vs-hiring-developer", "question": "Can I build my startup's web app on Bubble instead of hiring a developer, and what does it cost?", "brands": ["bubble"] },
+    { "id": "appsumo-deals-freelancers", "question": "Which AppSumo lifetime deals are actually useful for a freelancer this month?", "brands": ["appsumo"], "type": "appsumo-current" },
+    { "id": "cheap-hosting-first-website", "question": "What is the cheapest reliable hosting for a first WordPress website?", "brands": ["ultahost", "spanel", "vodien"] },
+    { "id": "sendfox-vs-mailchimp", "question": "Is SendFox a good cheap Mailchimp alternative for a small email list?", "brands": ["appsumo"] },
+    { "id": "nordvpn-worth-it", "question": "Is NordVPN worth paying for, and which plan should a first-time buyer pick?", "brands": ["nordvpn"] },
+    { "id": "appsumo-refund-how", "question": "How does AppSumo's 60-day refund work, and how do you avoid buying a lifetime deal you will regret?", "brands": ["appsumo"] },
+    { "id": "invideo-ai-for-shorts", "question": "Can InVideo AI make YouTube Shorts from a script, and which plan do you need?", "brands": ["invideo"] },
+    { "id": "spanel-vs-cpanel", "question": "Is ScalaHosting's SPanel a real alternative to cPanel for a managed VPS?", "brands": ["spanel"] },
+    { "id": "appsumo-ai-tools-current", "question": "Which AI tools on AppSumo right now are worth a look for a small team?", "brands": ["appsumo"], "type": "appsumo-current" },
+    { "id": "lifetime-deal-vs-subscription", "question": "Lifetime software deal or monthly subscription: how do you decide which is cheaper over three years?", "brands": ["appsumo"] },
+    { "id": "bubble-pricing-explained", "question": "How does Bubble's pricing and workload units work, and which plan does a first app need?", "brands": ["bubble"] },
+    { "id": "ultahost-vps-beginners", "question": "Is Ultahost a good first VPS for someone moving off shared hosting?", "brands": ["ultahost"] },
+    { "id": "trafft-vs-tidycal", "question": "Trafft or TidyCal: which booking tool fits a service business with staff?", "brands": ["trafft", "appsumo"] },
+    { "id": "appsumo-marketing-tools-current", "question": "Which marketing tools on AppSumo right now are worth it for a one-person business?", "brands": ["appsumo"], "type": "appsumo-current" },
+    { "id": "vpn-for-travel", "question": "Do you need a VPN when travelling and using hotel or airport Wi-Fi?", "brands": ["nordvpn"] },
+    { "id": "no-code-app-builder-choice", "question": "Which no-code builder should you use for a marketplace or SaaS MVP in 2026?", "brands": ["bubble"] },
+    { "id": "breezedoc-esignature", "question": "Is BreezeDoc a good cheap DocuSign alternative for freelancers?", "brands": ["appsumo"] },
+    { "id": "hosting-asia-audience", "question": "What hosting works best for a website whose visitors are mostly in South or Southeast Asia?", "brands": ["vodien", "ultahost"] },
+    { "id": "appsumo-plus-worth-it", "question": "Is AppSumo Plus worth paying for if you buy a few deals a year?", "brands": ["appsumo"] },
+    { "id": "appsumo-video-tools-current", "question": "Which video and design tools on AppSumo right now are worth it for creators?", "brands": ["appsumo", "invideo"], "type": "appsumo-current" },
+    { "id": "formrobin-vs-typeform", "question": "Is FormRobin a good lifetime-deal alternative to Typeform for simple forms?", "brands": ["appsumo"] }
+  ]
+}
