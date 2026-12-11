@@ -18,6 +18,8 @@ from collections import OrderedDict
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 from pipeline import common  # noqa: E402
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import guides  # noqa: E402
 
 OUT = os.path.join(ROOT, "public")
 STATIC = os.path.join(ROOT, "site", "static")
@@ -38,7 +40,7 @@ def page(title, body, desc="", canonical="", head_extra="", foot=""):
 {head_extra}
 </head><body>
 <header class="top"><a class="brand" href="/">{brand}</a>
-<nav><a href="/">Latest</a><a href="/blog/">Blog</a><a href="/disclosure/">Disclosure</a><a href="/privacy/">Privacy</a></nav></header>
+<nav><a href="/">Latest</a><a href="/guides/">Guides</a><a href="/blog/">Blog</a><a href="/disclosure/">Disclosure</a><a href="/privacy/">Privacy</a></nav></header>
 <main>{body}</main>
 <footer><p>{disc}</p><p>&copy; {brand} · {foot}</p></footer>
 </body></html>""".format(title=e(title), desc=e(desc), brand=e(cfg.get("brand", "Pickixo Picks")),
@@ -429,6 +431,7 @@ def main():
         [{"title": b["title"], "url": site_url("/blog/" + b["slug"] + "/")} for b in blog]))
     for b in blog:
         write(os.path.join(OUT, "blog", b["slug"], "index.html"), blog_post_page(b))
+    guide_entries = guides.render_all(OUT, page, site_url, common.settings().get("disclosure", ""), write)
     write(os.path.join(OUT, "disclosure", "index.html"), disclosure_page())
     write(os.path.join(OUT, "privacy", "index.html"), privacy_page())
     write(os.path.join(OUT, "terms", "index.html"), terms_page())
@@ -451,6 +454,7 @@ def main():
         shutil.copy(os.path.join(STATIC, name), os.path.join(OUT, name))
     # search engines: sitemap, robots, IndexNow key file (the key is public by design)
     entries = sitemap_entries(videos)
+    entries[1:1] = guide_entries
     write(os.path.join(OUT, "sitemap.xml"), sitemap_xml(entries))
     write(os.path.join(OUT, "robots.txt"), robots_txt())
     key = common.settings().get("indexnow_key", "")

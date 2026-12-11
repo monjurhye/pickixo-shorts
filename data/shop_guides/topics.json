@@ -1,0 +1,155 @@
+{
+ "note": "Queue for shop.pickixo.com/guides. The daily task takes the first id no post uses yet; when none is left it appends 10 new ones (Amazon US buyer questions, one niche each).",
+ "topics": [
+  {
+   "id": "kitchen-gadgets-small-apartment",
+   "question": "Best kitchen gadgets for a small apartment kitchen",
+   "niche": "Kitchen"
+  },
+  {
+   "id": "drawer-organizers-kitchen",
+   "question": "Best kitchen drawer organizers for messy utensil drawers",
+   "niche": "Home organization"
+  },
+  {
+   "id": "under-sink-organizers",
+   "question": "Best under-sink organizers for kitchen and bathroom cabinets",
+   "niche": "Home organization"
+  },
+  {
+   "id": "pet-hair-removers",
+   "question": "Best pet hair removers for couches and car seats",
+   "niche": "Pet gadgets"
+  },
+  {
+   "id": "automatic-cat-feeders",
+   "question": "Best automatic cat feeders for people who travel",
+   "niche": "Pet gadgets"
+  },
+  {
+   "id": "pour-over-coffee-starter",
+   "question": "Best pour-over coffee gear for beginners",
+   "niche": "Coffee & tea"
+  },
+  {
+   "id": "electric-gooseneck-kettles",
+   "question": "Best electric gooseneck kettles for coffee and tea",
+   "niche": "Coffee & tea"
+  },
+  {
+   "id": "shower-caddies-no-drill",
+   "question": "Best no-drill shower caddies for renters",
+   "niche": "Bathroom"
+  },
+  {
+   "id": "self-watering-planters",
+   "question": "Best self-watering planters for people who forget to water",
+   "niche": "Plant & garden"
+  },
+  {
+   "id": "indoor-herb-garden-kits",
+   "question": "Best indoor herb garden kits for a kitchen windowsill",
+   "niche": "Plant & garden"
+  },
+  {
+   "id": "cordless-handheld-vacuums",
+   "question": "Best cordless handheld vacuums for quick cleanups",
+   "niche": "Laundry & cleaning"
+  },
+  {
+   "id": "laundry-drying-racks-small-space",
+   "question": "Best laundry drying racks for small spaces",
+   "niche": "Laundry & cleaning"
+  },
+  {
+   "id": "resistance-bands-home-workout",
+   "question": "Best resistance band sets for home workouts",
+   "niche": "Home fitness"
+  },
+  {
+   "id": "adjustable-dumbbells-small-space",
+   "question": "Best adjustable dumbbells for a small home gym",
+   "niche": "Home fitness"
+  },
+  {
+   "id": "baby-proofing-starter",
+   "question": "Best baby-proofing products for a first home check",
+   "niche": "Baby & toddler"
+  },
+  {
+   "id": "car-phone-mounts",
+   "question": "Best car phone mounts that stay put",
+   "niche": "Car accessories"
+  },
+  {
+   "id": "car-trunk-organizers",
+   "question": "Best car trunk organizers for groceries and kids' gear",
+   "niche": "Car accessories"
+  },
+  {
+   "id": "camping-lanterns",
+   "question": "Best rechargeable camping lanterns",
+   "niche": "Camping & outdoors"
+  },
+  {
+   "id": "laptop-stands-desk",
+   "question": "Best laptop stands for a home office desk",
+   "niche": "Desk & study"
+  },
+  {
+   "id": "desk-cable-management",
+   "question": "Best cable management kits for a tidy desk",
+   "niche": "Desk & study"
+  },
+  {
+   "id": "smart-plugs-beginners",
+   "question": "Best smart plugs for a first smart home",
+   "niche": "Smart home"
+  },
+  {
+   "id": "packing-cubes-carry-on",
+   "question": "Best packing cubes for carry-on only travel",
+   "niche": "Travel"
+  },
+  {
+   "id": "stem-toys-age-6-8",
+   "question": "Best STEM toys for kids aged 6 to 8",
+   "niche": "Kids toys"
+  },
+  {
+   "id": "baking-tools-beginners",
+   "question": "Best baking tools for a beginner's first kit",
+   "niche": "Baking tools"
+  },
+  {
+   "id": "weighted-blankets",
+   "question": "Best weighted blankets for better sleep",
+   "niche": "Bedroom & sleep"
+  },
+  {
+   "id": "white-noise-machines",
+   "question": "Best white noise machines for light sleepers",
+   "niche": "Bedroom & sleep"
+  },
+  {
+   "id": "gifts-under-25-coworkers",
+   "question": "Best gifts for coworkers on a small budget",
+   "niche": "Gifts"
+  },
+  {
+   "id": "closet-organizers-renters",
+   "question": "Best closet organizers for renters",
+   "niche": "Home organization"
+  },
+  {
+   "id": "air-fryer-accessories",
+   "question": "Best air fryer accessories worth buying",
+   "niche": "Kitchen"
+  },
+  {
+   "id": "dog-car-seat-covers",
+   "question": "Best dog car seat covers for back seats",
+   "niche": "Pet gadgets"
+  }
+ ]
+}
