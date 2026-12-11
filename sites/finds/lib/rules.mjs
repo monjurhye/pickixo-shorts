@@ -21,7 +21,7 @@ const LINK = /\[([^\]]+)\]\(([^)\s]+)\)/g;
 const SITE_LINK = /^(\/[a-z0-9/-]*|https:\/\/([a-z]+\.)?pickixo\.com(\/\S*)?)$/;
 /** Prices go stale: the build shows the feed price with its date, so text never states one. */
 const PRICE = /(?:US\s?)?[$€£]\s?\d/;
-const BRAND_WORDS = /\b(apple|airpods|iphone|samsung|xiaomi|nike|adidas|rolex|casio|gucci|sony|bose|dyson|lego|disney|marvel|pokemon|replica|1:1)\b/i;
+const BRAND_WORDS = /\b(apple|airpods|iphone|samsung|xiaomi|nike|adidas|rolex|casio|gucci|sony|bose|dyson|lego|disney|marvel|pokemon|pok.mon|kirby|hello kitty|sanrio|anime|replica|1:1)\b/i;
 
 export function todayBd() {
   return new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Dhaka' }).format(new Date());

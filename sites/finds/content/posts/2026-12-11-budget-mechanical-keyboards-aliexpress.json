@@ -1,0 +1,96 @@
+{
+  "slug": "budget-mechanical-keyboards-aliexpress",
+  "topic": "budget-mechanical-keyboards",
+  "title": "Best budget mechanical keyboards on AliExpress (2026)",
+  "description": "AliExpress best-selling mechanical keyboards and upgrades: magnetic-switch boards, a cheap 60% board, quiet switches and keycaps, with who should skip each.",
+  "published": "2026-12-11",
+  "updated": "2026-12-11",
+  "lead": "The best-selling keyboards on AliExpress right now are compact 68- and 75-key boards with magnetic (Hall effect) switches, made by Chinese brands such as AULA and MCHOSE that sell the same models worldwide. If you only want to try a mechanical keyboard, a wired 60% board is the cheapest way in. And if you already own one, quiet switches and a new PBT keycap set change the feel more than a new board does.",
+  "picks": [
+    {
+      "id": "3256808558438955",
+      "name": "AULA HERO 68HE magnetic-switch gaming keyboard",
+      "why": "The top seller in this search. A 68-key board (arrows kept, number pad dropped) with magnetic Hall effect switches, rapid trigger and an 8K polling rate, so a key registers and resets at an actuation point you choose. That is the feature competitive players pay much more for elsewhere.",
+      "bestFor": "PC gamers who play fast shooters or rhythm games and want rapid trigger on a desk-friendly compact board.",
+      "notFor": "Typists who want a quiet office keyboard or wireless use: the listing describes a wired esports board, and magnetic switches cannot be swapped for ordinary mechanical ones."
+    },
+    {
+      "id": "3256808679953189",
+      "name": "MCHOSE ACE 68 Hall effect gaming keyboard",
+      "why": "Another 68-key magnetic board, with programmable RGB, 8K polling and several advanced key modes listed (dynamic keystrokes, mod-tap and toggle). A strong alternative if the AULA's chosen variant is sold out or ships slowly to your country.",
+      "bestFor": "Gamers who like to tune every key in software and want a second option to compare shipping times and colours.",
+      "notFor": "Mac users or anyone who does not want to install the maker's configuration software to get the most out of it."
+    },
+    {
+      "id": "3256808683721465",
+      "name": "MCHOSE Jet 75 hot-swappable magnetic keyboard",
+      "why": "A step up to a 75% layout, which adds a function row while staying compact. The listing highlights hot-swappable magnetic switches, a snap-tap feature and customisable RGB, so you can change switches later without soldering.",
+      "bestFor": "People who game and also need F-keys for work, and who want a board they can modify later.",
+      "notFor": "Anyone on a tight budget: it is the most expensive pick here, and the cheaper 68-key boards give the same switch technology."
+    },
+    {
+      "id": "3256808684553330",
+      "name": "Wired 60% mechanical gaming keyboard",
+      "why": "The cheapest complete keyboard in the feed. A 60% layout drops the arrows, number pad and function row, which frees a lot of desk space for your mouse. It is a simple way to find out whether you like mechanical keys before spending more.",
+      "bestFor": "First-time buyers, students and small desks.",
+      "notFor": "Anyone who uses arrow keys, spreadsheets or shortcuts with F-keys a lot; also check the layout photos, as listings like this are often sold with Spanish or other non-US layouts."
+    },
+    {
+      "id": "3256807068277205",
+      "name": "1 to 4 key programmable macro keypad",
+      "why": "A tiny pad with one to four mechanical keys that you can map to shortcuts: copy and paste, mute, a game macro or an OSU! tap. Pick the number of keys in the listing's options.",
+      "bestFor": "Streamers, editors and rhythm-game players who want a few extra keys next to any keyboard.",
+      "notFor": "People who just want media controls; most modern keyboards already have those on a function layer."
+    },
+    {
+      "id": "3256802884344438",
+      "name": "DUROCK T1 Silent Shrimp tactile switches (67 g)",
+      "why": "Pre-lubed 5-pin silent tactile switches: you still feel the bump, but the clack is damped. Swapping them into a hot-swap board is the cheapest way to make a loud keyboard office-friendly.",
+      "bestFor": "Owners of a hot-swap board with standard MX-style sockets who share a room or take calls.",
+      "notFor": "Magnetic-switch boards like the three above, and boards with soldered switches: they will not fit."
+    },
+    {
+      "id": "3256805325250170",
+      "name": "PBT pudding keycap set, 129 keys, OEM profile",
+      "why": "Thick PBT keycaps with translucent sides, so RGB lighting glows around each key. With 129 keys the set covers full-size, 75% and 60% layouts with spares.",
+      "bestFor": "Anyone with an RGB board on MX-style stems who wants a new look and a less shiny feel than the stock keys.",
+      "notFor": "Low-profile boards, or anyone who dislikes bright lighting: pudding caps make the light much more visible."
+    }
+  ],
+  "body": [
+    {"type": "h2", "text": "Magnetic, mechanical or just cheap: what to choose"},
+    {"type": "p", "text": "Magnetic (Hall effect) keyboards measure how far each key is pressed. That allows rapid trigger, where a key resets as soon as you start lifting it, and an actuation point you set per key. It matters in fast games and hardly at all for typing. Classic mechanical switches use metal contacts; they come in linear, tactile and clicky types and can be swapped on hot-swap boards. If you mostly type, a regular mechanical board with quiet switches is the better buy."},
+    {"type": "table", "caption": "Which pick for which buyer", "head": ["You want", "Pick", "Layout"], "rows": [
+      ["Fastest response in games", "AULA HERO 68HE or MCHOSE ACE 68", "68 keys"],
+      ["Gaming plus F-keys for work", "MCHOSE Jet 75", "75%"],
+      ["Cheapest way to try mechanical", "Wired 60% board", "60%"],
+      ["A quieter board you already own", "DUROCK T1 silent switches", "Any MX hot-swap"],
+      ["A new look", "PBT pudding keycaps", "MX stems"]
+    ]},
+    {"type": "h2", "text": "Before you order on AliExpress"},
+    {"type": "steps", "items": [
+      "Open the listing's options carefully: colour, switch type, layout language and wired or wireless are often separate choices with different prices.",
+      "Check the delivery estimate to your country and whether the seller offers free returns. Keyboards are bulky to send back.",
+      "Read the newest reviews with photos, and search them for your country to see real shipping times.",
+      "For keycaps and switches, confirm your board uses MX-style stems and, for switches, that it is hot-swap and accepts 5-pin switches."
+    ]},
+    {"type": "note", "text": "Prices and sales numbers on this page come from AliExpress on the date shown on each pick. They change often, and the final price depends on the variant and your country."},
+    {"type": "h2", "text": "Layouts in one minute"},
+    {"type": "list", "items": [
+      "**60%**: letters, numbers and modifiers only; arrows and F-keys live on a function layer.",
+      "**65% / 68 keys**: adds dedicated arrow keys; the most popular gaming size.",
+      "**75%**: adds the function row in a compact body.",
+      "**Full size**: everything, including the number pad; best for spreadsheets."
+    ]},
+    {"type": "p", "text": "For more guides like this one, see all [Pickixo Finds guides](/)."}
+  ],
+  "faq": [
+    {"q": "Are AliExpress mechanical keyboards any good?", "a": "Many of the best sellers come from established Chinese keyboard brands that also sell on their own stores and on Amazon. Stick to listings with high positive feedback and many recent orders, and read photo reviews before you buy."},
+    {"q": "What is a magnetic or Hall effect keyboard?", "a": "It senses how far each key travels with a magnet instead of a metal contact. That enables rapid trigger and an adjustable actuation point, which mainly helps in fast competitive games."},
+    {"q": "Can I put silent switches in any keyboard?", "a": "Only in hot-swap boards with MX-style sockets. Magnetic boards need their own magnetic switches, and boards with soldered switches need soldering."},
+    {"q": "How long does shipping from AliExpress take?", "a": "It depends on the seller and your country. Check the delivery estimate on the listing before you order; choice and local-warehouse options are usually faster."}
+  ],
+  "sources": [
+    {"label": "AliExpress affiliate product feed for this topic, fetched 2026-12-11", "url": "https://finds.pickixo.com/how-we-pick/"}
+  ]
+}

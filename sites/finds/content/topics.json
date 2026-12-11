@@ -35,7 +35,8 @@
     "gan charger 65w",
     "usb c fast charger",
     "gan charger 100w"
-   ]
+   ],
+   "skip": "chargers and power banks are on the never-promote list (pipeline/ali_videos.py NEVER_RE, battery safety)"
   },
   {
    "id": "wireless-earbuds-budget",
@@ -152,7 +153,8 @@
     "power bank 20000mah",
     "magnetic power bank",
     "power bank fast charging"
-   ]
+   ],
+   "skip": "chargers and power banks are on the never-promote list (pipeline/ali_videos.py NEVER_RE, battery safety)"
   },
   {
    "id": "watch-straps",

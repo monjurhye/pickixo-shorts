@@ -113,11 +113,17 @@ def main():
     used = used_topics()
     today = datetime.date.today().isoformat()
     todo = []
-    for t in [t for t in topics if t["id"] not in used][:AHEAD]:
+    ready = 0
+    for t in [t for t in topics if t["id"] not in used and not t.get("skip")]:
+        if ready >= AHEAD:
+            break
         old = common.load_json(os.path.join(FEED, t["id"] + ".json"), None)
+        if old and len(old.get("products") or []) < 8 and not refresh:
+            continue          # too few products passed the filters: the guide task skips this topic
+        ready += 1
         stale = bool(old) and refresh and old.get("fetched", "") < (
             datetime.date.today() - datetime.timedelta(days=20)).isoformat()
-        if not old or not old.get("products") or stale:
+        if not old or stale:
             todo.append(t)
     print("{0} topic(s) to fetch".format(len(todo)))
     for t in todo:

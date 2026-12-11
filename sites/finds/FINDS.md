@@ -47,7 +47,7 @@ custom domain `finds.pickixo.com`.
   The build takes title, image, price and the affiliate link from the feed.
   Never type a product link.
 - **No prices in the text.** The build shows the feed price with its date.
-- **No brand names in pick names** (no "AirPods-style"); describe the product:
+- **No famous-brand names in pick names** (no "AirPods-style", no licensed characters). The maker's own brand (AULA, MCHOSE, Kailh) is fine; otherwise describe the product:
   "75% hot-swap wireless mechanical keyboard".
 - **No invented experience**: never "we tested", "I've used it". You may say
   what the listing says and what buyers of this kind of product usually check.
