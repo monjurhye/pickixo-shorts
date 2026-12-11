@@ -1,0 +1,230 @@
+{
+ "note": "Queue for finds.pickixo.com. The feed workflow fetches products for the next 5 unused topics; the daily task writes the first unused topic that has a feed. When fewer than 8 are left, the task appends 10 new ones (global English buyer questions, 2-3 AliExpress search keywords each, no brand names).",
+ "topics": [
+  {
+   "id": "budget-mechanical-keyboards",
+   "question": "Best budget mechanical keyboards on AliExpress",
+   "keywords": [
+    "mechanical keyboard",
+    "hot swap keyboard",
+    "wireless mechanical keyboard"
+   ]
+  },
+  {
+   "id": "phone-tripods-content",
+   "question": "Best phone tripods and stands for filming on AliExpress",
+   "keywords": [
+    "phone tripod",
+    "selfie stick tripod",
+    "phone stand desk"
+   ]
+  },
+  {
+   "id": "usb-c-hubs",
+   "question": "Best USB-C hubs and adapters for laptops on AliExpress",
+   "keywords": [
+    "usb c hub",
+    "usb c adapter hdmi",
+    "usb c docking station"
+   ]
+  },
+  {
+   "id": "gan-chargers",
+   "question": "Best GaN fast chargers on AliExpress",
+   "keywords": [
+    "gan charger 65w",
+    "usb c fast charger",
+    "gan charger 100w"
+   ]
+  },
+  {
+   "id": "wireless-earbuds-budget",
+   "question": "Best budget wireless earbuds on AliExpress",
+   "keywords": [
+    "wireless earbuds",
+    "tws earphones bluetooth",
+    "noise cancelling earbuds"
+   ]
+  },
+  {
+   "id": "smartwatches-budget",
+   "question": "Best budget smartwatches on AliExpress",
+   "keywords": [
+    "smart watch",
+    "fitness tracker watch",
+    "smartwatch amoled"
+   ]
+  },
+  {
+   "id": "led-strip-lights",
+   "question": "Best LED strip lights for a room on AliExpress",
+   "keywords": [
+    "led strip lights",
+    "rgb led strip wifi",
+    "tv backlight led"
+   ]
+  },
+  {
+   "id": "kitchen-gadgets-aliexpress",
+   "question": "Best kitchen gadgets on AliExpress that are actually useful",
+   "keywords": [
+    "kitchen gadgets",
+    "vegetable chopper",
+    "kitchen tools set"
+   ]
+  },
+  {
+   "id": "storage-organizers",
+   "question": "Best home storage organizers on AliExpress",
+   "keywords": [
+    "storage organizer",
+    "drawer organizer",
+    "closet organizer"
+   ]
+  },
+  {
+   "id": "car-phone-holders",
+   "question": "Best car phone holders on AliExpress",
+   "keywords": [
+    "car phone holder",
+    "magnetic car mount",
+    "car phone holder wireless charger"
+   ]
+  },
+  {
+   "id": "camping-gear-budget",
+   "question": "Best budget camping gear on AliExpress",
+   "keywords": [
+    "camping lantern",
+    "camping gear",
+    "portable camping stove"
+   ]
+  },
+  {
+   "id": "desk-setup-accessories",
+   "question": "Best desk setup accessories on AliExpress",
+   "keywords": [
+    "desk organizer",
+    "monitor stand",
+    "laptop stand"
+   ]
+  },
+  {
+   "id": "bike-accessories",
+   "question": "Best bike accessories on AliExpress",
+   "keywords": [
+    "bike light",
+    "bicycle accessories",
+    "bike phone holder"
+   ]
+  },
+  {
+   "id": "fishing-gear-beginners",
+   "question": "Best fishing gear for beginners on AliExpress",
+   "keywords": [
+    "fishing lure set",
+    "spinning reel",
+    "fishing tackle box"
+   ]
+  },
+  {
+   "id": "pet-supplies",
+   "question": "Best pet supplies on AliExpress",
+   "keywords": [
+    "pet grooming brush",
+    "cat toys",
+    "dog leash"
+   ]
+  },
+  {
+   "id": "travel-accessories",
+   "question": "Best travel accessories on AliExpress",
+   "keywords": [
+    "travel organizer",
+    "packing cubes",
+    "travel adapter"
+   ]
+  },
+  {
+   "id": "power-banks",
+   "question": "Best power banks on AliExpress",
+   "keywords": [
+    "power bank 20000mah",
+    "magnetic power bank",
+    "power bank fast charging"
+   ]
+  },
+  {
+   "id": "watch-straps",
+   "question": "Best watch straps and bands on AliExpress",
+   "keywords": [
+    "watch strap",
+    "nato strap",
+    "silicone watch band"
+   ]
+  },
+  {
+   "id": "mini-projectors",
+   "question": "Best mini projectors on AliExpress",
+   "keywords": [
+    "mini projector",
+    "portable projector",
+    "projector 1080p"
+   ]
+  },
+  {
+   "id": "tool-sets-diy",
+   "question": "Best DIY tool sets on AliExpress",
+   "keywords": [
+    "screwdriver set precision",
+    "tool set",
+    "electric screwdriver"
+   ]
+  },
+  {
+   "id": "gaming-controllers",
+   "question": "Best gaming controllers on AliExpress",
+   "keywords": [
+    "gamepad bluetooth",
+    "pc controller",
+    "phone game controller"
+   ]
+  },
+  {
+   "id": "hair-tools",
+   "question": "Best hair tools on AliExpress",
+   "keywords": [
+    "hair straightener",
+    "hair dryer brush",
+    "hair clipper"
+   ]
+  },
+  {
+   "id": "baby-products",
+   "question": "Best baby products on AliExpress",
+   "keywords": [
+    "baby bottle",
+    "baby carrier",
+    "baby toys"
+   ]
+  },
+  {
+   "id": "fitness-equipment-home",
+   "question": "Best home fitness equipment on AliExpress",
+   "keywords": [
+    "resistance bands",
+    "adjustable dumbbell",
+    "jump rope"
+   ]
+  },
+  {
+   "id": "phone-cases-protection",
+   "question": "Best phone protection accessories on AliExpress",
+   "keywords": [
+    "phone case shockproof",
+    "screen protector tempered glass",
+    "camera lens protector"
+   ]
+  }
+ ]
+}
