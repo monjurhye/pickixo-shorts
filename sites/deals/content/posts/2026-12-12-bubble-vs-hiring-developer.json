@@ -1,0 +1,87 @@
+{
+  "slug": "bubble-vs-hiring-developer",
+  "topic": "bubble-vs-hiring-developer",
+  "title": "Bubble vs hiring a developer (2026): what a startup web app costs",
+  "description": "Bubble's Starter plan is $32 a month billed yearly, about $1,152 over three years. What that buys, what it leaves out, and when a developer is the better spend.",
+  "published": "2026-12-12",
+  "updated": "2026-12-12",
+  "lead": "If you can build the app yourself, Bubble's Starter plan ($32 a month billed yearly, or $39 month to month) gives you a live web app on your own domain for about $1,152 over three years. A freelance developer on Upwork lists at $30–$50 an hour at intermediate level, so even a 200-hour first version costs $6,000–$10,000 before any changes. Hire a developer instead if your app needs hardware access, strict compliance, or you already have engineers.",
+  "picks": [
+    {
+      "name": "Bubble Starter (Web)",
+      "brand": "bubble",
+      "url": "https://bubble.io/pricing",
+      "price": "$32 a month billed yearly, $39 month to month (checked 2026-12-12)",
+      "why": "The cheapest Bubble plan that can go live: a live website on your custom domain, 175K workload units a month, 2 days of server logs and basic version control.",
+      "bestFor": "A founder who will build the first version alone and wants to put it in front of real users before spending on developers.",
+      "notFor": "Anyone who will not learn the editor themselves (budget for a Bubble Expert or a developer instead), or a team that needs more than one person editing: Starter lists no extra editors, Growth lists 2."
+    },
+    {
+      "name": "Bubble Growth (Web)",
+      "brand": "bubble",
+      "url": "https://bubble.io/pricing",
+      "price": "$119 a month billed yearly, $134 month to month (checked 2026-12-12)",
+      "why": "Adds 2 app editors, 250K workload units a month, 14 days of server logs, premium version control, two-factor authentication and advanced security checks.",
+      "bestFor": "Two co-founders building together, or an app that already has paying users and needs longer logs and better security checks.",
+      "notFor": "A solo founder still validating an idea: Starter costs $87 a month less on yearly billing. Also not for apps that need Bluetooth devices, custom native SDKs or compliance beyond what the platform supports; hire a developer for those."
+    }
+  ],
+  "body": [
+    { "type": "h2", "text": "The short answer" },
+    { "type": "list", "items": [
+      "Build on Bubble Starter if you are willing to learn a visual editor and your app is a typical web product: accounts, a database, forms, payments, dashboards.",
+      "Move to Growth when a second person needs to edit the app, or when you need 14 days of server logs and two-factor authentication.",
+      "Hire a developer when the app depends on specialised hardware, has compliance needs the platform cannot meet, or you already have an engineering team with a stack it knows. Bubble's own guide names these three cases as better fits for traditional development.",
+      "You cannot launch on Bubble's free plan: Bubble says apps on Free cannot go live. It is fine for learning and building the first screens."
+    ] },
+    { "type": "h2", "text": "What it costs over three years" },
+    { "type": "p", "text": "Bubble prices each app separately (plans are per project), and the figures below are for a web app. Mobile and web-plus-mobile plans cost more." },
+    { "type": "table", "caption": "Bubble web plans for one app, in US dollars, as listed in December 2026", "head": ["Plan", "Price", "Three years"], "rows": [
+      ["Bubble Free", "$0 (cannot go live)", "$0"],
+      ["Bubble Starter, yearly", "$32 a month", "$1,152"],
+      ["Bubble Starter, monthly", "$39 a month", "$1,404"],
+      ["Bubble Growth, yearly", "$119 a month", "$4,284"],
+      ["Bubble Growth, monthly", "$134 a month", "$4,824"],
+      ["Bubble Team, yearly", "$349 a month", "$12,564"]
+    ] },
+    { "type": "p", "text": "Now the developer side. Upwork's cost guide lists web developers at $15–$25 an hour entry-level, $30–$50 intermediate and $50–$200 expert. As a worked example only, 200 hours at intermediate rates is $6,000–$10,000 for the build, and every change after that is billed again. Bubble's own cost guide quotes industry estimates of $5,000 to $50,000 for a simple app or a developer-built MVP, $50,000 to $120,000 for a medium one with accounts, a database and integrations, and $120,000 to $300,000 or more for marketplaces and social networks. Those ranges come from a no-code vendor citing other sources, so treat them as a rough guide." },
+    { "type": "note", "text": "Prices change. Everything here was checked against Bubble's pricing page, its pricing FAQ, its cost guides and Upwork's rate guides (see Sources) on 2026-12-12; check the pricing page before you pay." },
+    { "type": "h2", "text": "The costs the plan price leaves out" },
+    { "type": "list", "items": [
+      "Workload. Every database search, workflow and web request uses workload units. Starter includes 175K a month, Growth 250K and Team 500K. Without a workload tier, extra use costs $0.30 per 1,000 units.",
+      "Going offline. If you turn overages off and hit the limit, Bubble emails you that the app has been taken offline until you enable overages, buy a tier, or the next billing period starts.",
+      "Storage. Extra file storage is $3 per 100 GB a month.",
+      "Plugins. Some plugins are paid subscriptions on top of the plan.",
+      "Your time. Bubble is cheaper only if you do the building. If you hire a Bubble Expert, Bubble says rates vary by Expert and project scope."
+    ] },
+    { "type": "p", "text": "Bubble emails you at 75% and 100% of your workload, so a quiet early-stage app is unlikely to surprise you, but an app with heavy automated workflows can. Paid plans also include 100,000 workload units a month for the development version, so testing does not eat into the live allowance." },
+    { "type": "h2", "text": "When hiring a developer is the better spend" },
+    { "type": "list", "items": [
+      "The product needs Bluetooth peripherals, uncommon sensors, custom native SDKs or background processes that run while the app is closed.",
+      "You work in a regulated field and need compliance controls beyond what the platform offers.",
+      "You already pay engineers who know a stack. Switching platforms mid-project usually costs more than staying.",
+      "Your budget is time, not money: you would rather pay someone than learn a visual editor."
+    ] },
+    { "type": "h2", "text": "How to decide in a week" },
+    { "type": "steps", "items": [
+      "Write down the three screens your first users must have. If any needs hardware or special compliance, get developer quotes now.",
+      "Start on Bubble Free and build those screens. Bubble also offers a 14-day free trial of Starter when you are ready to go live.",
+      "If you can build the screens yourself, pay for Starter yearly ($32 a month) and launch on your domain.",
+      "If after a week you cannot, compare two or three quotes from developers or Bubble Experts against the three-year table above, and add a budget for changes."
+    ] }
+  ],
+  "faq": [
+    { "q": "Can I launch my app on Bubble's free plan?", "a": "No. Bubble says apps on the Free plan cannot go live. Starter, at $32 a month billed yearly, is the cheapest plan with a live website and custom domain." },
+    { "q": "What happens if my Bubble app uses more workload than the plan includes?", "a": "By default you pay overages of $0.30 per 1,000 workload units, unless you have a workload tier. If you disable overages, the app is taken offline until you re-enable them, buy a tier, or the next billing period begins." },
+    { "q": "How much does a freelance web developer cost?", "a": "Upwork's guide lists $15–$25 an hour for entry-level web developers, $30–$50 intermediate and $50–$200 expert. Total cost depends on hours, so get a fixed quote for a defined first version." },
+    { "q": "Is a Bubble plan per app or per account?", "a": "Per app. Bubble says plans are per project, so two apps need two plans." },
+    { "q": "Does yearly billing save money?", "a": "Yes. Bubble says annual billing saves up to 20%. Starter is $32 a month yearly against $39 monthly, about $252 less over three years." }
+  ],
+  "sources": [
+    { "label": "Bubble pricing page, checked 2026-12-12", "url": "https://bubble.io/pricing" },
+    { "label": "Bubble manual: FAQ on pricing and workload, checked 2026-12-12", "url": "https://manual.bubble.io/account-and-marketplace/account-and-billing/pricing-plans/pricing-faq" },
+    { "label": "Bubble blog: How much does an app builder cost? (November 2026; monthly and annual plan prices)", "url": "https://bubble.io/blog/app-builder-cost/" },
+    { "label": "Bubble blog: How much does it cost to create an app? (updated October 2026)", "url": "https://bubble.io/blog/how-much-does-it-cost-to-create-an-app/" },
+    { "label": "Upwork: Web developer hourly rates, checked 2026-12-12", "url": "https://www.upwork.com/hire/web-developers/cost/" }
+  ]
+}
