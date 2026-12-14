@@ -1,0 +1,97 @@
+{
+  "slug": "budget-wireless-earbuds-aliexpress",
+  "topic": "wireless-earbuds-budget",
+  "title": "Best budget wireless earbuds on AliExpress (2026)",
+  "description": "Best-selling budget wireless earbuds on AliExpress for commuting, workouts, sleep and calls, with who each pair suits and who should skip it.",
+  "published": "2026-12-14",
+  "updated": "2026-12-14",
+  "lead": "For most people, the best budget earbuds on AliExpress come from makers that sell under their own name in their own store, such as SoundPEATS, ROSESELSA, HOCO and GDLYL, rather than unbranded copies of famous models. If you want quiet on a bus or plane, pay a little more for a pair with real hybrid noise cancelling; if you mainly need earbuds for the gym, running or sleeping, a cheaper pair built for that one job will serve you better than an all-rounder.",
+  "picks": [
+    {
+      "id": "3256808682674394",
+      "name": "SoundPEATS Air5 Pro hybrid ANC earbuds with LDAC",
+      "why": "Sold by SoundPEATS' own official store, this is the strongest all-rounder in the feed. The listing describes adaptive hybrid noise cancelling, Bluetooth 5.4, six microphones for calls and support for the LDAC and aptX Lossless codecs, and it is one of the best-selling pairs in this category with a high feedback rate.",
+      "bestFor": "Commuters and travellers who want noise cancelling, clear calls and good sound in one pair, especially Android users whose phone supports LDAC.",
+      "notFor": "Anyone on the tightest budget, or people who only need earbuds for the gym. LDAC and aptX only help if your phone supports them; on phones without those codecs you get standard AAC or SBC sound."
+    },
+    {
+      "id": "3256811695505817",
+      "name": "ROSESELSA Ceramics Ultra ANC earbuds with dual connection",
+      "why": "ROSESELSA sells these under its own name. The listing claims strong noise cancelling, Hi-Res LDAC and LHDC support, IPX4 splash resistance, a low-latency gaming mode and dual connection, so they can stay paired to a laptop and a phone at the same time.",
+      "bestFor": "People who switch between a laptop and a phone all day, and mobile gamers who want lower audio delay.",
+      "notFor": "Swimmers and heavy sweaters, since IPX4 only covers splashes, and anyone who wants the simplest possible earbuds; the extra features are managed through an app."
+    },
+    {
+      "id": "3256807491917290",
+      "name": "GDLYL HD65 earbuds with LED battery display case",
+      "why": "The best-selling pair in the feed, from GDLYL's own store. The charging case has a digital display that shows the remaining battery, and the listing describes Bluetooth 5.4, noise reduction and water resistance at a low cost.",
+      "bestFor": "First-time buyers and anyone who wants a cheap everyday pair for music, videos and podcasts, with an easy way to see when the case needs charging.",
+      "notFor": "People who need real active noise cancelling for flights or loud trains. On budget pairs like this, \"noise reduction\" usually refers to the call microphones, not to blocking outside sound."
+    },
+    {
+      "id": "3256808447428350",
+      "name": "HOCO EW72 ANC earbuds with touch-screen charging case",
+      "why": "HOCO is a long-running accessories maker, and this pair has the highest feedback rate of the budget models in the feed. The listing describes ANC, Bluetooth 5.4 and a charging case with a full touch screen for controls and a battery readout.",
+      "bestFor": "Buyers who want noise cancelling and a feature-packed case at a very low cost, and gadget fans who like controlling playback from the case.",
+      "notFor": "Listeners who care most about sound quality or strong noise cancelling. At this level, ANC takes the edge off engine hum but will not match the more expensive pairs above."
+    },
+    {
+      "id": "3256807674893078",
+      "name": "Sports earbuds with ear hooks and long battery life",
+      "why": "Ear hooks stop earbuds from falling out when you run, jump or lift. The listing describes Bluetooth 5.4, water resistance for workouts and up to 75 hours of total playtime with the case, and it is one of the better sellers in the feed.",
+      "bestFor": "Runners, cyclists and gym users who have lost earbuds mid-workout, and anyone who forgets to charge.",
+      "notFor": "Glasses wearers who find hooks uncomfortable over the frame, and people who want small earbuds that slip into a pocket; hook cases are bulkier."
+    },
+    {
+      "id": "3256808143198195",
+      "name": "Open-ear clip earphones with Bluetooth 6.0",
+      "why": "Open-ear (OWS) earphones sit outside the ear canal instead of sealing it, so you still hear traffic, colleagues and announcements. The listing describes Bluetooth 6.0, touch controls and up to 60 hours of playback with the case, and the feedback rate is high.",
+      "bestFor": "Walkers, runners on roads, office workers who need to hear people around them, and anyone who finds in-ear tips uncomfortable.",
+      "notFor": "Noisy commutes and anyone who wants deep bass or privacy: open-ear designs leak sound at higher volume and cannot block outside noise."
+    },
+    {
+      "id": "3256813219266717",
+      "name": "Mini sleep earbuds for side sleepers",
+      "why": "Sleep earbuds are made small and flat so they sit inside the ear without pressing into a pillow. The listing describes a mini design for side sleepers, Bluetooth 6.0 and noise reduction for calls.",
+      "bestFor": "Listening to podcasts, white noise or sleep sounds in bed, and light sleepers sharing a room.",
+      "notFor": "Workouts or long commutes, since tiny earbuds have small batteries and small drivers. Try them in your ears before relying on them all night; ear shapes vary a lot."
+    }
+  ],
+  "body": [
+    {"type": "h2", "text": "How to choose budget earbuds on AliExpress"},
+    {"type": "p", "text": "Start with where and how you will wear them, not with the spec sheet. Budget listings all claim long battery life, deep bass and the latest Bluetooth version, so those numbers rarely separate one pair from another. What does matter is the fit (in-ear, ear hook, open-ear or mini sleep design), whether you need real active noise cancelling, and whether the seller is the maker's own store."},
+    {"type": "list", "items": [
+      "Real ANC versus call noise reduction: \"ENC\" or \"noise reduction\" on cheap pairs often means the microphones filter background noise for the person you are calling. If you want quiet on a plane, look for \"hybrid ANC\" with a stated decibel figure, and expect to pay more.",
+      "Codecs: LDAC, LHDC and aptX only work if your phone supports the same codec. Many Android phones do; most other phones use AAC, so those extras will not change what you hear.",
+      "Fit beats features: a pair that falls out or hurts after an hour is a bad buy at any cost. Check that extra ear tips in several sizes are in the box.",
+      "Water resistance: IPX4 covers sweat and light rain. Higher ratings protect against more water, but Bluetooth does not work underwater, so no wireless earbud streams music from your phone while you swim."
+    ]},
+    {"type": "table", "caption": "Which pick fits which use", "head": ["Pick", "Fit", "Best use", "Noise cancelling"], "rows": [
+      ["SoundPEATS Air5 Pro", "In-ear", "Commuting, travel, calls", "Hybrid ANC"],
+      ["ROSESELSA Ceramics Ultra", "In-ear", "Laptop plus phone, gaming", "ANC"],
+      ["GDLYL HD65", "In-ear", "Cheap everyday listening", "Call noise reduction"],
+      ["HOCO EW72", "In-ear", "Budget ANC with a smart case", "Basic ANC"],
+      ["Ear-hook sports earbuds", "Ear hook", "Running and gym", "No"],
+      ["Open-ear clip earphones", "Open ear", "Roads, office, comfort", "No"],
+      ["Mini sleep earbuds", "Mini in-ear", "Sleeping on your side", "No"]
+    ]},
+    {"type": "h2", "text": "Buying tips before you order"},
+    {"type": "steps", "items": [
+      "Choose the right option in the listing. Earbud listings often bundle several colours, a cheaper version without ANC, or extra accessories in the same page, and the photo on the first option is not always the item you pay for. Read the option name before you add it to the cart.",
+      "Prefer the maker's own store. Official and brand stores usually send genuine stock and handle warranty claims; resellers of the same model sometimes ship older batches.",
+      "Read photo reviews, not just star ratings. Look for buyer photos of the case and the earbuds in someone's ear, and for comments about connection drops, one earbud being quieter, and battery life after a few weeks.",
+      "Check the shipping time to your country. Standard shipping often takes one to three weeks; choices marked Choice or local warehouse can be faster. Order well before a trip or a gift date.",
+      "Test everything as soon as the parcel arrives: pair both earbuds, make a phone call, try the touch controls and charge the case fully. AliExpress buyer protection has a time limit, and problems are much easier to sort out early."
+    ]},
+    {"type": "h2", "text": "Returns and warranty"},
+    {"type": "p", "text": "Returning small electronics from AliExpress is possible but slow, and in-ear products are sometimes excluded from free returns for hygiene reasons. Check the return policy shown under the price before buying, keep the box and all ear tips, and record a short video while unboxing in case you need to open a dispute about a faulty or wrong item. If one earbud stops working, contact the store first; brand stores often send a replacement bud or case."},
+    {"type": "note", "text": "Prices, sales counts and feedback rates come from the AliExpress affiliate feed on the date shown next to each product and change often. Specifications in this guide are what the listings claim; check the current listing before you buy."}
+  ],
+  "faq": [
+    {"q": "Are cheap AliExpress earbuds worth buying?", "a": "Yes, if you buy from the maker's own store and choose a pair for how you will use it. Brand stores like SoundPEATS, ROSESELSA and HOCO sell earbuds that compete well with high-street budget pairs. Avoid listings that use famous brand names or copy a famous design; they are often poor quality and may be counterfeit."},
+    {"q": "Do budget earbuds have real noise cancelling?", "a": "Some do. Look for \"hybrid ANC\" or \"adaptive ANC\" with a decibel figure, as on the SoundPEATS and ROSESELSA picks. Many of the cheapest pairs only have ENC, which cleans up your voice on calls but does not block outside noise for you."},
+    {"q": "How long does shipping take for earbuds from AliExpress?", "a": "Usually one to three weeks with standard shipping, depending on your country and the shipping option. Faster options are often shown at checkout; the estimated delivery date on the listing is the best guide."},
+    {"q": "Which earbuds are best for sleeping?", "a": "Small, flat sleep earbuds made for side sleepers, like the mini sleep pick above, press less into the pillow than normal earbuds. Keep the volume low and try them for a short time first to make sure they suit your ears."},
+    {"q": "Can I use these earbuds for swimming?", "a": "No. Bluetooth signals do not travel through water, so wireless earbuds stop playing music from your phone once you are underwater. A water resistance rating protects against sweat and rain, not swimming."}
+  ]
+}
