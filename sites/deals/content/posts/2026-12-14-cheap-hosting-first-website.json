@@ -1,0 +1,100 @@
+{
+  "slug": "cheap-hosting-first-website",
+  "topic": "cheap-hosting-first-website",
+  "title": "Cheapest reliable hosting for a first WordPress site (2026)",
+  "description": "Ultahost from $3.22 a month, ScalaHosting from $2.95 intro ($11.95 on renewal), Vodien for Singapore: what each first-site plan includes and costs.",
+  "published": "2026-12-14",
+  "updated": "2026-12-14",
+  "lead": "For one first WordPress site, Ultahost's Ulta WordPress plan is the cheapest over three years: $3.22 a month on a two-year term ($77.28 up front), and the page says it renews at the same $3.22. ScalaHosting's Mini starts lower at $2.95 a month but renews at $11.95, so pick it only if you want its offsite backups and choice of SPanel or cPanel.",
+  "picks": [
+    {
+      "name": "Ultahost Ulta WordPress",
+      "brand": "ultahost",
+      "url": "https://ultahost.com/wordpress-hosting",
+      "price": "$3.22 a month, $77.28 billed every 2 years; renews at $3.22 a month (checked 2026-12-14)",
+      "why": "One WordPress site on 30 GB of NVMe storage, sized for about 10,000 visits a month, with one email account, two databases, a WordPress manager and a renewal price that matches the first term.",
+      "bestFor": "A first blog, portfolio or small-business site with one domain, where the lowest steady three-year cost matters most.",
+      "notFor": "Anyone planning more than one site or more than one mailbox: the plan allows 1 website and 1 email account. Take WordPress Starter ($5.18 a month on the two-year term, 100 sites) instead. Also skip it if you cannot prepay two years; the $3.22 price is the two-year price."
+    },
+    {
+      "name": "ScalaHosting Mini (WordPress)",
+      "brand": "spanel",
+      "url": "https://www.scalahosting.com/fastest-wordpress-hosting.html",
+      "price": "$2.95 a month intro; $11.95 a month when you renew (checked 2026-12-14)",
+      "why": "One WordPress site on 10 GB of NVMe storage with automated offsite backups, a CDN, free SSL and email, SSH and WP-CLI, and your choice of SPanel or cPanel.",
+      "bestFor": "A first site whose owner wants backups stored off the server and a familiar control panel, and who is fine paying more from the second term on.",
+      "notFor": "Budget buyers who will stay put for years: at the $11.95 renewal price it costs far more than Ultahost over three years. Also skip it if you need a free domain name, which Mini does not list; the Start plan ($5.95 intro, $14.95 renewal) includes one."
+    },
+    {
+      "name": "ScalaHosting Start (WordPress)",
+      "brand": "spanel",
+      "url": "https://www.scalahosting.com/fastest-wordpress-hosting.html",
+      "price": "$5.95 a month intro; $14.95 a month when you renew (checked 2026-12-14)",
+      "why": "Unlimited WordPress sites on 50 GB of NVMe storage, a free domain name, multisite, free email and SSL, and automated offsite backups.",
+      "bestFor": "Someone launching a first site who already expects a second or third (a shop, a client site, a side project) and wants the domain bundled.",
+      "notFor": "A single small site: you pay for room you will not use, and from renewal it is $14.95 a month. Ultahost Ulta WordPress or ScalaHosting Mini covers one site for less."
+    },
+    {
+      "name": "Vodien wpValue",
+      "brand": "vodien",
+      "url": "https://www.vodien.com/wordpress-hosting/",
+      "why": "WordPress hosting on Singapore servers with 10 GB of NVMe storage, unmetered bandwidth, cPanel, free SSL, automated backups, staging and free migration of one WordPress site. Prices are in Singapore dollars before GST.",
+      "bestFor": "A business whose visitors and customers are mainly in Singapore and nearby, who wants a local provider and invoices in SGD.",
+      "notFor": "Buyers comparing on price alone: Vodien's plan prices did not display on the page we checked, so confirm the SGD price and renewal at checkout before you pay, and compare it with the US-dollar plans above."
+    }
+  ],
+  "body": [
+    { "type": "h2", "text": "The short answer" },
+    { "type": "list", "items": [
+      "One site, lowest three-year cost: Ultahost Ulta WordPress, $3.22 a month on a two-year term, renewing at $3.22.",
+      "One site, offsite backups and cPanel or SPanel: ScalaHosting Mini, $2.95 a month to start, $11.95 on renewal.",
+      "Several sites and a free domain: ScalaHosting Start ($5.95 intro, $14.95 renewal) or Ultahost WordPress Starter ($5.18 a month on the two-year term, up to 100 sites).",
+      "Visitors mostly in Singapore: look at Vodien wpValue, priced in SGD, and confirm the price at checkout."
+    ] },
+    { "type": "p", "text": "\"Cheapest\" depends on the renewal price more than the first price. Hosting pages lead with an introductory rate, and the second term is where the bill changes. That is why the table below runs every plan out to three years." },
+    { "type": "h2", "text": "What it costs over three years" },
+    { "type": "p", "text": "Ultahost's figure is its two-year prepay ($77.28) plus a third year at the $3.22 renewal rate the page states. ScalaHosting's plan cards show three terms (36, 12 and 1 month) beside the intro price but do not say which term that price needs, so the table gives a range: the low end if the intro price covered all three years, the high end at the renewal price throughout." },
+    { "type": "table", "caption": "One WordPress plan, US dollars, from each provider's page on 2026-12-14", "head": ["Plan", "First price", "Renewal", "Three years"], "rows": [
+      ["Ultahost Ulta WordPress (1 site)", "$3.22/mo, 2 years prepaid", "$3.22/mo", "$115.92"],
+      ["Ultahost WordPress Starter (100 sites)", "$5.18/mo, 2 years prepaid", "$5.18/mo", "$186.48"],
+      ["ScalaHosting Mini (1 site)", "$2.95/mo intro", "$11.95/mo", "$106.20 to $430.20"],
+      ["ScalaHosting Start (unlimited sites)", "$5.95/mo intro", "$14.95/mo", "$214.20 to $538.20"]
+    ] },
+    { "type": "note", "text": "Prices change, and both US providers were running holiday promotions when we checked. Everything here comes from the pages in Sources, read on 2026-12-14; check the billing term and the renewal line on the checkout page before you pay." },
+    { "type": "h2", "text": "What a first site actually needs" },
+    { "type": "list", "items": [
+      "Enough storage: a new WordPress site fits easily in 10 GB. Ultahost's entry plan has 30 GB; ScalaHosting Mini and Vodien wpValue have 10 GB.",
+      "Backups you do not have to remember: ScalaHosting lists automated offsite backups, Ultahost says it runs daily automated backups, and Vodien lists automated backups.",
+      "Free SSL: all three list it.",
+      "Email at your domain: Ultahost's entry plan includes one account; ScalaHosting lists free email; Vodien's page does not say.",
+      "A refund window long enough to test: Ultahost and Vodien offer 30-day money-back guarantees, and ScalaHosting advertises an \"anytime\" money-back guarantee."
+    ] },
+    { "type": "h2", "text": "Where each one falls short" },
+    { "type": "list", "items": [
+      "Ultahost Ulta WordPress allows one site, one email account and two databases. Outgrow any of those and you move to Starter.",
+      "ScalaHosting's low first price roughly quadruples on renewal for Mini ($2.95 to $11.95). Over three years the plan can cost more than three times Ultahost's.",
+      "ScalaHosting Mini does not list a free domain; Start and the higher plans do.",
+      "Vodien's prices did not display on the page we read, and they are in SGD before GST, so you cannot compare it fairly until checkout."
+    ] },
+    { "type": "h2", "text": "How to decide in five minutes" },
+    { "type": "steps", "items": [
+      "Count your sites for the next two years. One: Ulta WordPress or ScalaHosting Mini. More than one: WordPress Starter or ScalaHosting Start.",
+      "Decide whether you can prepay. Ultahost's $3.22 price is the two-year price ($77.28 up front).",
+      "Look at the renewal line, not the headline price. Multiply it by 36 for a worst case.",
+      "If most of your visitors are in Singapore, price Vodien in SGD as well.",
+      "Buy, install WordPress, and use the money-back window to check speed and support before it closes."
+    ] }
+  ],
+  "faq": [
+    { "q": "What is the cheapest WordPress hosting here over three years?", "a": "Ultahost Ulta WordPress: $77.28 for two years plus a third year at the stated $3.22 renewal rate, about $115.92. ScalaHosting Mini can be cheaper only if its $2.95 intro price covers all three years; at renewal it is $11.95 a month." },
+    { "q": "Does the hosting include a free domain name?", "a": "ScalaHosting Start and Advanced list a free domain name; Mini does not. Ultahost's WordPress plans do not list one. Vodien lists only a temporary domain name." },
+    { "q": "Can I get a refund if the host is slow?", "a": "Ultahost and Vodien both advertise a 30-day money-back guarantee. ScalaHosting advertises an \"anytime unconditional\" money-back guarantee on its WordPress hosting page." },
+    { "q": "Do I get cPanel?", "a": "ScalaHosting's shared WordPress plans let you choose SPanel or cPanel. Vodien's plans include cPanel. Ultahost's page lists its own WordPress manager and does not name the control panel." },
+    { "q": "Should I pay monthly to avoid a long commitment?", "a": "You can, but it costs more. Ultahost shows the Ulta WordPress two-year price of $3.22 against a struck-through $4.29 and says it saves 24% against monthly billing." }
+  ],
+  "sources": [
+    { "label": "Ultahost WordPress hosting plans and FAQ, checked 2026-12-14", "url": "https://ultahost.com/wordpress-hosting" },
+    { "label": "ScalaHosting WordPress hosting plans, checked 2026-12-14", "url": "https://www.scalahosting.com/fastest-wordpress-hosting.html" },
+    { "label": "Vodien WordPress hosting plans (Singapore), checked 2026-12-14", "url": "https://www.vodien.com/wordpress-hosting/" }
+  ]
+}
