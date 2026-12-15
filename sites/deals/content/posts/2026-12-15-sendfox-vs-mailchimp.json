@@ -1,0 +1,78 @@
+{
+  "slug": "sendfox-vs-mailchimp",
+  "topic": "sendfox-vs-mailchimp",
+  "title": "SendFox vs Mailchimp: is the $29 lifetime deal worth it for a small list?",
+  "description": "SendFox Lifetime is $29 once for 5,000 contacts but only 300,000 total sends. Mailchimp's free plan stops at 250 contacts. Three-year costs compared.",
+  "published": "2026-12-15",
+  "updated": "2026-12-15",
+  "lead": "For a small list that emails a few times a month, SendFox's $29 lifetime deal on AppSumo is far cheaper than Mailchimp: it covers 5,000 contacts for a one-time payment, while Mailchimp's paid plans start at $13 a month and its free plan stops at 250 contacts. The catch is that the lifetime plan includes 300,000 email sends in total, not per month, so a large list sending weekly will use it up and need SendFox Pro from $19 a month.",
+  "picks": [
+    {
+      "name": "SendFox Lifetime (License Tier 1)",
+      "brand": "appsumo",
+      "url": "https://appsumo.com/products/sendfox/",
+      "price": "$29 once on AppSumo, listed against a regular $480; 60-day refund window (checked 2026-12-15)",
+      "why": "Up to 5,000 contacts and 300,000 lifetime email sends, with scheduled campaigns, unlimited forms, lists and landing pages, unlimited triggered automations (welcome sequences, RSS-to-email), a referral widget and API access, for one payment.",
+      "bestFor": "A newsletter writer, freelancer, coach or small shop with a list under about 1,000 to 2,000 people who sends one to four plain emails a month and wants to stop paying monthly for email.",
+      "notFor": "Anyone with several thousand subscribers who emails weekly: at 5,000 subscribers and one email a week you send about 21,700 emails a month, so the 300,000 sends last roughly 14 months, after which you need SendFox Pro ($19 a month for 5,000 contacts) or another tool. Also skip it if you need designed templates, removal of SendFox branding without an add-on, or ecommerce automation; Mailchimp Standard or another full platform fits better."
+    }
+  ],
+  "body": [
+    { "type": "h2", "text": "The short answer" },
+    { "type": "list", "items": [
+      "Under 250 contacts and just starting: Mailchimp Free costs nothing, but it caps you at 500 sends a month (250 a day), one seat, no automation flows and Mailchimp branding.",
+      "250 to about 1,000 contacts: SendFox Free ($0, 1,000 contacts, 3,000 sends a month) or the $29 SendFox Lifetime deal for room to 5,000 contacts.",
+      "1,000 to 5,000 contacts, emailing monthly: SendFox Lifetime at $29 once is the cheapest option over three years by a wide margin.",
+      "5,000 contacts, emailing weekly: the lifetime send pool runs out in about a year. Budget for SendFox Pro ($19 a month or $190 a year) and compare it with Mailchimp Standard.",
+      "You need polished templates, deep reporting or ecommerce flows: Mailchimp's paid plans do more, and the higher monthly price buys that."
+    ] },
+    { "type": "p", "text": "SendFox is a deliberately basic email tool made by the AppSumo team. Mailchimp is a full marketing platform. The real question is not which is better in general but whether your list needs more than plain newsletters and simple automations. For most small lists it does not, and that is where the price gap matters." },
+    { "type": "h2", "text": "The 300,000-send limit, explained" },
+    { "type": "p", "text": "The lifetime plan changed in 2026. SendFox now describes it as 5,000 contacts and 300,000 lifetime sends. In an answer on the AppSumo deal page, the SendFox team says 300,000 is one total for the whole account, the pool never resets, and when it reaches zero campaigns stop sending until you add a monthly Pro plan. SendFox emails you at 90% usage and again when the pool is used up, and the remaining balance is shown under Settings, Plan & billing." },
+    { "type": "p", "text": "Work out how long it lasts before you buy. Multiply your subscriber count by the emails you send each month. A list of 1,000 people getting one email a week uses about 4,300 sends a month, so 300,000 sends last more than five years. A list of 2,000 getting two emails a month uses 4,000 a month, also over six years. A list of 5,000 getting one email a week uses about 21,700 a month and runs out in roughly 14 months." },
+    { "type": "h2", "text": "What it costs over three years" },
+    { "type": "table", "caption": "Three-year cost for a small list, from the plans' own pricing pages (checked 2026-12-15)", "head": ["Plan", "Price", "Limits", "Three years"], "rows": [
+      ["SendFox Lifetime (AppSumo)", "$29 once", "5,000 contacts, 300,000 sends in total", "$29, if your sends stay under 300,000"],
+      ["SendFox Free", "$0", "1,000 contacts, 3,000 sends a month", "$0"],
+      ["SendFox Pro 1, monthly", "$19 a month", "5,000 contacts, 100,000 sends a month", "$684"],
+      ["SendFox Pro 1, yearly", "$190 a year", "5,000 contacts, 100,000 sends a month", "$570"],
+      ["Mailchimp Free", "$0", "250 contacts, 500 sends a month", "$0"],
+      ["Mailchimp Essentials", "from $13 a month", "sends up to 10x contacts, 3 seats", "from $468"],
+      ["Mailchimp Standard", "from $20 a month", "sends up to 12x contacts, 5 seats, automation flows", "from $720"]
+    ] },
+    { "type": "p", "text": "Mailchimp's prices rise with the contact tier you select, so the figures above are starting prices, not the price for 5,000 contacts. SendFox's own comparison page (checked by SendFox on October 14, 2026) lists Mailchimp Standard at $100 a month for 5,000 subscribers, which would be $3,600 over three years; treat that as a competitor's figure and confirm it in Mailchimp's price selector for your list size. Mailchimp also says sending is paused, or overage charges apply, if you exceed your contact or send limit." },
+    { "type": "note", "text": "Prices change. Every price here was checked on 2026-12-15 against the pages listed in Sources; confirm at checkout before you pay." },
+    { "type": "h2", "text": "What buyers complain about" },
+    { "type": "p", "text": "On AppSumo, SendFox shows 4.03 out of 5 from 347 reviews (December 2026), with 38 one-star and 19 two-star ratings. The most recent low ratings are about the change to 300,000 lifetime sends: one reviewer calls it \"Bait and Switch\", and a three-star reviewer titles theirs \"OK, but read the fine print\" and describes SendFox as a decent, basic platform with no premade templates. The SendFox team replied that heavy sending can no longer be supported on lifetime plans. Buy knowing the limit as it is written today." },
+    { "type": "list", "items": [
+      "No premade templates: emails are simple and mostly text.",
+      "Branding removal and bonus features are a paid add-on, listed on the deal page at $10 a month.",
+      "Lifetime sends do not renew; a monthly Pro plan is needed once they are used."
+    ] },
+    { "type": "h2", "text": "How to decide" },
+    { "type": "steps", "items": [
+      "Count your subscribers today and estimate them in a year.",
+      "Multiply by the emails you send each month to get monthly sends, then divide 300,000 by that number to see how many months the lifetime pool lasts.",
+      "If it lasts two years or more and plain emails are fine, buy SendFox Lifetime for $29 and test it inside the 60-day refund window.",
+      "If it lasts less than a year, compare SendFox Pro ($19 a month for 5,000 contacts) with Mailchimp at your exact list size in its price selector.",
+      "If you need templates, ecommerce automation or detailed reports, skip the lifetime deal and choose a full platform such as Mailchimp Standard."
+    ] }
+  ],
+  "faq": [
+    { "q": "Is the SendFox lifetime deal really lifetime?", "a": "The account and features are lifetime, but sending is not unlimited. The $29 plan includes 5,000 contacts and 300,000 email sends in total. The pool does not reset; when it is used up, campaigns stop until you add a monthly SendFox Pro plan (checked 2026-12-15)." },
+    { "q": "How much is SendFox Pro?", "a": "Pro 1 is $19 a month or $190 a year for 5,000 contacts and 100,000 emails a month. Pro 2 is $39 a month for 15,000 contacts, and Pro 3 is $79 a month for 50,000 contacts (checked 2026-12-15)." },
+    { "q": "Is Mailchimp free?", "a": "Mailchimp's Free plan allows 250 contacts, 500 sends a month with a 250-a-day limit, one seat and one audience. It does not include automation flows or removal of Mailchimp branding (checked 2026-12-15)." },
+    { "q": "Can I get a refund on SendFox from AppSumo?", "a": "Yes. The deal page lists a 60-day money-back guarantee, and the license must be activated within 60 days of purchase. Send a real campaign to your list during that window so you know whether it suits you." },
+    { "q": "Does SendFox have a free plan?", "a": "Yes. SendFox Free is $0 for up to 1,000 contacts and 3,000 sends a month, with one Smart Page, one form and one automation (checked 2026-12-15). Start there if you are not sure you will keep emailing." }
+  ],
+  "sources": [
+    { "label": "SendFox deal page on AppSumo (price, plan, refund, rating), checked 2026-12-15", "url": "https://appsumo.com/products/sendfox/" },
+    { "label": "AppSumo Q&A: what 300,000 lifetime email sends means, checked 2026-12-15", "url": "https://appsumo.com/products/sendfox/questions/exactly-what-does-300000-lifetime-emai-1542476/" },
+    { "label": "SendFox reviews on AppSumo, checked 2026-12-15", "url": "https://appsumo.com/products/sendfox/reviews/" },
+    { "label": "SendFox home page (Free and Lifetime plans), checked 2026-12-15", "url": "https://sendfox.com/" },
+    { "label": "Which SendFox Pro tier should I choose?, SendFox Help (updated October 18, 2026), checked 2026-12-15", "url": "https://help.sendfox.com/article/1058-comparing-sendfox-pro-plans" },
+    { "label": "Email marketing pricing comparison by SendFox (prices checked October 14, 2026)", "url": "https://sendfox.com/compare/email-marketing-pricing" },
+    { "label": "Mailchimp pricing page, checked 2026-12-15", "url": "https://mailchimp.com/pricing/marketing/" },
+    { "label": "About Mailchimp pricing plans, Mailchimp Help, checked 2026-12-15", "url": "https://mailchimp.com/help/about-mailchimp-pricing-plans/" }
+  ]
+}
