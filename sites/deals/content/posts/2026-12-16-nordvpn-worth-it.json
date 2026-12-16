@@ -1,0 +1,85 @@
+{
+  "slug": "nordvpn-worth-it",
+  "topic": "nordvpn-worth-it",
+  "title": "Is NordVPN worth it? Which plan a first-time buyer should pick",
+  "description": "NordVPN Basic on the 2-year plan is $80.73 for 27 months, then $139.08 a year. Plan differences, renewal prices and three-year costs compared.",
+  "published": "2026-12-16",
+  "updated": "2026-12-16",
+  "lead": "For most first-time buyers who just want a VPN, NordVPN Basic on the 2-year plan is the one to pick: $80.73 up front for the first 27 months (about $2.99 a month), with a 30-day money-back guarantee. Budget for the renewal, though: Basic renews at $139.08 a year, so three years cost about $220, and Complete or Prime only make sense if you will use their password manager, cloud storage or identity extras.",
+  "picks": [
+    {
+      "name": "NordVPN Basic, 2-year plan",
+      "brand": "nordvpn",
+      "url": "https://nordvpn.com/pricing/",
+      "price": "$80.73 for the first 27 months ($2.99 a month), then $139.08 a year; 30-day money-back guarantee (checked 2026-12-16)",
+      "why": "The VPN itself with nothing you are unlikely to use: 10 devices at once, 6,900+ servers in 225+ locations, a no-logs policy, unlimited bandwidth and scam and phishing protection. It is the lowest price per month NordVPN lists today.",
+      "bestFor": "A first-time buyer who wants a VPN for public Wi-Fi, streaming or privacy on phones and laptops in one household, and is happy to pay two years up front.",
+      "notFor": "Anyone who only needs a VPN for one trip or a single month: the 2-year plan is charged in full at checkout, so pay $14.99 for one month instead or use the 30-day guarantee deliberately. Also skip it if you already pay for a password manager and cloud storage you are happy with and were tempted by bigger bundles; and skip any VPN if your employer requires its own company VPN on a work laptop."
+    },
+    {
+      "name": "NordVPN Complete, 2-year plan",
+      "brand": "nordvpn",
+      "url": "https://nordvpn.com/pricing/",
+      "price": "$107.73 for the first 27 months ($3.99 a month), then $219.48 a year; 30-day money-back guarantee (checked 2026-12-16)",
+      "why": "Everything in Basic plus anti-malware and browsing protection, an ad and tracker blocker, email, call and message protection, a cross-platform password manager and 1 TB of encrypted cloud storage.",
+      "bestFor": "Someone who would otherwise pay separately for a password manager and a terabyte of cloud storage, and wants them in the same account as the VPN.",
+      "notFor": "Buyers who already use a free or paid password manager and Google Drive, iCloud or OneDrive: you would pay $80.40 a year more at renewal for tools you will not move to. Basic is the better buy for you."
+    }
+  ],
+  "body": [
+    { "type": "h2", "text": "The short answer" },
+    { "type": "list", "items": [
+      "You want a VPN and nothing else: Basic, 2-year plan, $80.73 for 27 months (checked 2026-12-16).",
+      "You also want a password manager, ad blocking and 1 TB of encrypted storage: Complete, 2-year plan, $107.73 for 27 months.",
+      "You want credit freeze assistance on top of Complete: Prime, 2-year plan, $188.73 for 27 months.",
+      "You need it for a single trip: the 1-month Basic plan at $14.99 is simpler than buying two years and asking for a refund.",
+      "Any plan: every one covers 10 devices at once and comes with the same 30-day money-back guarantee."
+    ] },
+    { "type": "p", "text": "Whether NordVPN is worth paying for depends less on the VPN, which is identical on every plan, than on the price you pay after the first term. The pricing page shows a low monthly figure, but long plans are charged up front, and each plan then renews yearly at a much higher price. A first-time buyer should compare plans on what they cost over three years, not on the headline number." },
+    { "type": "h2", "text": "What each plan includes" },
+    { "type": "p", "text": "All three plans on the pricing page share the core VPN: 10 devices secured at once, 6,900+ servers in 225+ locations, a no-logs policy, unlimited bandwidth, scam and phishing protection and the 30-day money-back guarantee. A dedicated IP is an add-on at checkout on every plan." },
+    { "type": "list", "items": [
+      "Basic: the VPN and the features above, nothing more.",
+      "Complete: adds anti-malware and browsing protection powered by next-gen antivirus, an ad and tracker blocker, unlimited email protection, call and message protection, a cross-platform password manager and 1 TB of encrypted cloud storage.",
+      "Prime: everything in Complete plus credit freeze assistance."
+    ] },
+    { "type": "p", "text": "If you only read one line of the comparison table, read the first: the VPN does not get faster or reach more countries on a dearer plan. You pay more for the extra security tools around it." },
+    { "type": "h2", "text": "What it costs over three years" },
+    { "type": "p", "text": "These totals use the prices on NordVPN's pricing page in US dollars. The 1-year and 2-year plans currently include 3 extra months, so the first payment covers 15 or 27 months; after that each plan renews once a year. Three years here means the first payment plus enough yearly renewals to cover at least 36 months." },
+    { "type": "table", "caption": "NordVPN three-year cost by plan and term (checked 2026-12-16)", "head": ["Plan and term", "First payment", "Renews at", "Three years"], "rows": [
+      ["Basic, 2-year", "$80.73 for 27 months", "$139.08 a year", "$219.81 (covers 39 months)"],
+      ["Basic, 1-year", "$74.85 for 15 months", "$139.08 a year", "$353.01 (covers 39 months)"],
+      ["Basic, monthly", "$14.99 a month", "$14.99 a month", "$539.64"],
+      ["Complete, 2-year", "$107.73 for 27 months", "$219.48 a year", "$327.21 (covers 39 months)"],
+      ["Complete, 1-year", "$89.85 for 15 months", "$219.48 a year", "$528.81 (covers 39 months)"],
+      ["Complete, monthly", "$19.99 a month", "$19.99 a month", "$719.64"],
+      ["Prime, 2-year", "$188.73 for 27 months", "$296.28 a year", "$485.01 (covers 39 months)"],
+      ["Prime, 1-year", "$134.85 for 15 months", "$296.28 a year", "$727.41 (covers 39 months)"],
+      ["Prime, monthly", "$29.99 a month", "$29.99 a month", "$1,079.64"]
+    ] },
+    { "type": "note", "text": "Prices change, and the page may show other prices in your country or currency; checked on 2026-12-16 against the pages in Sources. Taxes are not included. The renewal prices are the ones printed on each plan card." },
+    { "type": "p", "text": "Two things stand out. First, the 2-year plan is the cheapest way to own NordVPN for three years on every tier, because you pay the renewal price only once. Second, the gap between Basic and Complete grows at renewal: $27 at checkout, but $80.40 a year after that. Decide now whether you will really use the password manager and storage." },
+    { "type": "h2", "text": "How a first-time buyer should decide" },
+    { "type": "steps", "items": [
+      "Write down what you need the VPN for: public Wi-Fi, streaming while away, or general privacy. All of these are covered by Basic.",
+      "Count the devices in your household. Ten at once is the limit on every plan.",
+      "Check whether you already pay for a password manager or cloud storage. If yes, Basic; if you would cancel those and switch, price Complete against what you pay now.",
+      "Pick the 2-year term if you expect to keep a VPN for more than about a year; pick one month if you are not sure.",
+      "Install it on every device in the first week, and use the 30-day money-back guarantee if speeds or streaming do not work for you.",
+      "Put a reminder in your calendar before the first term ends, so the renewal price is a decision, not a surprise."
+    ] },
+    { "type": "p", "text": "NordVPN's December 2026 coupon page also lists coupon offers on some terms. Its own footnote says the savings compare the intro monthly price with the monthly price of the annual renewal, which is another reason to look at the renewal figure before you buy." }
+  ],
+  "faq": [
+    { "q": "How much does NordVPN cost per month?", "a": "On 2026-12-16 the pricing page listed Basic at $2.99 a month on the 2-year plan, $4.99 on the 1-year plan and $14.99 month to month. Complete was $3.99, $5.99 and $19.99; Prime was $6.99, $8.99 and $29.99." },
+    { "q": "Does NordVPN charge the whole plan at once?", "a": "Yes. NordVPN's help center says all subscription packages are paid up front, so the 2-year Basic plan is a single charge of $80.73 for the first 27 months." },
+    { "q": "What does NordVPN cost after the first term?", "a": "The plan cards say Basic renews at $139.08 a year, Complete at $219.48 a year and Prime at $296.28 a year (checked 2026-12-16)." },
+    { "q": "Can I get a refund if NordVPN does not work for me?", "a": "Every plan on the pricing page carries a 30-day money-back guarantee." },
+    { "q": "How many devices can I use with one NordVPN account?", "a": "The pricing page says 10 devices secured at once, on Basic, Complete and Prime alike." }
+  ],
+  "sources": [
+    { "label": "NordVPN pricing page (plans, prices, renewal prices, features), checked 2026-12-16", "url": "https://nordvpn.com/pricing/" },
+    { "label": "NordVPN Help Center: Does NordVPN charge all at once?, checked 2026-12-16", "url": "https://support.nordvpn.com/hc/en-us/articles/19476182512273-Does-NordVPN-charge-all-at-once" },
+    { "label": "NordVPN coupon page, December 2026 offer, checked 2026-12-16", "url": "https://nordvpn.com/coupon/" }
+  ]
+}
