@@ -11270,26 +11270,250 @@
       "title": "writer flagged product; too few features",
       "youtube_id": "",
       "keyword": "chronograph watch"
+    },
+    "2251832762606099": {
+      "date": "2026-12-22",
+      "channel": "ch01",
+      "status": "skipped",
+      "title": "product type not promoted: food",
+      "youtube_id": "",
+      "keyword": "vegetable chopper"
+    },
+    "3256809482112750": {
+      "date": "2026-12-22",
+      "channel": "ch01",
+      "status": "uploaded",
+      "title": "Stainless steel measuring cups and spoons set 🥄",
+      "youtube_id": "VIszRA7J_RQ",
+      "keyword": "measuring spoons"
+    },
+    "3256805041136518": {
+      "date": "2026-12-22",
+      "channel": "ch02",
+      "status": "skipped",
+      "title": "writer flagged product",
+      "youtube_id": "",
+      "keyword": "jewelry box"
+    },
+    "3256808343931340": {
+      "date": "2026-12-22",
+      "channel": "ch02",
+      "status": "skipped",
+      "title": "writer flagged product; too few features",
+      "youtube_id": "",
+      "keyword": "puzzle gift"
+    },
+    "3256806190712784": {
+      "date": "2026-12-22",
+      "channel": "ch02",
+      "status": "uploaded",
+      "title": "Custom diamond painting kit 🎨",
+      "youtube_id": "o6HqeVoGDBU",
+      "keyword": "home decor gift"
+    },
+    "3256808876881511": {
+      "date": "2026-12-22",
+      "channel": "ch03",
+      "status": "uploaded",
+      "title": "Pure copper adjustable wardrobe handle 🚪",
+      "youtube_id": "tLI7yV1hDhI",
+      "keyword": "shoe rack"
+    },
+    "3256808922756293": {
+      "date": "2026-12-22",
+      "channel": "ch04",
+      "status": "uploaded",
+      "title": "Dog hair remover pet grooming brush 🐶",
+      "youtube_id": "SMlIdB3fLYA",
+      "keyword": "pet hair remover"
+    },
+    "3256802307503809": {
+      "date": "2026-12-22",
+      "channel": "ch05",
+      "status": "uploaded",
+      "title": "Wooden handle espresso coffee tamper ☕",
+      "youtube_id": "tgh8nvfRVDg",
+      "keyword": "espresso tamper"
+    },
+    "2255801014335533": {
+      "date": "2026-12-22",
+      "channel": "ch06",
+      "status": "uploaded",
+      "title": "Wrought iron corner shower shelf for bathroom storage 🧰",
+      "youtube_id": "TFXkCnEYl48",
+      "keyword": "bathroom shelf"
+    },
+    "2261800128263485": {
+      "date": "2026-12-22",
+      "channel": "ch07",
+      "status": "uploaded",
+      "title": "3 Pairs Garden Latex Work Gloves 🌿",
+      "youtube_id": "WT_CYwiW73Y",
+      "keyword": "garden gloves"
+    },
+    "2251832765992557": {
+      "date": "2026-12-22",
+      "channel": "ch08",
+      "status": "uploaded",
+      "title": "Folding dirty laundry sorting basket 🧺",
+      "youtube_id": "oqARjCO8h34",
+      "keyword": "laundry basket"
+    },
+    "3256805773239361": {
+      "date": "2026-12-22",
+      "channel": "ch09",
+      "status": "uploaded",
+      "title": "5 in 1 Tungsten Carbide Nail Drill Bit 💅",
+      "youtube_id": "ZMr7rYh41b0",
+      "keyword": "nail art tools"
+    },
+    "2251832873655251": {
+      "date": "2026-12-22",
+      "channel": "ch10",
+      "status": "uploaded",
+      "title": "Leather Fitness Gloves with Knitted Mesh",
+      "youtube_id": "hEsjey4QIj4",
+      "keyword": "fitness gloves"
+    },
+    "3256804538580470": {
+      "date": "2026-12-22",
+      "channel": "ch11",
+      "status": "skipped",
+      "title": "product type not promoted: baby bottle; writer flagged product; too few features",
+      "youtube_id": "",
+      "keyword": "stroller organizer"
+    },
+    "3256804554339364": {
+      "date": "2026-12-22",
+      "channel": "ch11",
+      "status": "uploaded",
+      "title": "Transparent Hook and Loop Fastener Tape 🧶",
+      "youtube_id": "KWEXks220Og",
+      "keyword": "baby shoes"
+    },
+    "3256805462539160": {
+      "date": "2026-12-22",
+      "channel": "ch12",
+      "status": "uploaded",
+      "title": "Universal car phone holder for air vent and dashboard 📱",
+      "youtube_id": "x874boiJZUs",
+      "keyword": "car hook"
+    },
+    "3256809710112698": {
+      "date": "2026-12-22",
+      "channel": "ch13",
+      "status": "uploaded",
+      "title": "Survival Watch Umbrella Rope Bracelet 🏕️",
+      "youtube_id": "VYgGjVemu_o",
+      "keyword": "survival bracelet"
+    },
+    "3256803504754151": {
+      "date": "2026-12-22",
+      "channel": "ch14",
+      "status": "uploaded",
+      "title": "Vesa Monitor Mount with Quick Release 🎥",
+      "youtube_id": "lWl5vFa9FQY",
+      "keyword": "monitor stand"
+    },
+    "3256812205847116": {
+      "date": "2026-12-22",
+      "channel": "ch15",
+      "status": "uploaded",
+      "title": "Replacement laptop keyboard key cap",
+      "youtube_id": "RCSIyGQIy5U",
+      "keyword": "keycaps"
+    },
+    "2255800923899966": {
+      "date": "2026-12-22",
+      "channel": "ch16",
+      "status": "skipped",
+      "title": "writer flagged product",
+      "youtube_id": "",
+      "keyword": "smart plug"
+    },
+    "3256802037144771": {
+      "date": "2026-12-22",
+      "channel": "ch16",
+      "status": "uploaded",
+      "title": "Motion sensor for LED lights 💡",
+      "youtube_id": "AG8DKkCuptw",
+      "keyword": "motion sensor light"
+    },
+    "3256802855371412": {
+      "date": "2026-12-22",
+      "channel": "ch17",
+      "status": "uploaded",
+      "title": "Portable EVA Watch Travel Case ⌚",
+      "youtube_id": "7MRzfrNwCRc",
+      "keyword": "travel organizer"
+    },
+    "3256808161439115": {
+      "date": "2026-12-22",
+      "channel": "ch19",
+      "status": "uploaded",
+      "title": "3D Silicone Cake Mold Baking Set 🍰",
+      "youtube_id": "jSpnR6apz5g",
+      "keyword": "baking pan"
+    },
+    "3256805453223085": {
+      "date": "2026-12-22",
+      "channel": "ch20",
+      "status": "skipped",
+      "title": "writer flagged product",
+      "youtube_id": "",
+      "keyword": "pillow cover"
+    },
+    "3256803224475552": {
+      "date": "2026-12-22",
+      "channel": "ch20",
+      "status": "skipped",
+      "title": "writer flagged product; too few features",
+      "youtube_id": "",
+      "keyword": "blanket"
+    },
+    "3256805032139168": {
+      "date": "2026-12-22",
+      "channel": "ch20",
+      "status": "skipped",
+      "title": "writer flagged product",
+      "youtube_id": "",
+      "keyword": "blackout curtain"
+    },
+    "3256803737904628": {
+      "date": "2026-12-22",
+      "channel": "ch20",
+      "status": "skipped",
+      "title": "writer flagged product; too few features",
+      "youtube_id": "",
+      "keyword": "reading light"
+    },
+    "3256805936839011": {
+      "date": "2026-12-22",
+      "channel": "ch21",
+      "status": "skipped",
+      "title": "writer flagged product; too few features",
+      "youtube_id": "",
+      "keyword": "chronograph watch"
     }
   },
   "keyword_index": {
     "ch21": 8,
-    "ch01": 1,
-    "ch02": 6,
-    "ch03": 3,
-    "ch04": 7,
-    "ch05": 6,
-    "ch06": 2,
-    "ch07": 5,
-    "ch08": 1,
-    "ch09": 3,
+    "ch01": 7,
+    "ch02": 1,
+    "ch03": 8,
+    "ch04": 6,
+    "ch05": 1,
+    "ch06": 9,
+    "ch07": 1,
+    "ch08": 5,
+    "ch09": 0,
     "ch10": 1,
-    "ch11": 3,
+    "ch11": 9,
     "ch12": 3,
-    "ch13": 5,
-    "ch14": 2,
+    "ch13": 9,
+    "ch14": 7,
     "ch15": 2,
-    "ch16": 8,
+    "ch16": 4,
     "ch17": 8,
     "ch18": 3,
     "ch19": 1,
@@ -11305,7 +11529,7 @@
       "vegetable chopper": 2,
       "garlic press": 1,
       "silicone kitchen utensils": 1,
-      "measuring spoons": 4,
+      "measuring spoons": 5,
       "kitchen storage rack": 2
     },
     "ch02": {
@@ -11324,7 +11548,7 @@
       "storage box": 1,
       "cable organizer": 1,
       "shoe rack": 1,
-      "under sink organizer": 1,
+      "under sink organizer": 6,
       "hanging storage bag": 1,
       "acrylic organizer": 2,
       "vacuum storage bag": 2,
@@ -11432,7 +11656,7 @@
       "car vacuum": 1,
       "car phone holder": 1,
       "car organizer": 4,
-      "car seat gap filler": 16,
+      "car seat gap filler": 1,
       "car trash can": 1,
       "car cleaning gel": 1,
       "car sun shade": 1,
@@ -11536,7 +11760,7 @@
       "blanket": 1
     },
     "ch21": {
-      "couple watch": 3,
+      "couple watch": 1,
       "watch strap": 1,
       "men quartz watch": 1,
       "women watch": 1,
