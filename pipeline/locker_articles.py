@@ -31,8 +31,9 @@ RESOURCES = [
          "Keywords and titles for AI stock images: a practical guide",
          "Five stock image niches that are easy to start with AI tools",
      ]},
-    {"key": "ios-without-mac", "path": "/free/ios-without-mac/", "name": "free ebook: Publish an iOS App Without a Mac",
-     "offer": "a free step-by-step ebook on publishing an iOS app without owning a Mac",
+    {"key": "ios-without-mac", "path": "/free/ios-without-mac/", "name": "ebook: Publish an iOS App Without a Mac",
+     "offer": "a step-by-step ebook on publishing an iOS app without owning a Mac",
+     "paid": True,
      "topics": [
          "Can you publish an iPhone app without a Mac? The options explained",
          "Cloud Macs, CI services and cross-platform tools for Windows developers",
@@ -107,6 +108,13 @@ def render(art, res, url):
         h += ["<p>{0}</p>".format(e(p)) for p in s["paragraphs"]]
     for p in art["closing"]:
         h.append("<p>{0}</p>".format(e(p)))
+    if res.get("paid"):
+        h.append("<h2>Go further</h2>")
+        h.append('<p>If this helped, I wrote {0}. Chapter 1 is free to read; the full book with template files '
+                 'is a paid download. <a href="{1}">Read the first chapter of the {2}</a>.</p>'.format(
+                     e(res["offer"]), e(url), e(res["name"])))
+        h.append("<p><em>This article was written with AI assistance.</em></p>")
+        return "\n".join(h)
     h.append("<h2>Free resource</h2>")
     h.append('<p>If this helped, I put together {0}. A few samples are open to everyone; the full '
              'version unlocks after you complete one short sponsor offer (that is how it stays free). '

@@ -94,7 +94,7 @@ def sitemap_xml(entries):
 
 def robots_txt():
     return ("User-agent: *\nAllow: /\nDisallow: /admin\nDisallow: /api/\nDisallow: /auth/\n"
-            "Disallow: /free/ios-without-mac/full/\nDisallow: /free/ai-prompts/full/\n\n"
+            "Disallow: /free/ai-prompts/full/\n\n"
             "Sitemap: {0}\n").format(site_url("/sitemap.xml"))
 
 
@@ -375,29 +375,20 @@ def md_to_html(md):
 EBOOK = os.path.join(ROOT, "site", "ebooks", "ios-without-mac.md")
 
 
-def ebook_page(full=False):
-    """Free English ebook. Teaser = intro + contents + Chapter 1; /full/ = whole book,
-    covered by the AdBlueMedia locker until one sponsor offer is completed."""
-    md = open(EBOOK, encoding="utf-8").read()
-    if full:
-        content = md
-        unlock = ('<div class="unlock"><b>Unlocked, thanks!</b> Bookmark this page. '
-                  '<button class="btn" onclick="window.print()">Save as PDF</button></div>')
-    else:
-        end = md.index("## Chapter 2")
-        content = md[:end]
-        unlock = """<div class="unlock"><h2>Read the whole book free (16 chapters + checklist)</h2>
-<p>To unlock the full book, complete <b>one short offer from our sponsor</b> (for example a quick survey or a free app).
-You don't have to buy anything. After unlocking you can read it here or save it as a PDF.</p>
-<p><a class="btn" href="/free/ios-without-mac/full/" rel="nofollow">Unlock the full book</a></p></div>"""
-    body = '<article class="ebook">' + md_to_html(content) + "</article>" + unlock
-    head = ('<meta name="robots" content="noindex">' + LOCKER_HEAD +
-            '<script>window.addEventListener("load",function(){if(typeof _ET==="function"){_ET();}});</script>'
-            ) if full else ""
-    return page("Publish an iOS App Without a Mac (free ebook)", body,
-                "Free ebook: publish an iPhone app on the App Store from Windows with no Mac or iPhone, using Codemagic, TestFlight and AdMob.",
-                head_extra=head,
-                foot="The unlock offers come from our sponsor AdBlueMedia; we may earn when you complete one.")
+EBOOK_BUY = "https://monjurhye.gumroad.com/l/ios-without-mac"
+
+
+def ebook_page():
+    """Free sample of the paid English ebook: Chapter 1 + a link to buy the book on Gumroad."""
+    content = open(EBOOK, encoding="utf-8").read()
+    buy = """<div class="unlock"><h2>Get the whole book</h2>
+<p>16 chapters, a full checklist and 12 template files (Codemagic and GitHub Actions builds, privacy policy,
+App Privacy answers, review notes and more). $14, one payment, PDF + zip, 14-day refund.</p>
+<p><a class="btn" href="{0}" rel="noopener">Buy on Gumroad</a></p></div>""".format(EBOOK_BUY)
+    body = '<article class="ebook">' + md_to_html(content) + "</article>" + buy
+    return page("Publish an iOS App Without a Mac (free sample chapter)", body,
+                "Read Chapter 1 free: publish an iPhone app on the App Store from Windows with no Mac or iPhone, using Codemagic, TestFlight and AdMob.",
+                foot="Payments are handled by Gumroad.")
 
 
 def write(path, text):
@@ -440,7 +431,8 @@ def main():
         write(os.path.join(OUT, "free", "lifetime-deals", "index.html"), free_deals_page())
     if os.path.exists(EBOOK):
         write(os.path.join(OUT, "free", "ios-without-mac", "index.html"), ebook_page())
-        write(os.path.join(OUT, "free", "ios-without-mac", "full", "index.html"), ebook_page(full=True))
+        # the full free book was here until December 2026; old links go to the sample
+        write(os.path.join(OUT, "_redirects"), "/free/ios-without-mac/full/* /free/ios-without-mac/ 302\n")
     if os.path.exists(os.path.join(common.DATA_DIR, "prompt_pack.json")):
         write(os.path.join(OUT, "free", "ai-prompts", "index.html"), prompt_pack_page())
         write(os.path.join(OUT, "free", "ai-prompts", "full", "index.html"), prompt_pack_page(full=True))
